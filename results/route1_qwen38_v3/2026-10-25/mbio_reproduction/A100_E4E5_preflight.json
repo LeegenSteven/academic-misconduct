@@ -1,0 +1,270 @@
+{
+  "status": "PREFLIGHT_PASS",
+  "model_loaded": false,
+  "records": 34,
+  "model_metadata_sha256": {
+    "config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+    "tokenizer_config.json": "b11349aafa7cdc6a320767cf7ceb29ed82f7eda5d65e8e0819e76f0ce947bf27",
+    "chat_template.jinja": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041"
+  },
+  "effective_chat_template_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+  "lengths": [
+    {
+      "group": "e4",
+      "claim_id": "6",
+      "input_tokens": 1583,
+      "total_budget": 2095
+    },
+    {
+      "group": "e4",
+      "claim_id": "12",
+      "input_tokens": 1487,
+      "total_budget": 1999
+    },
+    {
+      "group": "e4",
+      "claim_id": "16",
+      "input_tokens": 1249,
+      "total_budget": 1761
+    },
+    {
+      "group": "e4",
+      "claim_id": "43",
+      "input_tokens": 1432,
+      "total_budget": 1944
+    },
+    {
+      "group": "e4",
+      "claim_id": "59",
+      "input_tokens": 1717,
+      "total_budget": 2229
+    },
+    {
+      "group": "e4",
+      "claim_id": "63",
+      "input_tokens": 1721,
+      "total_budget": 2233
+    },
+    {
+      "group": "e4",
+      "claim_id": "65",
+      "input_tokens": 1376,
+      "total_budget": 1888
+    },
+    {
+      "group": "e4",
+      "claim_id": "86",
+      "input_tokens": 1420,
+      "total_budget": 1932
+    },
+    {
+      "group": "e4",
+      "claim_id": "93",
+      "input_tokens": 1739,
+      "total_budget": 2251
+    },
+    {
+      "group": "e4",
+      "claim_id": "95",
+      "input_tokens": 1301,
+      "total_budget": 1813
+    },
+    {
+      "group": "e4",
+      "claim_id": "106",
+      "input_tokens": 1244,
+      "total_budget": 1756
+    },
+    {
+      "group": "e4",
+      "claim_id": "117",
+      "input_tokens": 1290,
+      "total_budget": 1802
+    },
+    {
+      "group": "e4",
+      "claim_id": "149",
+      "input_tokens": 1490,
+      "total_budget": 2002
+    },
+    {
+      "group": "e4",
+      "claim_id": "184",
+      "input_tokens": 1339,
+      "total_budget": 1851
+    },
+    {
+      "group": "e4",
+      "claim_id": "230",
+      "input_tokens": 1293,
+      "total_budget": 1805
+    },
+    {
+      "group": "e4",
+      "claim_id": "244",
+      "input_tokens": 1440,
+      "total_budget": 1952
+    },
+    {
+      "group": "e4",
+      "claim_id": "254",
+      "input_tokens": 1739,
+      "total_budget": 2251
+    },
+    {
+      "group": "e4",
+      "claim_id": "261",
+      "input_tokens": 1429,
+      "total_budget": 1941
+    },
+    {
+      "group": "e4",
+      "claim_id": "267",
+      "input_tokens": 1262,
+      "total_budget": 1774
+    },
+    {
+      "group": "e4",
+      "claim_id": "269",
+      "input_tokens": 1341,
+      "total_budget": 1853
+    },
+    {
+      "group": "e4",
+      "claim_id": "272",
+      "input_tokens": 1432,
+      "total_budget": 1944
+    },
+    {
+      "group": "e4",
+      "claim_id": "281",
+      "input_tokens": 1409,
+      "total_budget": 1921
+    },
+    {
+      "group": "e4",
+      "claim_id": "282",
+      "input_tokens": 1270,
+      "total_budget": 1782
+    },
+    {
+      "group": "e4",
+      "claim_id": "286",
+      "input_tokens": 1517,
+      "total_budget": 2029
+    },
+    {
+      "group": "e5",
+      "claim_id": "1",
+      "input_tokens": 1152,
+      "total_budget": 1664
+    },
+    {
+      "group": "e5",
+      "claim_id": "24",
+      "input_tokens": 1537,
+      "total_budget": 2049
+    },
+    {
+      "group": "e5",
+      "claim_id": "69",
+      "input_tokens": 1415,
+      "total_budget": 1927
+    },
+    {
+      "group": "e5",
+      "claim_id": "76",
+      "input_tokens": 1343,
+      "total_budget": 1855
+    },
+    {
+      "group": "e5",
+      "claim_id": "81",
+      "input_tokens": 1119,
+      "total_budget": 1631
+    },
+    {
+      "group": "e5",
+      "claim_id": "87",
+      "input_tokens": 1299,
+      "total_budget": 1811
+    },
+    {
+      "group": "e5",
+      "claim_id": "161",
+      "input_tokens": 1286,
+      "total_budget": 1798
+    },
+    {
+      "group": "e5",
+      "claim_id": "179",
+      "input_tokens": 1411,
+      "total_budget": 1923
+    },
+    {
+      "group": "e5",
+      "claim_id": "214",
+      "input_tokens": 1096,
+      "total_budget": 1608
+    },
+    {
+      "group": "e5",
+      "claim_id": "227",
+      "input_tokens": 1564,
+      "total_budget": 2076
+    }
+  ],
+  "max_input_tokens": 1739,
+  "adapters": {
+    "100": {
+      "path": "/home/admire/citation_integrity_member2/incoming/quality_v1_20261009/cmj_sarol_mbio_corrected_20261031/train/checkpoint-100",
+      "sha256": {
+        "adapter_config.json": "d5951f1c125680cc73a0031b5c20ffbfe7ce050eb2cf81fd1fd327adf5e68944",
+        "trainer_state.json": "4f58141498fd324bf9cb0935fed314edeb414a65562e95b44c0eabe9697b61f8",
+        "adapter_model.safetensors": "ab2bf2fccbda02d562ddfb0e8584aff8775417077a6b9569fdd0ce15cc01d9d7"
+      },
+      "weight_reference_available": false
+    },
+    "134": {
+      "path": "/home/admire/citation_integrity_member2/incoming/quality_v1_20261009/cmj_sarol_mbio_corrected_20261031/train/checkpoint-134",
+      "sha256": {
+        "adapter_config.json": "d5951f1c125680cc73a0031b5c20ffbfe7ce050eb2cf81fd1fd327adf5e68944",
+        "trainer_state.json": "9bc65fac92eee9f20d2ca4bf68083ec53a8dbffc0f95a8436fbbf71bcf953d9a",
+        "adapter_model.safetensors": "cabbde8d1027a2c7dcd61e7404c5028b7108ce6879252357f3e52b8281407f25"
+      },
+      "weight_reference_available": true
+    }
+  },
+  "model_shards": {
+    "model-00001-of-00018.safetensors": 3966730552,
+    "model-00002-of-00018.safetensors": 3043080328,
+    "model-00003-of-00018.safetensors": 2542796952,
+    "model-00004-of-00018.safetensors": 3988973152,
+    "model-00005-of-00018.safetensors": 2099339864,
+    "model-00006-of-00018.safetensors": 3979553696,
+    "model-00007-of-00018.safetensors": 2108759344,
+    "model-00008-of-00018.safetensors": 3979553696,
+    "model-00009-of-00018.safetensors": 2108759344,
+    "model-00010-of-00018.safetensors": 3979553696,
+    "model-00011-of-00018.safetensors": 2108759344,
+    "model-00012-of-00018.safetensors": 3979553696,
+    "model-00013-of-00018.safetensors": 2108759344,
+    "model-00014-of-00018.safetensors": 3979553696,
+    "model-00015-of-00018.safetensors": 2108759344,
+    "model-00016-of-00018.safetensors": 3979564040,
+    "model-00017-of-00018.safetensors": 2108759344,
+    "model-00018-of-00018.safetensors": 3392197344
+  },
+  "model_shards_check": "presence_and_sizes; full shard SHA256 not repeated",
+  "generation_config_sha256": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e",
+  "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:13:31) [GCC 14.3.0]",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "5.8.0",
+    "peft": "0.21.2",
+    "accelerate": "1.14.0",
+    "bitsandbytes": "0.50.2"
+  },
+  "gpu_inventory": "index, name, memory.used [MiB], memory.free [MiB], utilization.gpu [%]\n0, NVIDIA A100-PCIE-40GB, 6799 MiB, 33642 MiB, 99 %\n1, NVIDIA A100-PCIE-40GB, 6375 MiB, 34066 MiB, 14 %\n2, NVIDIA A100-PCIE-40GB, 24929 MiB, 15512 MiB, 0 %\n3, NVIDIA A100-PCIE-40GB, 12749 MiB, 27692 MiB, 0 %\n"
+}

@@ -1,0 +1,1358 @@
+{
+  "analysis_date": "2026-11-21",
+  "analyst": "Codex technical analysis; no new human semantic labels",
+  "scope": "E4 top20 annotated-document misses=12; E5 top20 annotated-sentence misses=9; sarol:dev only",
+  "script_sha256": "add541fd91e1e49229159ab8633f0d54a5aa889a0683b2570c6dab2b551a77dc",
+  "sources": {
+    "_route1_test_pair_publish_20261019/data/quality_v1/sarol/claims-dev-model.jsonl": "1efc1b9ddb77dbe79f3f80e511449b81c430fdc519652fb8584d39e4fae6cd4a",
+    "_route1_test_pair_publish_20261019/data/quality_v1/sarol/corpus.jsonl": "0d60d3addf7b450d7291fd1c68d27ab6e5b8b38c177f374ae2cce5bb1a2885d3",
+    "_route1_test_pair_publish_20261019/code/ly/build_sarol_inputs_v2.py": "2f4b32708646337b91064474d13b1769029038c5f72b8ec5059599329bc6e3af",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/inputs/Mbio_E4E5_Dev范围冻结_20261114.json": "4227af77308c31ea8947388269d37b169a3092a3d960c7b3f9b60377cc88b93b",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/launcher_snapshot.log": "521e08f5ad2c9a93e2dfc6f47f805eb4412b5df7bff6f9fd7ae4b8281b2048c2",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/launch_request.json": "a92958429412f442fe46ca0538a56946cb9e6cd7c88c802308e3d8379c695735",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/per_record_comparison.csv": "b26cdd860f11964ee563d60d96a5eaa9e5782ac64ac31e756e3c0638766f100f",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/preflight.json": "e7d2e570d4c6d855d373d303d01db1dad2ff5e003464ebeec0d201955bdab4fb",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/return_manifest.json": "48398020ab058815ceb33cfeaf19897ef5906510a11d5cb47aa9f77c337390d2",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/status.json": "a84e538ae593950c36887dbcf902c364defab8d5b233d34f616aa617153f99f0",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/summary.json": "b926a1a2c1bc970e21d6e28895712ab9486270503952aa514a22ce2e63b0d4c4",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e4/command.json": "0615a97bebdffcce28b05ed2033f005732a135fee0795a705b3f97e5922d6f93",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e4/exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e4/Mbio_corrected_ckpt100_e4_dev_metrics.json": "e8393e73bdb9f9e5032607eb285ccb0c93660d755a2645385a730cf1769f50c2",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e4/Mbio_corrected_ckpt100_e4_dev_predictions.jsonl": "93e30af861472628d8fa0ffe75c4464e474c8abc93f299ce3e038679e3a87f21",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e4/run.log": "677c005dc330c79e07c7e35ea119d2c902f7ab2d17786b86da4286b0ec4a45eb",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e5/command.json": "ee7a52d611b94b2b3b144e067e89a0930490b6d761b7897ae83130437cea62b2",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e5/exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e5/Mbio_corrected_ckpt100_e5_dev_metrics.json": "1bc0a3c04bb5f2996e4dbd3b1e8597579b1b1ef8977838ee2a5607a10139d694",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e5/Mbio_corrected_ckpt100_e5_dev_predictions.jsonl": "09d6095d354ce83f7274cb012eafa178f135ac43c7c7c2e9ed11a0c90d96e225",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt100_e5/run.log": "8ba2521dd9265a976336cfe3cc561e6a35392f9444783125cbb1572845a88ef9",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e4/command.json": "9111430fbec8426498076401a438e96a5a1f54c2afdaf250f5e5de22548a77e9",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e4/exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e4/Mbio_corrected_ckpt134_e4_dev_metrics.json": "1cf7cffa6ac9ae17f9a6390e53f8147f5bcde382ee01a3c1214eba0a35699600",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e4/Mbio_corrected_ckpt134_e4_dev_predictions.jsonl": "19d92e4620d2f4cb7ede65b94de041c02e1ba3a82b03976ad314c1cbf2881a96",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e4/run.log": "1a6c557d411e9ea8ec7990233d5a6dd82a8495c89c5cfc691772e6b5899c3c70",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e5/command.json": "a28bbfb8b866bc79ce58b78e455bcb01ecab3e1ee1656265929128f910090161",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e5/exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e5/Mbio_corrected_ckpt134_e5_dev_metrics.json": "ebe4568b18ca086cdb5d58780d237dc6636ecd52520be85f390d0c43790b99c2",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e5/Mbio_corrected_ckpt134_e5_dev_predictions.jsonl": "e1c3c97c80b1074c3f04b62a97d61fb5c14f9973786a939a3493fa78f0ff9c20",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/ckpt134_e5/run.log": "a3f788156ba03909dc764b6ae02bcd91f23105ac784a3f35cc8254ed11162734",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/eval_seeded.py": "86f54302faa7ce8abcf534acd8f386dcb31d9d9e77efe5345faeac999dbc57ca",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/identities.json": "e361d6e57624322a5eb843dffe9cb271d4b4472d56bedc368f6bfa95b83eaaa4",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/retrieval_diagnostics.json": "2d2674d5daa45afc177bd3a64b18c1a661d72a10469455a838a619bf2275b6c4",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/__main__.py": "b810c0682a2ddf7086039c7ccefa1bb1fa90969834b735d338677254d9699aa6",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/baseline/ckpt100.jsonl": "5918c9042c5ff7760fe6f39c5155488500df08ba7c4aaa2109d9f2bfff53b127",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/baseline/ckpt134.jsonl": "cad9c96c4355e1c174934a7440f0c7f44bbf3129caa73312f3da6a455e0336ff",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/baseline/subset34.inputs.top10.jsonl": "204fec7a4fde0a4d24200efac7a0be1a018bb3d095f2f94d758427b0792d88d9",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/inputs/e4.gold.jsonl": "7f947765cdb52eef0a70ed729035e1e6ac07aa3b6bffb0b8c326b2c1826c4a5b",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/inputs/e4.inputs.top20.jsonl": "b4af14a166a5af99780f3043c8bee7ad3fd16c7b2bf96ec99c629935bf42d568",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/inputs/e5.gold.jsonl": "6aac32b9cf956c6d5aef91825386548ab93dd71018e7ffaa47189141aa771768",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/inputs/e5.inputs.top20.jsonl": "b14b2c211e29c8fbf5f38a1c1c2e80595118ca6691d00dc6421221f6c3d80129",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/inputs/manifest.json": "45e46bb8d4c992f32573bddf4b35bccd448445a92581414e50bc1c345d05c985",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/inputs/prepare_mbio_e4e5_inputs_20261114.py": "6e57b94e773bac8e5e457f5231ff6134597f45c730b20e93bbcfa22266fd1dfe",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/code/cmj/route1_qwen38_eval_v1.py": "c5a5862512911c37bad0e131d8f7342658c78443f8c1df3a5b0e4ea81eaa1d42",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/code/shared/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/code/shared/route1_qwen38/data_contract.py": "93e881ea4a9d8dc92c897a87862a185bd5527ee58f31567472e29a8ef7261776",
+    "11.16-11.22/A100_E4E5_回传/mbio_e4e5_20261118T064653_728085Z/source/code/shared/route1_qwen38/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "checks": {
+    "frozen_source_hashes_matched": 4,
+    "frozen_model_inputs_reproduced": 34,
+    "independent_full_ranks_matched": 21,
+    "all_annotation_coordinates_stable": true,
+    "original_files_unchanged": true,
+    "model_inference_performed": false,
+    "gold_used_in_candidate_generation_or_scoring": false,
+    "new_model_inputs_written": false,
+    "new_human_or_joint_labels": false,
+    "train_or_test_modified": false
+  },
+  "counts": {
+    "e4": 12,
+    "e5": 9,
+    "all_gold_coordinates": 43,
+    "source_or_coordinate_absent_records": 0,
+    "records_with_annotated_text_already_visible_under_other_coordinate": 0,
+    "e4_first_doc_rank_min_max": [
+      23,
+      70
+    ],
+    "e4_first_gold_sentence_rank_min_max": [
+      23,
+      146
+    ],
+    "e5_first_gold_sentence_rank_min_max": [
+      29,
+      134
+    ],
+    "e5_minimum_sentence_distance_histogram": {
+      "1": 4,
+      "2": 2,
+      "3": 3
+    }
+  },
+  "interpretation_limits": [
+    "doc_id denotes an existing corpus record/block, not necessarily a distinct complete paper.",
+    "Observed cutoff exclusion is established; underlying semantic causes and optimal remedies are not proven.",
+    "Gold is used for retrospective diagnosis only. Neighbor distances are not a tested input variant or performance result.",
+    "No assumption that literal gold presence proves claim support or model evidence use.",
+    "No change to frozen top20, E2/E3 configuration, training membership or official results."
+  ],
+  "records": [
+    {
+      "sample_id": "sarol:dev:6",
+      "claim_id": 6,
+      "group": "e4",
+      "claim": "the mortality rate is higher in COVID-19 patients with alcohol-related liver disease and cirrhosis, increasing in line with the Child–Pugh class (A [19%], B [35%], C [51%] reaching up to 100% in patients presenting as acute-on-chronic liver failure [<|multi_cit|>].",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 299,
+      "cited_unit_count": 123,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 33,
+      "first_annotated_sentence_rank": 89,
+      "rank20_score": 18.77852484197754,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 31088,
+          "sentence_id_zero_based": 2,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "(B) Case fatality rates separated according to CLIF-C organ failure score (using EASL-Chronic Liver Failure Consortium organ failures definition).17",
+          "bm25_rank": 89,
+          "bm25_score": 11.307170982624953,
+          "query_term_contributions": {
+            "failure": 4.4048241354643585,
+            "liver": 2.995811034242654,
+            "b": 2.8122900653411835,
+            "to": 1.0942457475767582
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31089,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Among the 179 patients with cirrhosis and acute hepatic decompensation, 89 (50%) met criteria for ACLF.",
+          "bm25_rank": 133,
+          "bm25_score": 8.847905364736093,
+          "query_term_contributions": {
+            "patients": 2.4224760526794036,
+            "with": 2.095079260619213,
+            "the": 1.7249749842911446,
+            "cirrhosis": 1.5385830199128252,
+            "and": 1.066792047233507
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:12",
+      "claim_id": 12,
+      "group": "e4",
+      "claim": "registries of patients with cirrhosis and COVID-19, like SECURE-cirrhosis and COVID-Hep.net, reported a case fatality rate of 38%, which may be as high as 70% in the Child-Pugh C category[<|cit|>]",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 299,
+      "cited_unit_count": 123,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 25,
+      "first_annotated_sentence_rank": 37,
+      "rank20_score": 13.502509498662038,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 31004,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Mortality was 32% in patients with cirrhosis compared to 8% in those without (p <0.001).",
+          "bm25_rank": 153,
+          "bm25_score": 5.322697127588544,
+          "query_term_contributions": {
+            "cirrhosis": 1.5385830199128252,
+            "in": 1.5253364510264105,
+            "patients": 1.2112380263397018,
+            "with": 1.0475396303096065
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31004,
+          "sentence_id_zero_based": 1,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Mortality in patients with cirrhosis increased according to Child- Pugh class (A [19%], B [35%], C [51%]) and the main cause of death was from respiratory failure (71%).",
+          "bm25_rank": 37,
+          "bm25_score": 11.726240720769137,
+          "query_term_contributions": {
+            "c": 2.5028054237174926,
+            "and": 1.7322647781974352,
+            "a": 1.4744352424821856,
+            "of": 1.2849898830461206,
+            "cirrhosis": 1.2491812160764284,
+            "patients": 0.983408611117241,
+            "in": 0.948397516233368,
+            "with": 0.8505012809465093,
+            "the": 0.700256768952357
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:16",
+      "claim_id": 16,
+      "group": "e4",
+      "claim": "immunocompromised populations with COVID-19 have elevated risks of COVID-19 severity and morbidity and mortality (<|multi_cit|>)",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 299,
+      "cited_unit_count": 123,
+      "gold_coordinates_count": 1,
+      "first_annotated_doc_sentence_rank": 28,
+      "first_annotated_sentence_rank": 96,
+      "rank20_score": 7.408983599211374,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 31002,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Chronic liver disease (CLD) and cirrhosis are associated with immune dysregulation, leading to concerns that affected patients may be at risk of adverse outcomes following SARS-CoV-2 infection.",
+          "bm25_rank": 96,
+          "bm25_score": 3.225261000667005,
+          "query_term_contributions": {
+            "and": 1.7322647781974352,
+            "with": 0.8505012809465093,
+            "of": 0.6424949415230603
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:43",
+      "claim_id": 43,
+      "group": "e4",
+      "claim": "Patients with CLD and cirrhosis have systemic immunodeficiency, which places them at a higher risk for COVID-19. Data available from registries place the number of new decompensations at 45% and the mortality rate in such patients at 40%, which is higher in patients with advanced liver disease.<|multi_cit|>",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 299,
+      "cited_unit_count": 123,
+      "gold_coordinates_count": 3,
+      "first_annotated_doc_sentence_rank": 47,
+      "first_annotated_sentence_rank": 90,
+      "rank20_score": 20.89975369686792,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 31004,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Mortality was 32% in patients with cirrhosis compared to 8% in those without (p <0.001).",
+          "bm25_rank": 90,
+          "bm25_score": 12.68930665821598,
+          "query_term_contributions": {
+            "patients": 3.6337140790191054,
+            "in": 3.050672902052821,
+            "mortality": 2.371257396612015,
+            "with": 2.095079260619213,
+            "cirrhosis": 1.5385830199128252
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31004,
+          "sentence_id_zero_based": 3,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Compared to patients without CLD (n = 620), propensity-score-matched analysis revealed significant increases in mortality in those with Child-Pugh B (+20.0% [8.8%–31.3%]) and C (+38.1% [27.1%–49.2%]) cirrhosis.",
+          "bm25_rank": 101,
+          "bm25_score": 12.210464041536941,
+          "query_term_contributions": {
+            "patients": 2.658524896297704,
+            "in": 2.4612208497917676,
+            "mortality": 1.734876957111841,
+            "and": 1.5609886496673715,
+            "with": 1.5328174570016515,
+            "cld": 1.1363656895645702,
+            "cirrhosis": 1.1256695421020344
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31004,
+          "sentence_id_zero_based": 4,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Acute hepatic decompensation occurred in 46% of patients with cirrhosis, of whom 21% had no respiratory symptoms.",
+          "bm25_rank": 136,
+          "bm25_score": 10.442192328624117,
+          "query_term_contributions": {
+            "patients": 3.564889958389866,
+            "in": 2.2919823587478922,
+            "with": 2.055397550769439,
+            "cirrhosis": 1.5094415902191702,
+            "of": 1.0204808704977488
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:59",
+      "claim_id": 59,
+      "group": "e4",
+      "claim": "cirrhotic patients are also more likely to develop complications of COVID-19, including ARDS (28.6% to 52%)[<|other_cit|>], respiratory failure requiring mechanical ventilation (MV) (4% to 38%)[<|multi_cit|>]",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 299,
+      "cited_unit_count": 123,
+      "gold_coordinates_count": 3,
+      "first_annotated_doc_sentence_rank": 23,
+      "first_annotated_sentence_rank": 23,
+      "rank20_score": 8.149642570172372,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 31059,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Major outcomes according to liver disease stage.",
+          "bm25_rank": 114,
+          "bm25_score": 4.279897861331378,
+          "query_term_contributions": {
+            "to": 4.279897861331378
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31060,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Rates of major outcomes following SARS-CoV-2 infection in patients with CLD separated by liver disease stage.",
+          "bm25_rank": 178,
+          "bm25_score": 1.9646520556471605,
+          "query_term_contributions": {
+            "patients": 1.188296652796622,
+            "of": 0.7763554028505384
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31060,
+          "sentence_id_zero_based": 1,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Chi squared test for trend was used to compare outcome proportions between the stages of liver disease (CLD without cirrhosis, Child-Pugh A, Child-Pugh B, Child-Pugh C) including hospitalisation (p = 0.690), requirement for ICU (p <0.001), admission to ICU (p <0.001), RRT (p <0.001), invasive ventilation (p = 0.227), and death (p <0.001).",
+          "bm25_rank": 23,
+          "bm25_score": 8.062322983519968,
+          "query_term_contributions": {
+            "to": 3.0443305755778782,
+            "ventilation": 2.501589511887283,
+            "including": 2.0746938951826355,
+            "of": 0.4417090008721711
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:93",
+      "claim_id": 93,
+      "group": "e4",
+      "claim": "Several studies confirm the pandemic has worsened the overall mental health (see Huang, <|other_cit|>; Marques de Miranda et al., <|other_cit|>; Achterberg et al., <|other_cit|>; Daly and Robinson, <|cit|>; de Figueiredo et al., <|other_cit|>; Varma et al., <|other_cit|> for a brief account).",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 244,
+      "cited_unit_count": 105,
+      "gold_coordinates_count": 1,
+      "first_annotated_doc_sentence_rank": 44,
+      "first_annotated_sentence_rank": 44,
+      "rank20_score": 20.433619573962744,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 24001,
+          "sentence_id_zero_based": 8,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "This study identified substantial increases in distress in the US during the emergence of the COVID-19 crisis that largely diminished in the weeks that followed and suggests that population level resilience in mental health may be occurring in response to the pandemic.",
+          "bm25_rank": 44,
+          "bm25_score": 7.562395846996679,
+          "query_term_contributions": {
+            "the": 2.305435473704912,
+            "pandemic": 2.175456705927459,
+            "mental": 1.2003085056185612,
+            "health": 1.1419857405703138,
+            "and": 0.7392094211754336
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:95",
+      "claim_id": 95,
+      "group": "e4",
+      "claim": "COVID-19 mortality is reported to be affected by the economic status of the region where the disease occurs.<|cit|>",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 247,
+      "cited_unit_count": 79,
+      "gold_coordinates_count": 3,
+      "first_annotated_doc_sentence_rank": 60,
+      "first_annotated_sentence_rank": 60,
+      "rank20_score": 10.137135669804316,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 26004,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "The risk factors for infection and mortality are different.",
+          "bm25_rank": 60,
+          "bm25_score": 6.605532304740553,
+          "query_term_contributions": {
+            "the": 3.326007575345799,
+            "mortality": 3.2795247293947534
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 26004,
+          "sentence_id_zero_based": 1,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Our analysis shows that counties with more diverse demographics, higher population, education, income levels, and lower disability rates were at a higher risk of COVID-19 infection.",
+          "bm25_rank": 136,
+          "bm25_score": 2.4819153198898336,
+          "query_term_contributions": {
+            "covid-19": 1.5922925584197534,
+            "of": 0.8896227614700802
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 26004,
+          "sentence_id_zero_based": 2,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "However, counties with higher proportion with disability and poverty rates had a higher death rate.",
+          "bm25_rank": 156,
+          "bm25_score": 0,
+          "query_term_contributions": {},
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:149",
+      "claim_id": 149,
+      "group": "e4",
+      "claim": "They did not develop SARS and fully recovered within two weeks [<|cit|>,<|other_cit|>].",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 187,
+      "cited_unit_count": 73,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 44,
+      "first_annotated_sentence_rank": 71,
+      "rank20_score": 0.9597762336171427,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 40030,
+          "sentence_id_zero_based": 4,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Further, as suspected in recent COVID-19 patients (Kim et al., 2020, Xu et al., 2020), we detected the infectious viruses in urine and fecal specimens of virus-infected ferrets.",
+          "bm25_rank": 88,
+          "bm25_score": 0.5973124195230316,
+          "query_term_contributions": {
+            "and": 0.5973124195230316
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 40030,
+          "sentence_id_zero_based": 5,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "However, there are also limitations in the SARS-CoV-2 ferret model, as SARS-CoV-2 infected ferrets showed only mild clinical symptoms and relatively lower virus titers in lungs of infected animals than SARS-CoV-1-infected or MERS-CoV-infected hACE2 or hDPP4 transgenic mice (Glass et al., 2004 and Li et al., 2017).",
+          "bm25_rank": 71,
+          "bm25_score": 0.6666391359287878,
+          "query_term_contributions": {
+            "and": 0.6666391359287878
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:244",
+      "claim_id": 244,
+      "group": "e4",
+      "claim": "a few studies have found a negative association between conspiracy beliefs, both measured as a global trait and specific to COVID-19, and positive attitudes toward and adoption of COVID-19 protective behaviors [<|cit|>,<|other_cit|>]",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 179,
+      "cited_unit_count": 73,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 29,
+      "first_annotated_sentence_rank": 29,
+      "rank20_score": 8.324784729079875,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 38061,
+          "sentence_id_zero_based": 3,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "More broadly, this study underscores the need for the WHO and other public health bodies to continue working with social media campaigns to minimize the circulation of inaccurate information about COVID-19.",
+          "bm25_rank": 54,
+          "bm25_score": 6.434891754982778,
+          "query_term_contributions": {
+            "covid-19": 2.93859418695529,
+            "and": 1.9040970657831153,
+            "to": 1.129241558372256,
+            "of": 0.4629589438721166
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 38061,
+          "sentence_id_zero_based": 4,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "In line with recent media reporting that this conspiracy theory has been actively spread on Twitter [20], about 1 in 5 participants believed it to be “slightly likely,” “moderately likely,” or “extremely likely” that SARS-CoV-2 is a bioweapon developed by a government or terrorist organization.",
+          "bm25_rank": 29,
+          "bm25_score": 7.810635030875189,
+          "query_term_contributions": {
+            "conspiracy": 3.9224799390589107,
+            "a": 3.2082370012931714,
+            "to": 0.679918090523107
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:254",
+      "claim_id": 254,
+      "group": "e4",
+      "claim": "an online survey of 5974 residents from the US and UK, that found that 92% of the cohort would adopt hygiene related behaviors [<|cit|>]",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 179,
+      "cited_unit_count": 73,
+      "gold_coordinates_count": 3,
+      "first_annotated_doc_sentence_rank": 23,
+      "first_annotated_sentence_rank": 23,
+      "rank20_score": 8.171864905965785,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 38043,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Responses to the question “If you have a fever or cough and recently visited China, or spent time with someone who did, what would be the best course of action?” GP: general practitioner; A&E: accident and emergency (department).",
+          "bm25_rank": 61,
+          "bm25_score": 5.320321346226804,
+          "query_term_contributions": {
+            "would": 2.714367338522475,
+            "the": 0.9541570006417167,
+            "of": 0.8357734559442674,
+            "and": 0.816023551118345
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 38044,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "#### Preventing SARS-CoV-2 Infection",
+          "bm25_rank": 169,
+          "bm25_score": 0,
+          "query_term_contributions": {},
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 38045,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "A total of 92.6% (95% CI 91.6%-93.4%) of US participants and 86.0% (95% CI 84.7%-87.2%) of UK participants selected each of the following three responses as effective measures for preventing infection with SARS-CoV-2: washing your hands; avoiding close contact with people who are sick; and avoiding touching your eyes, nose, and mouth with unwashed hands (Figure 6).",
+          "bm25_rank": 23,
+          "bm25_score": 7.80210893786211,
+          "query_term_contributions": {
+            "92": 2.8620369021821617,
+            "of": 1.3156569353871406,
+            "uk": 1.2103316390751448,
+            "us": 1.1055522579009414,
+            "and": 0.8043187208794321,
+            "the": 0.5042124824372901
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:272",
+      "claim_id": 272,
+      "group": "e4",
+      "claim": "weekly or more frequent testing reduces the impact of false negative test results (<|cit|>, <|other_cit|>)",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 269,
+      "cited_unit_count": 86,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 28,
+      "first_annotated_sentence_rank": 84,
+      "rank20_score": 6.865366277376925,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 27034,
+          "sentence_id_zero_based": 3,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Second, we considered that not all individuals would want to or be able to participate in a SARS-CoV-2 screening program.",
+          "bm25_rank": 107,
+          "bm25_score": 2.052569130873936,
+          "query_term_contributions": {
+            "or": 2.052569130873936
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 27034,
+          "sentence_id_zero_based": 4,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Third, we assumed that the collection of samples for testing, if performed on a large scale, could result in imperfect sample collection, causing an increase in the false-negative rate, independent of an assay’s analytical sensitivity.",
+          "bm25_rank": 84,
+          "bm25_score": 2.854114052114912,
+          "query_term_contributions": {
+            "testing": 1.433709147895749,
+            "of": 0.7466050287801291,
+            "the": 0.6737998754390339
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:282",
+      "claim_id": 282,
+      "group": "e4",
+      "claim": "in [<|cit|>]. Notably, in [14], the relative number of cases under each testing scenario were not strongly influenced by use of an agent-based versus homogenous mixing modeling framework, which supports the use of a homogenous mixing model for our smaller-sca",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 269,
+      "cited_unit_count": 86,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 70,
+      "first_annotated_sentence_rank": 146,
+      "rank20_score": 14.172708855834175,
+      "minimum_distance_to_visible_same_doc_sentence": null,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 27035,
+          "sentence_id_zero_based": 2,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "We then examined scenarios of testing every 3 days and every 7 days, with either 50 or 75% of individuals participating, starting from a partially mitigated R0 = 1.5.",
+          "bm25_rank": 146,
+          "bm25_score": 5.130591365579479,
+          "query_term_contributions": {
+            "of": 2.4092461356420998,
+            "testing": 1.5883168800382426,
+            "a": 1.1330283498991367
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 27035,
+          "sentence_id_zero_based": 3,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "We found that testing 75% of individuals every 3 days was sufficient to drive the epidemic toward extinction within 6 weeks and reduce cumulative incidence by 88% and that other combinations also had successful but less rapid mitigating impacts, particularly when compared with no intervention (Fig. 6).",
+          "bm25_rank": 154,
+          "bm25_score": 4.926548664911974,
+          "query_term_contributions": {
+            "by": 1.5296823294426065,
+            "of": 1.3444625880066021,
+            "testing": 1.2434988250377368,
+            "the": 0.8089049224250285
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:1",
+      "claim_id": 1,
+      "group": "e5",
+      "claim": "Patients with cirrhosis are at risk of SARS-CoV-2 infection due to innate and humoral immune dysfunction [<|other_cit|>] with an increased risk of hospitalization, intensive care unit admission, and death [<|multi_cit|>].",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 299,
+      "cited_unit_count": 123,
+      "gold_coordinates_count": 3,
+      "first_annotated_doc_sentence_rank": 9,
+      "first_annotated_sentence_rank": 134,
+      "rank20_score": 14.06037141580388,
+      "minimum_distance_to_visible_same_doc_sentence": 3,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 31050,
+          "sentence_id_zero_based": 1,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "After excluding those with a previous liver transplant (n = 1), CLD (n = 8), those where hospitalisation or mortality status was unknown (n = 6), and cases <16 years old (n = 8), a total of 620 non-CLD cases remained (Fig. S1).",
+          "bm25_rank": 175,
+          "bm25_score": 4.024368978152916,
+          "query_term_contributions": {
+            "and": 1.4775100859572001,
+            "with": 1.4508454325621136,
+            "of": 1.0960134596336026
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31050,
+          "sentence_id_zero_based": 2,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "The non-CLD cohort differed significantly from the CLD cohort with regards to age, sex, ethnicity, smoking status, baseline serum creatinine, and rates of co-morbidities including heart disease, diabetes mellitus, HCC and non-HCC malignancy (Table S3).",
+          "bm25_rank": 134,
+          "bm25_score": 5.80089127567796,
+          "query_term_contributions": {
+            "and": 2.247731629661049,
+            "with": 1.5328174570016515,
+            "of": 1.1579376591952963,
+            "to": 0.862404529819963
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31057,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Within the total CLD cohort, 668 (90%) were hospitalised, 235 (32%) were judged to require ICU care, 177 (24%) were ultimately admitted to ICU, 132 (18%) received invasive ventilation, 32 (4%) commenced renal replacement therapy, and 150 (20%) died.",
+          "bm25_rank": 146,
+          "bm25_score": 5.244753028526374,
+          "query_term_contributions": {
+            "care": 2.573971131729203,
+            "and": 1.4775100859572001,
+            "to": 1.1932718108399716
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 9,
+              "sentence_id": 3,
+              "distance": 3,
+              "text": "Fifty-eight patients in the total CLD cohort were declined ICU admission despite having severe enough disease; this was due to intensive care being deemed inappropriate in 54 (93%) and lack of ICU availability in 4 (7%)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:24",
+      "claim_id": 24,
+      "group": "e5",
+      "claim": "PWLD and particularly those with cirrhosis seem to be in higher risk for severe COVID-19 course and death [<|multi_cit|>]",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 299,
+      "cited_unit_count": 123,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 5,
+      "first_annotated_sentence_rank": 34,
+      "rank20_score": 9.546909461765122,
+      "minimum_distance_to_visible_same_doc_sentence": 1,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 31090,
+          "sentence_id_zero_based": 1,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "As the severity of liver disease progresses from CLD without cirrhosis through to each Child-Pugh class of cirrhosis we observed a stepwise increased risk of all major adverse outcomes including ICU requirement and death.",
+          "bm25_rank": 34,
+          "bm25_score": 8.051938730183023,
+          "query_term_contributions": {
+            "risk": 2.174285114763512,
+            "death": 1.7819890563652603,
+            "cirrhosis": 1.6375508377511723,
+            "and": 1.583353312629798,
+            "to": 0.8747604086732804
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 31091,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Whilst patients with CLD without cirrhosis appear to have a similar risk of mortality following SARS-CoV-2 infection to patients without liver disease, patients with cirrhosis have an elevated risk (Fig. 5) with a mortality of 32% observed in the current study.",
+          "bm25_rank": 45,
+          "bm25_score": 7.556790993330352,
+          "query_term_contributions": {
+            "risk": 2.8814961785088267,
+            "cirrhosis": 1.513179888048552,
+            "with": 1.2251003398974258,
+            "to": 1.1592862212907318,
+            "in": 0.777728365584815
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 5,
+              "sentence_id": 7,
+              "distance": 7,
+              "text": "SARS- CoV-2 infection in patients with cirrhosis therefore appears to be a particularly lethal combination and represents the coming together of biological processes characterised by immune dysregulation in the context of viral infection and disordered coagulation."
+            },
+            {
+              "rank": 7,
+              "sentence_id": 3,
+              "distance": 3,
+              "text": "Despite modest sample sizes, the former study showed higher mortality in cirrhosis patients with SARS-CoV-2 compared with bacterial infection (34% vs. 17%; p = 0.03), and the latter study demonstrated a trend towards increased mortality in hospitalised cirrhosis patients with COVID-19 compared to those without (30% vs. 20%; p = 0.11)."
+            },
+            {
+              "rank": 12,
+              "sentence_id": 4,
+              "distance": 4,
+              "text": "Our observed rates of mortality in cirrhosis patients with COVID-19 (32%) also far exceeded those previously reported in hospitalised patients with cirrhosis in the era preceding COVID-19 (5-8%),20 , 21 and in patients with cirrhosis admitted with influenza (18%).22"
+            },
+            {
+              "rank": 17,
+              "sentence_id": 1,
+              "distance": 1,
+              "text": "Furthermore, in contrast to CLD patients without cirrhosis who display a striking age-related gradient for mortality with the highest risk of death in the 8th decade of life, mortality in patients with cirrhosis was more evenly distributed across age categories including a high mortality rate (31%) in those under 40 years (Fig. 3)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:69",
+      "claim_id": 69,
+      "group": "e5",
+      "claim": "Although existing longitudinal studies have shown that psychological problems increased during the early stages of the pandemic, it is still unclear how individuals' mental health changed a few months after the outbreak (<|multi_cit|>).",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 244,
+      "cited_unit_count": 105,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 6,
+      "first_annotated_sentence_rank": 70,
+      "rank20_score": 12.576735888481553,
+      "minimum_distance_to_visible_same_doc_sentence": 2,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 24001,
+          "sentence_id_zero_based": 5,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "On average psychological distress increased significantly by 0.27 standard deviations (95% CI [0.23,0.31], p < .001) from March 10–18 to April 1–14, 2020 as the COVID-19 crisis emerged and lockdown restrictions began in the US.",
+          "bm25_rank": 70,
+          "bm25_score": 6.59991236494919,
+          "query_term_contributions": {
+            "increased": 2.5055895058210065,
+            "the": 2.4880063415943847,
+            "psychological": 1.6063165175337988
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 6,
+              "sentence_id": 0,
+              "distance": 5,
+              "text": "There is growing concern that the COVID-19 crisis may have long-standing mental health effects across society particularly amongst those with pre- existing mental health conditions."
+            },
+            {
+              "rank": 10,
+              "sentence_id": 1,
+              "distance": 4,
+              "text": "In this observational population-based study, we examined how psychological distress changed following the emergence of the COVID-19 crisis in the United States and tested whether certain population subgroups were vulnerable to persistent distress during the crisis."
+            },
+            {
+              "rank": 17,
+              "sentence_id": 8,
+              "distance": 3,
+              "text": "This study identified substantial increases in distress in the US during the emergence of the COVID-19 crisis that largely diminished in the weeks that followed and suggests that population level resilience in mental health may be occurring in response to the pandemic."
+            }
+          ]
+        },
+        {
+          "doc_id": 24001,
+          "sentence_id_zero_based": 6,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Distress levels subsequently declined to mid- March levels by June 2020 (d = –0.31, 95% CI [–0.34, –0.27], p < .001).",
+          "bm25_rank": 154,
+          "bm25_score": 0,
+          "query_term_contributions": {},
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 6,
+              "sentence_id": 0,
+              "distance": 6,
+              "text": "There is growing concern that the COVID-19 crisis may have long-standing mental health effects across society particularly amongst those with pre- existing mental health conditions."
+            },
+            {
+              "rank": 10,
+              "sentence_id": 1,
+              "distance": 5,
+              "text": "In this observational population-based study, we examined how psychological distress changed following the emergence of the COVID-19 crisis in the United States and tested whether certain population subgroups were vulnerable to persistent distress during the crisis."
+            },
+            {
+              "rank": 17,
+              "sentence_id": 8,
+              "distance": 2,
+              "text": "This study identified substantial increases in distress in the US during the emergence of the COVID-19 crisis that largely diminished in the weeks that followed and suggests that population level resilience in mental health may be occurring in response to the pandemic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:76",
+      "claim_id": 76,
+      "group": "e5",
+      "claim": "the study in Daly and Robinson (<|cit|> that the negative perception in tweets",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 244,
+      "cited_unit_count": 105,
+      "gold_coordinates_count": 1,
+      "first_annotated_doc_sentence_rank": 1,
+      "first_annotated_sentence_rank": 70,
+      "rank20_score": 6.533435810604043,
+      "minimum_distance_to_visible_same_doc_sentence": 1,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 24001,
+          "sentence_id_zero_based": 2,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "We analyzed longitudinal nationally representative data from eight waves of the Understanding America Study (UAS) collected between March 10th and July 20th, 2020 (N = 7319 Observations = 46,145).",
+          "bm25_rank": 70,
+          "bm25_score": 4.331040603755289,
+          "query_term_contributions": {
+            "study": 2.0848786649782545,
+            "the": 1.3385974213380438,
+            "and": 0.9075645174389904
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 1,
+              "sentence_id": 8,
+              "distance": 6,
+              "text": "This study identified substantial increases in distress in the US during the emergence of the COVID-19 crisis that largely diminished in the weeks that followed and suggests that population level resilience in mental health may be occurring in response to the pandemic."
+            },
+            {
+              "rank": 12,
+              "sentence_id": 1,
+              "distance": 1,
+              "text": "In this observational population-based study, we examined how psychological distress changed following the emergence of the COVID-19 crisis in the United States and tested whether certain population subgroups were vulnerable to persistent distress during the crisis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:81",
+      "claim_id": 81,
+      "group": "e5",
+      "claim": "the PD during the pandemic was high among public (<|cit|>; <|other_cit|>)",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 244,
+      "cited_unit_count": 105,
+      "gold_coordinates_count": 1,
+      "first_annotated_doc_sentence_rank": 8,
+      "first_annotated_sentence_rank": 109,
+      "rank20_score": 4.533697007330765,
+      "minimum_distance_to_visible_same_doc_sentence": 1,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 24001,
+          "sentence_id_zero_based": 7,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Across the sociodemographic groups examined and those with pre-existing mental health conditions we observed a sharp rise in distress followed by a recovery to baseline distress levels.",
+          "bm25_rank": 109,
+          "bm25_score": 1.3607336619608008,
+          "query_term_contributions": {
+            "the": 1.3607336619608008
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 8,
+              "sentence_id": 8,
+              "distance": 1,
+              "text": "This study identified substantial increases in distress in the US during the emergence of the COVID-19 crisis that largely diminished in the weeks that followed and suggests that population level resilience in mental health may be occurring in response to the pandemic."
+            },
+            {
+              "rank": 15,
+              "sentence_id": 4,
+              "distance": 3,
+              "text": "Psychological distress was assessed using the standardized total score on the Patient Health Questionnaire-4 (PHQ-4)."
+            },
+            {
+              "rank": 19,
+              "sentence_id": 1,
+              "distance": 6,
+              "text": "In this observational population-based study, we examined how psychological distress changed following the emergence of the COVID-19 crisis in the United States and tested whether certain population subgroups were vulnerable to persistent distress during the crisis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:87",
+      "claim_id": 87,
+      "group": "e5",
+      "claim": "whether participants had ever received a psychiatric diagnosis, had previously been in psychotherapy, were currently in psychotherapy, and were currently taking medication for mental health problems. These variables were chosen as measures of pre-existing mental health problems and current psychological treatment needs, indicative of psychological burden (<|cit|>, <|other_cit|>).",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 244,
+      "cited_unit_count": 105,
+      "gold_coordinates_count": 4,
+      "first_annotated_doc_sentence_rank": 6,
+      "first_annotated_sentence_rank": 33,
+      "rank20_score": 16.10025529762516,
+      "minimum_distance_to_visible_same_doc_sentence": 2,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 24020,
+          "sentence_id_zero_based": 1,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Pre-existing mental health diagnoses",
+          "bm25_rank": 36,
+          "bm25_score": 14.05934706333358,
+          "query_term_contributions": {
+            "mental": 4.835134284572993,
+            "pre-existing": 4.624016761754526,
+            "health": 4.600196017006062
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 24021,
+          "sentence_id_zero_based": 0,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Participants indicated whether they had been diagnosed by a doctor or another healthcare professional with: anxiety disorder, attention-deficit hyperactivity disorder (ADHD), bipolar disorder, eating disorders, depressive disorders, obsessive compulsive disorder (OCD), post-traumatic stress disorder (PTSD), or schizophrenia/psychotic disorder.",
+          "bm25_rank": 35,
+          "bm25_score": 14.218076081834026,
+          "query_term_contributions": {
+            "had": 6.248367248476624,
+            "whether": 2.461938350980778,
+            "been": 2.325664306266085,
+            "participants": 1.8662521458985935,
+            "a": 1.3158540302119444
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 6,
+              "sentence_id": 3,
+              "distance": 3,
+              "text": "We examined distress levels during the COVID-19 crisis for those reporting any pre-existing mental health diagnosis and for specific mental health conditions."
+            },
+            {
+              "rank": 15,
+              "sentence_id": 2,
+              "distance": 2,
+              "text": "Mental health condition data was missing in a small portion of cases (≈2%) and we included a missing data dummy to retain these observations and maximize the sample size."
+            }
+          ]
+        },
+        {
+          "doc_id": 24029,
+          "sentence_id_zero_based": 1,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "27.5% of the sample reported being diagnosed with a mental health condition prior to the COVID-19 crisis.",
+          "bm25_rank": 65,
+          "bm25_score": 10.704951687071041,
+          "query_term_contributions": {
+            "mental": 3.5199846035598803,
+            "health": 3.348949212203493,
+            "of": 1.983298190761706,
+            "a": 1.852719680545962
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        },
+        {
+          "doc_id": 24029,
+          "sentence_id_zero_based": 2,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "On average, psychological distress levels were highest for those diagnosed with mental health conditions (M = 3.55, SD = 3.41), followed by those aged 18–35 (M = 2.68, SD = 3.26), those on low incomes (M = 2.38, SD = 3.18), and females (M = 2.35, SD = 3.04).",
+          "bm25_rank": 33,
+          "bm25_score": 14.398202229961328,
+          "query_term_contributions": {
+            "were": 4.606132573328408,
+            "psychological": 2.827752229347614,
+            "mental": 2.1705374722609316,
+            "health": 2.065071463788507,
+            "for": 1.3919840233185568,
+            "and": 1.3367244679173094
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": []
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:161",
+      "claim_id": 161,
+      "group": "e5",
+      "claim": "Viral RNA (but not an infectious virus) was also detected from the saliva, urine, feces, and rarely the lungs, kidney, and intestine [<|multi_cit|>].",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 187,
+      "cited_unit_count": 73,
+      "gold_coordinates_count": 2,
+      "first_annotated_doc_sentence_rank": 1,
+      "first_annotated_sentence_rank": 29,
+      "rank20_score": 9.998150041060613,
+      "minimum_distance_to_visible_same_doc_sentence": 1,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 40025,
+          "sentence_id_zero_based": 1,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Nasal turbinate, trachea, lung, kidney, and intestine tissues were collected using individual scissors to avoid cross contamination.",
+          "bm25_rank": 30,
+          "bm25_score": 8.75107389444034,
+          "query_term_contributions": {
+            "kidney": 3.8730364664499035,
+            "intestine": 3.436206007020251,
+            "and": 1.4418314209701861
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 1,
+              "sentence_id": 4,
+              "distance": 3,
+              "text": "At 8 dpi, viral RNA was still detected in nasal turbinate, trachea, lungs, kidney, and intestine (Figure 1B)."
+            },
+            {
+              "rank": 2,
+              "sentence_id": 3,
+              "distance": 2,
+              "text": "Viral RNA was also detected in intestine (0.93 log10 copies/g) and kidney (0.87 log10 copies/g) at 4 dpi."
+            },
+            {
+              "rank": 3,
+              "sentence_id": 5,
+              "distance": 4,
+              "text": "In correlation with viral RNA copy numbers (Figure 1B), the highest infectious virus titer was detected in nasal turbinate (3.23 log10 TCID50/g) and lung tissue (1.4 log10 TCID50/g) at 4 dpi, whereas infectious virus recovery failed from trachea, kidney, and intestine tissues, which carried less than 1.13 log10 viral RNA copies/g (Figure 1C)."
+            },
+            {
+              "rank": 10,
+              "sentence_id": 6,
+              "distance": 5,
+              "text": "Finally, infectious NMC-nCov02 was isolated from nasal turbinate (2.07 log10 TCID50/g) and trachea (1.07 log10 TCID50/g) at 8 dpi but not from other tissues at 8 dpi (Figure 1C)."
+            }
+          ]
+        },
+        {
+          "doc_id": 40025,
+          "sentence_id_zero_based": 2,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "The highest viral RNA levels were detected in nasal turbinate (4.2 log10 copies/g) and lung tissue (1.53 log10 copies/g) at 4 dpi.",
+          "bm25_rank": 29,
+          "bm25_score": 8.885999095946367,
+          "query_term_contributions": {
+            "detected": 2.4567404849613212,
+            "rna": 1.8571607526975218,
+            "the": 1.6699537304824186,
+            "viral": 1.6690806235304427,
+            "and": 1.2330635042746625
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 1,
+              "sentence_id": 4,
+              "distance": 2,
+              "text": "At 8 dpi, viral RNA was still detected in nasal turbinate, trachea, lungs, kidney, and intestine (Figure 1B)."
+            },
+            {
+              "rank": 2,
+              "sentence_id": 3,
+              "distance": 1,
+              "text": "Viral RNA was also detected in intestine (0.93 log10 copies/g) and kidney (0.87 log10 copies/g) at 4 dpi."
+            },
+            {
+              "rank": 3,
+              "sentence_id": 5,
+              "distance": 3,
+              "text": "In correlation with viral RNA copy numbers (Figure 1B), the highest infectious virus titer was detected in nasal turbinate (3.23 log10 TCID50/g) and lung tissue (1.4 log10 TCID50/g) at 4 dpi, whereas infectious virus recovery failed from trachea, kidney, and intestine tissues, which carried less than 1.13 log10 viral RNA copies/g (Figure 1C)."
+            },
+            {
+              "rank": 10,
+              "sentence_id": 6,
+              "distance": 4,
+              "text": "Finally, infectious NMC-nCov02 was isolated from nasal turbinate (2.07 log10 TCID50/g) and trachea (1.07 log10 TCID50/g) at 8 dpi but not from other tissues at 8 dpi (Figure 1C)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:179",
+      "claim_id": 179,
+      "group": "e5",
+      "claim": "SARS-CoV-2 infects ferrets, but fatalities have not been observed <|cit|>. The virus was detected in ferret nasal washes, saliva, urine, and feces, and airborne transmission was observed. However, viral replication in other organs was undetectable and did not lead to symptoms other than an increase in body temperat",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 187,
+      "cited_unit_count": 73,
+      "gold_coordinates_count": 1,
+      "first_annotated_doc_sentence_rank": 1,
+      "first_annotated_sentence_rank": 48,
+      "rank20_score": 18.197356773774747,
+      "minimum_distance_to_visible_same_doc_sentence": 3,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 40002,
+          "sentence_id_zero_based": 7,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Viral antigens were detected in nasal turbinate, trachea, lungs, and intestine with acute bronchiolitis present in infected lungs.",
+          "bm25_rank": 48,
+          "bm25_score": 12.903691311233356,
+          "query_term_contributions": {
+            "in": 4.027184897195895,
+            "detected": 2.819643859614566,
+            "and": 2.122812702211978,
+            "nasal": 2.0184169393542883,
+            "viral": 1.9156329128566292
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 1,
+              "sentence_id": 4,
+              "distance": 3,
+              "text": "Although fatalities were not observed, SARS- CoV-2-infected ferrets shed virus in nasal washes, saliva, urine, and feces up to 8 days post-infection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sample_id": "sarol:dev:227",
+      "claim_id": 227,
+      "group": "e5",
+      "claim": "in addition to confirming independently the findings by Laguette et al. and Hrecka et al. <|multi_cit|>, we provide further evidence for the role of SAMHD1 as interferon-induced factor restricting HIV-1 replication in monocytes, the progenitors of macrophages and dendritic cells",
+      "gold_label_unchanged": "NOT_ACCURATE",
+      "candidate_sentence_count": 209,
+      "cited_unit_count": 59,
+      "gold_coordinates_count": 1,
+      "first_annotated_doc_sentence_rank": 6,
+      "first_annotated_sentence_rank": 42,
+      "rank20_score": 12.027777162132347,
+      "minimum_distance_to_visible_same_doc_sentence": 3,
+      "observed_failure_stage": "BM25_RANK_BELOW_FROZEN_TOP20",
+      "annotated_sentences": [
+        {
+          "doc_id": 6001,
+          "sentence_id_zero_based": 7,
+          "in_frozen_corpus_and_cited_pool": true,
+          "source_coordinate_stable": true,
+          "text": "Thus, our findings reveal that macrophages are defended from HIV-1 infection by a mechanism that prevents an unwanted interferon response triggered by self nucleic acids, and uncover an intricate relationship between innate immune mechanisms that control response to self and to retroviral pathogens.",
+          "bm25_rank": 42,
+          "bm25_score": 10.057975259687067,
+          "query_term_contributions": {
+            "findings": 3.0744720116734143,
+            "macrophages": 1.5813990704890817,
+            "and": 1.4326303609347413,
+            "by": 1.4231159656606187,
+            "to": 1.3129274644730202,
+            "hiv-1": 1.2334303864561917
+          },
+          "top20_same_text_normalized_whitespace": [],
+          "top20_sentences_in_same_doc": [
+            {
+              "rank": 6,
+              "sentence_id": 1,
+              "distance": 6,
+              "text": "HIV-1 fails to transduce dendritic cells and has a reduced ability to transduce macrophages, due to an as yet uncharacterized mechanism that inhibits infection by interfering with efficient synthesis of viral cDNA3,4."
+            },
+            {
+              "rank": 9,
+              "sentence_id": 3,
+              "distance": 4,
+              "text": "Here we show that the inhibition of HIV-1 infection in macrophages involves the cellular SAM domain HD domain-containing protein 1 (SAMHD1)."
+            },
+            {
+              "rank": 14,
+              "sentence_id": 4,
+              "distance": 3,
+              "text": "Vpx relieves the inhibition of lentivirus infection in macrophages by loading SAMHD1 onto the CRL4DCAF1 E3 ubiquitin ligase, leading to highly efficient proteasome- dependent degradation of the protein."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

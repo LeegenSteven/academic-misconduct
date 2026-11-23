@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "pid": 1349278,
+  "completed_stages": [
+    "sampling_train",
+    "sampling_dev100",
+    "sampling_dev134"
+  ],
+  "test_run": false,
+  "current_stage": "sampling_dev134",
+  "finished_utc": "2026-11-21T11:35:00.549058+00:00",
+  "training_configs": 1,
+  "dev_units": 2,
+  "prediction_records": 632
+}

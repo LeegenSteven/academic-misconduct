@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/opt/miniconda3/bin/python",
+    "-u",
+    "/home/admire/mbio_e4e5_run_20261118.pyz",
+    "run",
+    "--output",
+    "/home/admire/citation_integrity_member2/incoming/quality_v1_20261009/mbio_e4e5_20261118T064653_728085Z",
+    "--model-path",
+    "/home/admire/models/Qwen3.8-27B",
+    "--train-root",
+    "/home/admire/citation_integrity_member2/incoming/quality_v1_20261009/cmj_sarol_mbio_corrected_20261031/train"
+  ],
+  "physical_gpu": 0,
+  "seed": 42,
+  "package_sha256": "5b5634585da21a184307d36f2e73585b24c62569db849158de0034759c434a8e",
+  "status": "launch_requested"
+}

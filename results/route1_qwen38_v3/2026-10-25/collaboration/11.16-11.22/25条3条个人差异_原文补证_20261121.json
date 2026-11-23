@@ -1,0 +1,443 @@
+{
+  "date": "2026-11-21",
+  "scope": "历史25条中的另3条个人意见差异，不是5条共同待核，也不是15条新样本",
+  "review_kind": "assistant_auxiliary_evidence_review_seen_prior_labels_not_blind",
+  "current_entry": "11.9-11.15/25条版本核对与51条来源勾稽_20261110.md",
+  "sources": [
+    {
+      "key": "W4387330299",
+      "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+      "sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+      "bytes": 4719776,
+      "pdf_pages": 25
+    },
+    {
+      "key": "W4406218056",
+      "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4406218056.pdf",
+      "sha256": "1b40455242a94b3d786084cb8ef3e3369bf77f6a321f8b76b4fcb4413aa9518f",
+      "bytes": 1628138,
+      "pdf_pages": 8
+    },
+    {
+      "key": "W4392783225",
+      "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4392783225.pdf",
+      "sha256": "6ffb57fa30c49b4d3187c2aa28b83afa76e456f71483bb3488bbcdc572f38d93",
+      "bytes": 829583,
+      "pdf_pages": 21
+    },
+    {
+      "key": "W1968850365",
+      "file": "10.26-10.31/成员3交接/语义来源/fulltext/W1968850365.pdf",
+      "sha256": "d9d6f549dbfbb6134de8a09a1ae62c085a52f4678293570bbd7fbfc5d82554ea",
+      "bytes": 3953913,
+      "pdf_pages": 15
+    },
+    {
+      "key": "W1968850365_journal",
+      "file": "11.16-11.22/W1968850365_Nature2014_作者大学期刊版.pdf",
+      "sha256": "ba52fa8821aee23d79a49976e302c978f4cfa872baff2c2d41ad246ece47c935",
+      "bytes": 1690776,
+      "pdf_pages": 4
+    }
+  ],
+  "new_journal_pdf": {
+    "file": "11.16-11.22/W1968850365_Nature2014_作者大学期刊版.pdf",
+    "url": "https://clelandlab.uchicago.edu/pdf/barends%20benchmark%20nature%202014.pdf",
+    "retrieved_date": "2026-11-21",
+    "content_type": "application/pdf",
+    "sha256": "ba52fa8821aee23d79a49976e302c978f4cfa872baff2c2d41ad246ece47c935",
+    "doi": "10.1038/nature13171",
+    "title": "Superconducting quantum circuits at the surface code threshold for fault tolerance",
+    "journal": "Nature",
+    "year": 2014,
+    "volume": 508,
+    "printed_pages": [
+      500,
+      501,
+      502,
+      503
+    ],
+    "identity_status": "JOURNAL_LAYOUT_AND_BIBLIOGRAPHIC_IDENTITY_VERIFIED_AUTHOR_UNIVERSITY_COPY",
+    "publisher_byte_equivalence_claimed": false,
+    "preprint_retained": true,
+    "supplementary_information_included": false,
+    "new_unique_edge_count": 0
+  },
+  "public_source_checks": [
+    {
+      "url": "https://www.nature.com/articles/nature13171",
+      "result": "Search returned publisher metadata matching DOI/title/volume/pages; direct open redirected to inaccessible idp page. Not used as accessed full text."
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-981-16-6624-7_1",
+      "result": "Publisher preview accessible: Shweta Bondre/Uma Yadav; 2022; pages1–10; abstract describes CNN-based flower classification; subscription text requires institutional access. Full text not acquired.",
+      "scope": "identity/abstract only; no chapter-level XGBoost conclusion"
+    }
+  ],
+  "records": [
+    {
+      "citation_id": "M3-W4387330299-W1968850365",
+      "prior_chen_label": "IRRELEVANT",
+      "prior_liyun_label": null,
+      "original_scope": {
+        "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+        "file_sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+        "pdf_page_1based": 1,
+        "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+        "char_start": 3122,
+        "char_end_exclusive": 3512,
+        "text": "Then the process of fault tolerance means the ability to manage the continuous interruption of the components and the ability to manage the despite and the operating the computer system and the networking that enables the fault tolerance is proposed. Here the process of maintaining the hardware and the software errors and the induction of the changes in the physical analysis is done [ 2]",
+        "text_sha256": "1eb25dfdb2726e18c68375af762062620487cdc2a254553b6b7a9a71cd4dd461",
+        "occurrences_on_page": 1,
+        "selected_occurrence_1based": 1
+      },
+      "prior_locator": {
+        "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+        "sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+        "pdf_page_1based": 1,
+        "char_start": 3129,
+        "char_end_exclusive": 3519,
+        "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+        "text": "Then the process of fault tolerance means the ability to manage the continuous interruption of the components and the ability to manage the despite and the operating the computer system and the networking that enables the fault tolerance is proposed. Here the process of maintaining the hardware and the software errors and the induction of the changes in the physical analysis is done [ 2]"
+      },
+      "technical_status": "EVIDENCE_SUPPLEMENT_COMPLETE_HUMAN_SCOPE_PENDING",
+      "assistant_suggested_label": null,
+      "new_human_label": null,
+      "joint_written": false,
+      "score_written": false,
+      "additional_evidence": [
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+          "file_sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+          "pdf_page_1based": 1,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 3514,
+          "char_end_exclusive": 3825,
+          "text": "Here some of the main tol- erance that has been enabled for the reverse and the strike- slip has been enabled for the analysis is done. This makes the backups and the storing of the data to maintain the operations and the mirroring the identical operating system to produce the data and the information sharing.",
+          "text_sha256": "905228f40f04b01b72c18f0df18ed557cf4603f38937d7b571d12eaadf260de1",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+          "file_sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+          "pdf_page_1based": 22,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 712,
+          "char_end_exclusive": 912,
+          "text": "2. Barends, R., Kelly, J., Megrant, A., et al. (2014). Supercon- ducting quantum circuits at the surface code threshold for fault tolerance. Nature, 508 , 500–503. https://doi.org/10.1038/ nature13171",
+          "text_sha256": "4f992502e08a77fcdc114ecd4cae890b8faac22f67a92f843c34a5f2fa72f2ef",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "11.16-11.22/W1968850365_Nature2014_作者大学期刊版.pdf",
+          "file_sha256": "ba52fa8821aee23d79a49976e302c978f4cfa872baff2c2d41ad246ece47c935",
+          "pdf_page_1based": 1,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 560,
+          "char_end_exclusive": 601,
+          "text": "protect fragile quantum states from error",
+          "text_sha256": "012259dc697a2bd4822d7bb1db4ea703bb6cb0592910f1769c6f05e9d37ce9e9",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "11.16-11.22/W1968850365_Nature2014_作者大学期刊版.pdf",
+          "file_sha256": "ba52fa8821aee23d79a49976e302c978f4cfa872baff2c2d41ad246ece47c935",
+          "pdf_page_1based": 4,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 14,
+          "char_end_exclusive": 41,
+          "text": "single- and two-qubit gates",
+          "text_sha256": "b0d3cf834cb685924b8e35c3ce2140ea053739a54efd75b8c93602644bc1704f",
+          "occurrences_on_page": 2,
+          "selected_occurrence_1based": 1
+        }
+      ],
+      "findings": [
+        "新取得作者大学公开保存的期刊版主文4页（印刷500–503）；题名、DOI、作者、卷页与[2]书目一致。原15页相关预印本保留，不声称两版逐句相同。",
+        "备份/镜像在[2]标记之后，且位于既有冻结片段之外；可以另议扩大范围，但本次不自动扩大。",
+        "期刊版确有量子硬件错误保护内容；不能只按领域不同定IRRELEVANT，也不能将其直接视为具体网络维护依据。"
+      ],
+      "remaining_decision": "先按[2]前原片段明确具体命题；若纳入后文备份/镜像，需明确范围变更。新期刊版解决来源版本缺口，不能替代分类决定。"
+    },
+    {
+      "citation_id": "M3-W4406218056-W4387330299",
+      "prior_chen_label": "NOT_ACCURATE",
+      "prior_liyun_label": null,
+      "original_scope": {
+        "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4406218056.pdf",
+        "file_sha256": "1b40455242a94b3d786084cb8ef3e3369bf77f6a321f8b76b4fcb4413aa9518f",
+        "pdf_page_1based": 4,
+        "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+        "char_start": 2645,
+        "char_end_exclusive": 2871,
+        "text": "One promising area is the improvement of dynamic visitor routing algorithms. These algorithms can optimize site visitor flows in actual time, making sure that information packets take the most green paths via the network [35].",
+        "text_sha256": "ed564d2184dc699948ec7e7ea5eef9fc4f03740059a44ae2f1aad292f873d124",
+        "occurrences_on_page": 1,
+        "selected_occurrence_1based": 1
+      },
+      "prior_locator": {
+        "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4406218056.pdf",
+        "sha256": "1b40455242a94b3d786084cb8ef3e3369bf77f6a321f8b76b4fcb4413aa9518f",
+        "pdf_page_1based": 4,
+        "char_start": 2645,
+        "char_end_exclusive": 2872,
+        "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+        "text": "One promising area is the improvement of dynamic visitor routing algorithms. These algorithms can optimize site visitor flows in actual time, making sure that information packets take the most green paths via the network [35]. "
+      },
+      "technical_status": "EVIDENCE_SUPPLEMENT_COMPLETE_HUMAN_SCOPE_PENDING",
+      "assistant_suggested_label": null,
+      "new_human_label": null,
+      "joint_written": false,
+      "score_written": false,
+      "additional_evidence": [
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4406218056.pdf",
+          "file_sha256": "1b40455242a94b3d786084cb8ef3e3369bf77f6a321f8b76b4fcb4413aa9518f",
+          "pdf_page_1based": 4,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 1899,
+          "char_end_exclusive": 2103,
+          "text": "Future solutions may also include the development of dynamic traffic rout- ing algorithms that optimize site visitor flows in real-time, decreasing latency and packet loss while balancing community loads.",
+          "text_sha256": "3ef44ead95008b77ef6663941fed0aa79a55d61e793e9dd26c32dc6e519ca35f",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4406218056.pdf",
+          "file_sha256": "1b40455242a94b3d786084cb8ef3e3369bf77f6a321f8b76b4fcb4413aa9518f",
+          "pdf_page_1based": 4,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 2872,
+          "char_end_exclusive": 2996,
+          "text": "This dynamic approach can notably enhance QoS by reducing latency, minimizing packet loss, and balancing network loads [33].",
+          "text_sha256": "9f9fb90948e3f513cc75382783a0ac6ed3839dbde0479bb20ceecd7c49d5ed75",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4406218056.pdf",
+          "file_sha256": "1b40455242a94b3d786084cb8ef3e3369bf77f6a321f8b76b4fcb4413aa9518f",
+          "pdf_page_1based": 8,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 408,
+          "char_end_exclusive": 593,
+          "text": "[35] Aruna R et al. Coalescing novel QoS routing with fault tolerance for improving QoS parameters in wireless ad-hoc network using craft protocol. Wireless Networks. 2024;30(2):711-735",
+          "text_sha256": "1b5404516e086293a567c636e27827a08a5c0112db5b1df97fa59046ef945f82",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+          "file_sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+          "pdf_page_1based": 5,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 3486,
+          "char_end_exclusive": 4381,
+          "text": "For each real-time application, calculate the jitter for each possible path using the following steps, Determine the available paths between the source and destination nodes, then calculate the jitter for each path using historical data or real-time measure- ments. Then, sort the paths in order of increasing jitter [ 19]. Select the path with the lowest jitter from the sorted list for each real-time application. Reserve network resources for the selected path, such as bandwidth and buffer space.For non-real-time applications, route trafﬁc using the standard QoS routing algorithm. Weighted Fair Queueing (WFQ) is a commonly used QoS routing algorithm that assigns weights to trafﬁc ﬂows based on their requirements. It prioritizes ﬂows, allocates bandwidth proportionally, and ensures fair resource sharing. Other QoS routing algo- rithms include SPF with QoS extensions, QoS-RP, and RSVP.",
+          "text_sha256": "cd73f40a7b2679bfaea48ed05854d373a00ea86ce7e621809d7e0dac4ddd6a0e",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+          "file_sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+          "pdf_page_1based": 14,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 1248,
+          "char_end_exclusive": 1683,
+          "text": "To optimize QoS parameters in ad-hoc wireless networks, focus on routing optimization, power management, channel allocation, MAC protocol optimization, quality-aware routing metrics, etc., In the ﬁrst step, we analyze the novel QoS routing using factors such as Jitter, packet arrival time, Execution time, and delay. In addition, the novel fault tolerance is based on fault isolation, fault detection, data redundancy, and robustness.",
+          "text_sha256": "e47c5a11c9b4fb92559b6593f6204682d25897284a41c6d14ff8aa18596c11e6",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+          "file_sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+          "pdf_page_1based": 6,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 56,
+          "char_end_exclusive": 290,
+          "text": "It is a simpliﬁed method for particular network topologies and QoS requirements. The actual implementation may require additional logic to handle network congestion, dynamically adjust routing paths, or handle failures in the network.",
+          "text_sha256": "701717307ec8986fcdaf94c53a41961ca14dc7d7a747cec84c3cda65fc3ce6df",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        }
+      ],
+      "findings": [
+        "同节前文明写dynamic traffic routing，支持以网络流量理解visitor；这不是新增或替换施引原句。",
+        "[35]后降低时延、丢包和负载平衡句标为[33]，本轮将其作为上下文单列，不自动并给[35]。",
+        "被引p5有实时jitter选路、资源预留；p6紧接说明该方法简化，实际动态调路可能需要额外逻辑。不能将方法描述升级为已验证的实时全局最优路径。",
+        "green paths的具体目标仍未定义；不自动译成节能路径，也不用最低jitter证明most green。"
+      ],
+      "remaining_decision": "明确green的含义及是否仅评价实时路径优化这个限定分句；整句意见差异保留。"
+    },
+    {
+      "citation_id": "M3-W4392783225-W4387330299",
+      "prior_chen_label": "NOT_ACCURATE",
+      "prior_liyun_label": null,
+      "original_scope": {
+        "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4392783225.pdf",
+        "file_sha256": "6ffb57fa30c49b4d3187c2aa28b83afa76e456f71483bb3488bbcdc572f38d93",
+        "pdf_page_1based": 3,
+        "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+        "char_start": 464,
+        "char_end_exclusive": 665,
+        "text": "Lastly, XGBoost, an eXtreme Gradient Boosting algorithm, employs decision trees within a gradient boosting framework, offering high efficiency, accuracy, and versatility for various data types[18][19].",
+        "text_sha256": "8be7997e8e40b4f4d4d100b6e74e1a71ba1d18003f13e14c33dc56b06034ba88",
+        "occurrences_on_page": 1,
+        "selected_occurrence_1based": 1
+      },
+      "prior_locator": {
+        "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4392783225.pdf",
+        "sha256": "6ffb57fa30c49b4d3187c2aa28b83afa76e456f71483bb3488bbcdc572f38d93",
+        "pdf_page_1based": 3,
+        "char_start": 464,
+        "char_end_exclusive": 666,
+        "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+        "text": "Lastly, XGBoost, an eXtreme Gradient Boosting algorithm, employs decision trees within a gradient boosting framework, offering high efficiency, accuracy, and versatility for various data types[18][19]. "
+      },
+      "technical_status": "EVIDENCE_SUPPLEMENT_COMPLETE_HUMAN_SCOPE_PENDING",
+      "assistant_suggested_label": null,
+      "new_human_label": null,
+      "joint_written": false,
+      "score_written": false,
+      "additional_evidence": [
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4392783225.pdf",
+          "file_sha256": "6ffb57fa30c49b4d3187c2aa28b83afa76e456f71483bb3488bbcdc572f38d93",
+          "pdf_page_1based": 18,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 1917,
+          "char_end_exclusive": 2133,
+          "text": "[18] R. Aruna et al., “Coalescing novel QoS routing with fault tolerance for improving QoS parameters in wireles s Ad -Hoc network using craft protocol,” Wireless Networks, Oct. 2023, doi: 10.1007/s11276-023-03515-1.",
+          "text_sha256": "163149ab7190b4d2df3e252d8d070c74fd62c9fe7d74c641c494866d56812d72",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4392783225.pdf",
+          "file_sha256": "6ffb57fa30c49b4d3187c2aa28b83afa76e456f71483bb3488bbcdc572f38d93",
+          "pdf_page_1based": 18,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 2134,
+          "char_end_exclusive": 2299,
+          "text": "[19] S. Bondre and U. Yadav, “Automated Flower Species Identification by Using Deep Convolution Neural Network,” 2022, pp. 1 –10. doi: 10.1007/978 -981-16- 6624-7_1.",
+          "text_sha256": "4ccec1227f1c2d3caad4cae9e68c116deeb0633e1af2f0b4ab7cf018866aaa88",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+          "file_sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+          "pdf_page_1based": 11,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 362,
+          "char_end_exclusive": 1340,
+          "text": "Then prepare the data for machine learning by normalizing and transforming the features, such as delay, into a machine-readable format. Also, split the data into training and testing sets [ 26]. Train a machine learning model using the training data, and the model should be trained to predict the delay for each possible path given the network topology and QoS metrics. Evaluate the performance of the model using the testing data. Evaluate data performance using testing data through accuracy metrics, error metrics, cross-validation, perfor- mance plots, and domain-speciﬁc evaluation. These meth- ods assess accuracy, measure discrepancies, validate models, and guide decision-making. Incorporate the trained model into the QoS routing algorithm. For each real-time application, use the model to predict the delay for each possible path and select the path with the lowest predicted delay. Reserve network resources for the selected path, such as bandwidth and buffer space.",
+          "text_sha256": "d8a209146809208f6fa6579ad7ef3876ac8a63e2c77c1ac29b0a5de19761e870",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+          "file_sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+          "pdf_page_1based": 2,
+          "offset_basis": "whitespace-normalized pypdf page text; zero-based Unicode code points; end exclusive",
+          "char_start": 3186,
+          "char_end_exclusive": 3604,
+          "text": "Monika et al. [ 9] considers about analysis of the random user the GMPLS network has been proposed and for the analysis of the decision tree work the Data protection algorithm work has been enabled for the optical networks. Then the probability of the blocking the latency and the parameters has been proposed. This results the RSA that reduces the latency and the enhancement for the data protection has been enabled.",
+          "text_sha256": "396222c2d871e31f6537c9d2e1eab9c16c03055106e5fbf773c92c89fe08b968",
+          "occurrences_on_page": 1,
+          "selected_occurrence_1based": 1
+        }
+      ],
+      "findings": [
+        "[18]指中心QoS论文，[19]指另一篇DCNN花卉识别会议论文。两标记并列不自动分配支持份额。",
+        "中心p11存在ML延迟预测及Train/Test流程，p2存在决策树相关文献综述；未定位XGBoost特定机制和所引性能证据。词检索仅作线索，不单独作为判错依据。",
+        "本轮核到[19]出版方身份与摘要；当前页面仅开放摘要/书目和订阅访问入口，未取得其全文，不以摘要中CNN描述排除全文可能涉及XGBoost。",
+        "原施引句描述XGBoost一般能力，未声称中心论文完成花卉实验；不能把缺花卉实验当作这条判错的独立理由。"
+      ],
+      "remaining_decision": "如明确仅评[18]对XGBoost特定机制/性能的支持，可集中另议；未明确前仍保留组引范围待核，不自动转用[19]证据。"
+    }
+  ],
+  "keyword_search": {
+    "method": "case-insensitive literal substring on whitespace-normalized pypdf text, all25pages; not a semantic absence proof",
+    "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+    "results": {
+      "xgboost": [],
+      "gradient boost": [],
+      "decision tree": [
+        {
+          "pdf_page_1based": 2,
+          "count": 1
+        }
+      ],
+      "machine learning": [
+        {
+          "pdf_page_1based": 2,
+          "count": 3
+        },
+        {
+          "pdf_page_1based": 11,
+          "count": 2
+        },
+        {
+          "pdf_page_1based": 23,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "verification": {
+    "existing_source_hashes_matched": 4,
+    "new_pdf_pages_visually_checked": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "center_pages_visually_checked": [
+      1,
+      2,
+      5,
+      6,
+      11,
+      14,
+      22
+    ],
+    "chapter_pages_visually_checked": [
+      4,
+      8
+    ],
+    "iris_pages_visually_checked": [
+      3,
+      18
+    ],
+    "three_original_scopes_exactly_reproduced": true,
+    "new_human_or_joint_assignments": 0,
+    "protected_files": {
+      "10.26-10.31/route1_25_fulltext_review_confirmation_20261101.csv": "d1764615cf4181c044b067bb609eb53a2c096fd78fa91614d771db6986a44e61",
+      "11.2-11.8/原51条中25条/02_25条逐ID版本核对_20261110.csv": "4824392f96d616a65813be897504d7745694068a8833596572ddb88e9c8a1187",
+      "10.26-10.31/route1_25_fulltext_review_liyun_chen_20261101.xlsx": "6432219661b0f3caeea5773bb7387bf5a5b5af26d7194a8be56ea0b53a6fce98",
+      "10.26-10.31/李云25条个人意见确认_20261101.json": "90b136f912e616c26934652c2c5ab3c0387555260cf0b4795c2f280c6356c318",
+      "11.2-11.8/51条引用边_全文补充进展_20261103.json": "d9eb4ab7f3a498e72abbffe92a48a8de3173b787414a2ab0508978f2d16bad59",
+      "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+      "10.26-10.31/成员3交接/语义来源/fulltext/W4406218056.pdf": "1b40455242a94b3d786084cb8ef3e3369bf77f6a321f8b76b4fcb4413aa9518f",
+      "10.26-10.31/成员3交接/语义来源/fulltext/W4392783225.pdf": "6ffb57fa30c49b4d3187c2aa28b83afa76e456f71483bb3488bbcdc572f38d93",
+      "10.26-10.31/成员3交接/语义来源/fulltext/W1968850365.pdf": "d9d6f549dbfbb6134de8a09a1ae62c085a52f4678293570bbd7fbfc5d82554ea",
+      "11.16-11.22/W1968850365_Nature2014_作者大学期刊版.pdf": "ba52fa8821aee23d79a49976e302c978f4cfa872baff2c2d41ad246ece47c935"
+    },
+    "text_extractor": {
+      "library": "pypdf",
+      "version": "6.21.4",
+      "python_version": "3.12.14",
+      "normalization": "single-space join of str.split(); original ligatures and extracted glyphs retained",
+      "fontTools_available": false,
+      "locator_note": "本轮原句均精确匹配；重提取字符偏移与旧表不同，分别保存。本轮偏移仅用于当前提取器输出，不覆盖原定位，不把偏移差异当作原文变化。"
+    }
+  },
+  "handoff_status": "PREPARED_NOT_SENT"
+}

@@ -1,0 +1,38 @@
+{
+  "version": "mbio_e2_weighted_20261118",
+  "na_weights": [
+    1.5,
+    2.0
+  ],
+  "seed": 42,
+  "fresh_base_each_config": true,
+  "train_records": 2141,
+  "dev_records": 316,
+  "input_candidates": 10,
+  "max_length": 5120,
+  "max_new_tokens": 512,
+  "epochs": 1,
+  "microbatch": 1,
+  "gradient_accumulation": 16,
+  "lr": 0.0001,
+  "save_checkpoints": [
+    100,
+    134
+  ],
+  "objective": "sum_i(w_i * sum_assistant_tokens CE_i) / actual unweighted effective-token window N",
+  "new_training_configs": 2,
+  "dev_evaluation_units": 4,
+  "auto_extend_to_other_experiments": false,
+  "overall_budget_limit": 6,
+  "stop_rule": "Stop path after 3 consecutive configs without simultaneous Macro-F1/NA recall improvement; this package runs only two configs.",
+  "suggested_gates_not_final": {
+    "macro_f1": 0.597,
+    "na_recall": 0.5545,
+    "etiquette_recall": 0.7,
+    "non_etiquette_na_recall": 0.44,
+    "accurate_recall": 0.8,
+    "invalid_count": 0
+  },
+  "test_run": false,
+  "auto_checkpoint_promotion": false
+}

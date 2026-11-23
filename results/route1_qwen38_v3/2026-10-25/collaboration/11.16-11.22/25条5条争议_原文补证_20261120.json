@@ -1,0 +1,452 @@
+{
+  "date": "2026-11-20",
+  "batch": "historical_25_of_51_scope5",
+  "review_type": "ASSISTANT_NONBLIND_SOURCE_AND_SCOPE_FOLLOWUP",
+  "central_pdf": {
+    "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4387330299.pdf",
+    "sha256": "789b4db595c380f8615f3efc31cf568f8614ec4b298a43b724e9641e904e026e",
+    "pages": 25,
+    "doi": "10.1007/s11276-023-03515-1",
+    "retraction": "PDF visibly marked RETRACTED ARTICLE; not used as a semantic judgment reason"
+  },
+  "basis": {
+    "prior_scope_csv": "10.26-10.31/paper_pair_semantic_evidence_v5_assistant_fulltext_review25_20261101.csv",
+    "prior_scope_csv_sha256": "abb03936351d04fabbc91f4f5b76455a1d8c3ed4d296c946c75998601bb973a4",
+    "current_personal_summary": "6 ACCURATE / 5 NOT_ACCURATE / 9 IRRELEVANT / 5 PENDING",
+    "other_three_personal_disagreements": "preserved separately; outside this batch"
+  },
+  "checks": {
+    "unique_edges": 5,
+    "citation_occurrences": 10,
+    "exact_prior_scope_matches": 10,
+    "fulltext_hash_matches_to_prior_table": 6,
+    "bibliography_visual_checked_page": 23,
+    "central_pages_visually_checked": [
+      3,
+      5,
+      6,
+      11,
+      12,
+      13,
+      14,
+      23
+    ],
+    "moreau_pages_visually_checked": [
+      3,
+      6,
+      13
+    ],
+    "pdf_extraction_note": "pypdf reported optional fontTools absence for CFF fonts; English scopes exactly match prior 10 strings and rendered pages were inspected; formula extraction not relied on",
+    "human_labels_changed": 0,
+    "joint_labels_added": 0,
+    "model_runs": 0,
+    "source_excerpt_count": 14
+  },
+  "limits": [
+    "Source and scope comparison is not a human semantic sign-off.",
+    "No newly obtained full text or new provenance claimed; all six source files reused.",
+    "No universal absence claim from keyword search; assessments are bounded to identified methods/results and current scope.",
+    "No automatic full-edge label aggregation from mixed occurrence-level support."
+  ],
+  "protected_file_hashes_before": {
+    "10.26-10.31/route1_25_fulltext_review_liyun_chen_20261101.xlsx": "6432219661b0f3caeea5773bb7387bf5a5b5af26d7194a8be56ea0b53a6fce98",
+    "10.26-10.31/route1_25_fulltext_review_confirmation_20261101.csv": "d1764615cf4181c044b067bb609eb53a2c096fd78fa91614d771db6986a44e61",
+    "10.26-10.31/李云25条个人意见确认_20261101.json": "90b136f912e616c26934652c2c5ab3c0387555260cf0b4795c2f280c6356c318"
+  },
+  "records": [
+    {
+      "citation_id": "M3-W4387330299-W2485913602",
+      "paper_pair_id": "PP-W4387330299--W2485913602",
+      "cited_id": "W2485913602",
+      "reference_number": 30,
+      "reference_pdf_page_1based": 23,
+      "reference_text": "Yang, H., Zhang, J., Ji, Y., et al. (2016). Experimental demonstration of multi-dimensional resources integration for service provisioning in cloud radio over fiber network. Science and Reports, 6, 30678. https://doi.org/10.1038/srep30678",
+      "cited_title": "Experimental demonstration of multi-dimensional resources integration for service provisioning in cloud radio over fiber network",
+      "cited_doi": "10.1038/srep30678",
+      "source_file": "10.26-10.31/成员3交接/语义来源/fulltext/W2485913602_PMC4964600.xml",
+      "source_sha256": "23c66584e6bbf434ba597afdb8ba197847e89ff9b67122e1ea8bf727b4991f4c",
+      "occurrences": [
+        {
+          "pdf_page_1based": 13,
+          "printed_page": 723,
+          "char_start": 880,
+          "char_end_exclusive": 2116,
+          "quote": "The relationship between packet arrival time and data redundancy is complex, as increasing data redundancy can both improve and worsen packet arrival times. On the one hand, adding redundancy to a transmission can increase the amount of data that needs to be transmitted, which can increase the overall time it takes for packets to arrive. This is because each packet must carry additional information that must be transmitted and received. On the other hand, data redundancy can also improve packet arrival times by helping to ensure the accuracy and integrity of the data being transmitted. By including error-correcting codes and other forms of redundancy, data can be checked and cor- rected for errors before it is transmitted, reducing the need for retransmissions and improving overall network efﬁ- ciency. In general, the relationship between packet arrival time and data redundancy will depend on a variety of factors, including the speciﬁc application, the network environment, and the amount of redundancy being used. By carefully balancing the need for data redundancy with the need for efﬁcient and timely packet transmission, net- work engineers can optimize network performance and ensure reliable data transmission [ 30]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "ng. In this way, jitter and fault isolation are closely related. Jitter can be both a symptom of a fault and a tool for identifying the source of the fault. By monitoring and analyzing jitter, engineers can improve the reliability and performance of electronic systems, and ensure that faults are quickly and accurately isolated and addressed [ 27]. ",
+          "context_after": ". The relationship between execution time and fault detection is a trade-off. If the software system is designed to prioritize execution time, it may sacriﬁce some of its fault detection capabilities. Conversely, if the software system prioritizes fault detection, it may slow down its execution time. However, it is possible to strike a balance betw",
+          "scope_note": "p13（印刷723页）原范围为数据冗余既增加传输量、又可能减少重传的权衡；保留完整段落。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        },
+        {
+          "pdf_page_1based": 14,
+          "printed_page": 724,
+          "char_start": 775,
+          "char_end_exclusive": 1052,
+          "quote": "Therefore, it’s important to carefully balance the trade-off between delay and robustness depending on the speciﬁc application and requirements of the system. These factors ﬁnd Coalescing novel QoS Routing and fault tolerance (CRAFT) protocol against the efﬁcient routing [ 30]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "tion or make decisions [ 15]. Similarly, increasing the complexity of a control system to improve robustness may also increase its delay. On the other hand, reducing delay can sometimes compromise robustness. For example, reducing the delay in a control system may require sacriﬁcing some robustness in order to respond more quickly to disturbances. ",
+          "context_after": ". 4 Results and discussion In this section, we use the CRAFT protocol to estimate the Coalescing of novel QoS Routing and fault tolerance, improving QoS parameters in the ad-hoc wireless network. To optimize QoS parameters in ad-hoc wireless networks, focus on routing optimization, power management, channel allocation, MAC protocol optimization, qu",
+          "scope_note": "p14（印刷724页）原范围为延迟—鲁棒性权衡总结及CRAFT衔接。前文另有[15]，不把整页所有举例都归给[30]。CRAFT为施引作者提出的方法。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        }
+      ],
+      "source_evidence": [
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W2485913602_PMC4964600.xml",
+          "sha256": "23c66584e6bbf434ba597afdb8ba197847e89ff9b67122e1ea8bf727b4991f4c",
+          "xml_xpath": "/article/body/sec[2]/sec[3]/p[10]",
+          "char_start": 394,
+          "char_end_exclusive": 695,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "Based on the auxiliary graph, Dijkstra’s algorithm considering the edge weight is computed from source to destination nodes in multiple stratums network to select the path candidate. The principle of the path selection is to choose the one with sum of the minimum weight among the corresponding links.",
+          "quote_sha256": "2796cdf4740fc435c105b59e87f8f0476ea38dc710f3242eccaac6e6773e249e",
+          "interpretation": "实际选路方法为按资源边权构造辅助图并运行Dijkstra。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W2485913602_PMC4964600.xml",
+          "sha256": "23c66584e6bbf434ba597afdb8ba197847e89ff9b67122e1ea8bf727b4991f4c",
+          "xml_xpath": "/article/body/sec[4]/p[2]",
+          "char_start": 2096,
+          "char_end_exclusive": 2494,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "In the simulations, the latency reflects the average provisioning delay including antenna forwarding and optical transmission time. The RIP scheme significantly reduces the path provisioning latency compared to other schemes. That is because RIP scheme can reduce the congestion in the queue of services by optimal multi-dimensional resource usage. It allows saving a large amount of queuing delay.",
+          "quote_sha256": "c4333c9ac187bd1f515abdee48a7518398c24304d1d67163e0f80166566b39d6",
+          "interpretation": "路径供给时延包括天线转发和光传输；改善解释为资源优化缓解排队拥塞，不能直接等同于纠错冗余的权衡。"
+        }
+      ],
+      "increment": "补核RIP的Dijkstra路径选择与拥塞排队解释；不把MDRI/RIP概括替代数据冗余或延迟—鲁棒性主张。",
+      "assistant_evidence_assessment": "两处具体权衡仍缺直接对应；补到的资源集成和队列时延依据只证明主题相关，不替换原引用范围。",
+      "remaining_joint_review_question": "请按两处原范围分别判断支持程度；若另议MDRI/RIP限定概括，须另列新范围，不覆盖原来的具体权衡。",
+      "current_label_status": "PENDING_UNCHANGED",
+      "new_human_label": null,
+      "new_joint_label": null
+    },
+    {
+      "citation_id": "M3-W4387330299-W3035458854",
+      "paper_pair_id": "PP-W4387330299--W3035458854",
+      "cited_id": "W3035458854",
+      "reference_number": 26,
+      "reference_pdf_page_1based": 23,
+      "reference_text": "Roy, S., Ghosh, P., Barua, D., et al. (2020). Motifs enable communication efficiency and fault-tolerance in transcriptional networks. Science and Reports, 10, 9628. https://doi.org/10.1038/s41598-020-66573-x",
+      "cited_title": "Motifs enable communication efficiency and fault-tolerance in transcriptional networks",
+      "cited_doi": "10.1038/s41598-020-66573-x",
+      "source_file": "10.26-10.31/成员3交接/语义来源/fulltext/W3035458854_PMC7296022.xml",
+      "source_sha256": "c5d8ffbf56a6a9b807c1c3e71ab3617371f4f1319c6a812652e7767b0a484593",
+      "occurrences": [
+        {
+          "pdf_page_1based": 11,
+          "printed_page": 721,
+          "char_start": 362,
+          "char_end_exclusive": 555,
+          "quote": "Then prepare the data for machine learning by normalizing and transforming the features, such as delay, into a machine-readable format. Also, split the data into training and testing sets [ 26]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "ollect the network data, such as delay and link utilization, from network devices using APIs or monitoring tools. Common network monitoring tools include network performance monitors, packet sniffers, network trafﬁc analyzers, SNMP monitoring tools, ﬂow analyzers, band- width monitoring tools, SIEM systems, network conﬁgu- ration management tools. ",
+          "context_after": ". Train a machine learning model using the training data, and the model should be trained to predict the delay for each possible path given the network topology and QoS metrics. Evaluate the performance of the model using the testing data. Evaluate data performance using testing data through accuracy metrics, error metrics, cross-validation, perfor",
+          "scope_note": "p11（印刷721页）左栏Then prepare...至training and testing sets [26]；随后Train a machine learning model...属于后续上下文，不自动并入[26]。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        }
+      ],
+      "source_evidence": [
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3035458854_PMC7296022.xml",
+          "sha256": "c5d8ffbf56a6a9b807c1c3e71ab3617371f4f1319c6a812652e7767b0a484593",
+          "xml_xpath": "/article/body/sec[2]/sec[1]/sec[5]/p[2]",
+          "char_start": 0,
+          "char_end_exclusive": 338,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "Note that the complete information of the sign (i.e. up or down regulation) and magnitude of influence of TFs on their target genes (measured in terms of their expression values and corresponding rate constants) is not available in all these datasets. Therefore, in this paper we consider TRNs as unweighted, unsigned and directed graphs.",
+          "quote_sha256": "3a96774a8f496f6e8c48207d3154a38b4a4a0aa756123779d3d1ab6e916f1bfb",
+          "interpretation": "资料以未加权、无符号有向图表示；不是延迟特征的监督学习归一化或训练/测试分组。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3035458854_PMC7296022.xml",
+          "sha256": "c5d8ffbf56a6a9b807c1c3e71ab3617371f4f1319c6a812652e7767b0a484593",
+          "xml_xpath": "/article/body/sec[2]/sec[2]/sec[2]/p",
+          "char_start": 505,
+          "char_end_exclusive": 1024,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "Specifically, we measure the communication efficiency rendered by FFL motifs in TRNs (1) in terms of the number of directed paths created as a result of the direct link and indirect path present in each FFL and (2) using the Susceptible-Infected-Recovered (SIR) epidemic model to gauge the diffusion of information (in terms of infection in epidemiology, or simply protein/mRNA molecules in signalling or regulatory networks) across each TRN over time when FFL motifs are activated as initial carriers of the infection.",
+          "quote_sha256": "5943ecf68c40c111e31604f45c26785e322007db9d75961e434e86eb0d09e128",
+          "interpretation": "测量对象为FFL的路径和SIR信息传播。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3035458854_PMC7296022.xml",
+          "sha256": "c5d8ffbf56a6a9b807c1c3e71ab3617371f4f1319c6a812652e7767b0a484593",
+          "xml_xpath": "/article/body/sec[4]/sec[1]/p[4]",
+          "char_start": 0,
+          "char_end_exclusive": 623,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "From an engineered network perspective, such a hierarchical hub-and-spoke design motivates several directions in constructing efficient networking protocols. For any efficient dynamic routing protocols, let us consider two networking scenarios. Under normal conditions, the next hop neighbor can be chosen as a function of high residual energy, shortest path length to the destination or high role A property. However, under stress, a combination of residual energy, shortest path length, role A and role B properties can collectively be used to determine the next hop neighbor to guard against both node and edge failures.",
+          "quote_sha256": "fd21596aa6938735b972d03ac9d8a7498c8e8051625453a5cf98974782c14990",
+          "interpretation": "原文确有工程网络的路由启示，但给出残余能量、路径长度及role A/B选邻居，并未因此支持施引的机器学习预处理。"
+        }
+      ],
+      "increment": "补齐PDF第11页左栏的两句精确位置及第23页书目；将网络科学分析与监督学习数据处理区分。",
+      "assistant_evidence_assessment": "引用位置缺口已关闭；来源正文已核的方法仍未覆盖该机器学习预处理及训练/测试划分主张，语义定案保留待核。",
+      "remaining_joint_review_question": "请就第11页两句（归一化/转换特征，以及训练/测试划分）评价[26]的支持；不扩大到整个QoS/ML段，也不按生物学题材直接判无关。",
+      "current_label_status": "PENDING_UNCHANGED",
+      "new_human_label": null,
+      "new_joint_label": null
+    },
+    {
+      "citation_id": "M3-W4387330299-W3138186071",
+      "paper_pair_id": "PP-W4387330299--W3138186071",
+      "cited_id": "W3138186071",
+      "reference_number": 19,
+      "reference_pdf_page_1based": 23,
+      "reference_text": "Moreau, L., Conchon, E., & Sauveron, D. (2021). CRAFT: A continuous remote attestation framework for IoT. IEEE Access, 9, 46430–46447. https://doi.org/10.1109/ACCESS.2021.3067697",
+      "cited_title": "CRAFT: A Continuous Remote Attestation Framework for IoT",
+      "cited_doi": "10.1109/access.2021.3067697",
+      "source_file": "10.26-10.31/成员3交接/语义来源/fulltext/W3138186071.pdf",
+      "source_sha256": "4a0e693a34a3738f6969dc8e2683d1827e12fa41c806975d62fbc8ec73d31089",
+      "occurrences": [
+        {
+          "pdf_page_1based": 5,
+          "printed_page": 715,
+          "char_start": 3589,
+          "char_end_exclusive": 3808,
+          "quote": "Determine the available paths between the source and destination nodes, then calculate the jitter for each path using historical data or real-time measure- ments. Then, sort the paths in order of increasing jitter [ 19]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": " weight best_path = path return best_path Initialize network topology and QoS metrics as jitter. Initializing the network topology involves deﬁning the network’s structure, while assigning jitter as a QoS metric represents packet delay variation. For each real-time application, calculate the jitter for each possible path using the following steps, ",
+          "context_after": ". Select the path with the lowest jitter from the sorted list for each real-time application. Reserve network resources for the selected path, such as bandwidth and buffer space.For non-real-time applications, route trafﬁc using the standard QoS routing algorithm. Weighted Fair Queueing (WFQ) is a commonly used QoS routing algorithm that assigns we",
+          "scope_note": "p5（印刷715页）右栏：计算各路径jitter并升序排序。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        },
+        {
+          "pdf_page_1based": 11,
+          "printed_page": 721,
+          "char_start": 2574,
+          "char_end_exclusive": 2770,
+          "quote": "Use automated testing: Automated testing can help identify faults and failures early in the develop- ment process, making it easier fto isolate and resolve issues before they become critical [ 19]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "t data and generate logs, metrics, and alerts to provide visibility into the health, availability, and performance of various IT elements. Implement fault tol- erance and redundancy: By building fault tolerance and redundancy into a system, you can reduce the impact of a fault or failure and make it easier to isolate the root cause of the problem. ",
+          "context_after": ". Implement fail-safe mechanisms: Fail-safe mechanisms can help prevent faults and failures from cascading and causing further damage to a system or application. For example, a fail-safe mecha- nism might shut down a system or component automati- cally if it detects a fault. Use fault injection: Fault injection involves deliberately introducing fau",
+          "scope_note": "p11（印刷721页）左栏底部：开发过程早期自动化测试以发现和隔离故障。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        },
+        {
+          "pdf_page_1based": 12,
+          "printed_page": 722,
+          "char_start": 966,
+          "char_end_exclusive": 1231,
+          "quote": "Network Segmentation : Network segmentation can help to limit the impact of network faults by isolating affected areas of the network. By breaking the network into smaller, more manageable segments, faults can be con- tained, and their impact can be minimized [ 19]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "me, enable proactive issue identiﬁcation, rapid problem resolution, network optimization, scalability, efﬁciency, and data-driven decision making, with human expertise for comprehensive network management. These systems can provide early warning alerts to IT staff, allowing them to respond quickly and prevent downtime or other network disruptions. ",
+          "context_after": ". To improve the factor of data redundancy using fol- lowing methods. RAID (Redundant Array of Independent Disks): RAID is a technology that uses multiple hard drives to store data redundantly. There are different RAID levels, each offering different levels of redundancy and perfor- mance. RAID can provide fault tolerance and improved performance f",
+          "scope_note": "p12（印刷722页）左栏：把网络分成较小部分，隔离受影响区域并限制故障影响。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        }
+      ],
+      "source_evidence": [
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3138186071.pdf",
+          "sha256": "4a0e693a34a3738f6969dc8e2683d1827e12fa41c806975d62fbc8ec73d31089",
+          "pdf_page_1based": 3,
+          "char_start": 1546,
+          "char_end_exclusive": 1823,
+          "normalization": "collapse whitespace only; pypdf extracted page text",
+          "quote": "SARA (in 2017) [9] uses TPM-enforced devices as cluster heads to isolate and secure parts of the network. Devices in the cluster and cluster head validate each other, and cluster heads are also validated by the main veriﬁer in order to provide attestation at the network level.",
+          "quote_sha256": "015de8d796d7b474b317993162b91302c852786eb5e5e6d4f06f4e14c8d78124",
+          "interpretation": "这是Moreau正文对SARA的相关工作综述，不是CRAFT自身的分段故障实验，也不是本轮另行取得SARA原文。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3138186071.pdf",
+          "sha256": "4a0e693a34a3738f6969dc8e2683d1827e12fa41c806975d62fbc8ec73d31089",
+          "pdf_page_1based": 6,
+          "char_start": 353,
+          "char_end_exclusive": 588,
+          "normalization": "collapse whitespace only; pypdf extracted page text",
+          "quote": "(SR2) A continuous remote attestation framework must be able to exclude a device from the network when continuous attestation is broken; i.e., when the device attestation fails or when it cannot be reached for a certain amount of time.",
+          "quote_sha256": "b013918bcf88e0ea457f16b30755cb8ccf6de5633087cd749846278a5f49e132",
+          "interpretation": "SR2规定排除证明失败或超时不可达设备；安全排除与一般网络分段有联系，但非完全同义。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3138186071.pdf",
+          "sha256": "4a0e693a34a3738f6969dc8e2683d1827e12fa41c806975d62fbc8ec73d31089",
+          "pdf_page_1based": 13,
+          "char_start": 976,
+          "char_end_exclusive": 1431,
+          "normalization": "collapse whitespace only; pypdf extracted page text",
+          "quote": "To compare the performances of CRAFT to SEDA [6] and US-AID [7], two metrics were taken into account. First, the total amount of data exchanged by the protocols was observed, as it can impact normal operations of the net- work and global energy consumption. Second, the number of HMAC operations were also compared, as these also impact execution time and energy consumption. Finally, we compared how these metrics evolved in different mobility scenarios.",
+          "quote_sha256": "e4f0daae6d89fb7e19f12a3c1e5df21d84f4cf9df544cd2f31148ded87ea83d7",
+          "interpretation": "评价比较数据交换量与HMAC运算及移动情景；不能把论文中的protocol test直接改称开发阶段自动化测试，亦不能代替jitter选路。"
+        }
+      ],
+      "increment": "补到PDF第3页SARA簇头隔离段，并与第6页SR2以及第13页仿真评价区分；两个CRAFT缩写指不同方法。",
+      "assistant_evidence_assessment": "三处必须分开：路径jitter排序及开发阶段自动化测试仍缺等价支持；网络分隔新增SARA相关综述依据，支持力度待核，不能说完全无相关文字。",
+      "remaining_joint_review_question": "请分别评价三处。[19]p12网络分隔可结合SARA综述与SR2审议，但它们是否足以支持一般网络故障分隔仍需确认；不要据此带过p5/p11。",
+      "current_label_status": "PENDING_UNCHANGED",
+      "new_human_label": null,
+      "new_joint_label": null
+    },
+    {
+      "citation_id": "M3-W4387330299-W3214969050",
+      "paper_pair_id": "PP-W4387330299--W3214969050",
+      "cited_id": "W3214969050",
+      "reference_number": 14,
+      "reference_pdf_page_1based": 23,
+      "reference_text": "Bijur, G., Ramakrishna, M., & Kotegar, K. A. (2021). Multicast tree construction algorithm for dynamic traffic on software defined networks. Science and Reports, 11, 23084. https://doi.org/10.1038/s41598-021-02292-1",
+      "cited_title": "Multicast tree construction algorithm for dynamic traffic on software defined networks",
+      "cited_doi": "10.1038/s41598-021-02292-1",
+      "source_file": "10.26-10.31/成员3交接/语义来源/fulltext/W3214969050_PMC8630018.xml",
+      "source_sha256": "03d21f185ab6be2fe2507bf5a8f13b65a2887ebec28889b0c6056f9a3a650cc6",
+      "occurrences": [
+        {
+          "pdf_page_1based": 3,
+          "printed_page": 713,
+          "char_start": 131,
+          "char_end_exclusive": 568,
+          "quote": "Routing is the process of deter- mining the best path for data to travel from its source to its destination across a network. In a computer network, routing is essential for ensuring that data is transmitted efﬁciently and reliably. During this communication, there is a lot of disturbance occurs [ 14]. Disturbances like con- gestion, packet loss, latency, jitter, and network failures can impact data transmission in computer networks.",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "conducting thorough testing and validation, promoting deployment and adoption, and maintaining and upgrading the method over time. ",
+          "context_after": " In this proposed system we ﬁnd the improving method for each factor for efﬁcient routing. This method is called CRAFT (Coalescing novel QoS Routing and fault tolerance proto- col). The ﬁrst protocol is QoS routing, QoS (Quality of Service) is a set of technologies and policies designed to ensure that network resources are used efﬁciently and effec",
+          "scope_note": "p3（印刷713页）左栏：原范围含标记前概括与标记后枚举；[14]实际在During this communication...之后。后续In this proposed system...This method is called CRAFT是作者自己的贡献，不能归给Bijur。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        },
+        {
+          "pdf_page_1based": 6,
+          "printed_page": 716,
+          "char_start": 1008,
+          "char_end_exclusive": 1282,
+          "quote": "Protocol optimization: Optimizing the network protocol can help to reduce the overhead associated with packet delivery, thereby improving packet arrival time. This can be done by using techniques such as packet compression, header compres- sion, and protocol ofﬂoading [ 14]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "s are delivered on time, even in congested networks. Network topology optimization: Optimizing the network topology can help to reduce the distance between the sender and receiver, thereby reducing the time it takes for packets to arrive. This can be done by using techniques such as network partitioning, load bal- ancing, and routing optimization. ",
+          "context_after": ". Buffer management: Managing network buffers can help to reduce the delay associated with packet delivery by ensuring that packets are queued and processed efﬁciently. Efﬁcient network buffer management strategies, such as proper sizing, intelligent algorithms, QoS differentiation, trafﬁc engi- neering, congestion control, packet prioritization, a",
+          "scope_note": "p6（印刷716页）左栏Protocol optimization...packet compression, header compression, and protocol offloading [14]。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        }
+      ],
+      "source_evidence": [
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3214969050_PMC8630018.xml",
+          "sha256": "03d21f185ab6be2fe2507bf5a8f13b65a2887ebec28889b0c6056f9a3a650cc6",
+          "xml_xpath": "/article/body/sec[3]/sec[1]/p[2]",
+          "char_start": 0,
+          "char_end_exclusive": 235,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "The proposed method aims to use bandwidth efficiently by minimizing resource consumption. The total number of hops taken by the multicast data packet to reach all session participants decide the resource requirements for communication.",
+          "quote_sha256": "597d8d78663a9fe2f44d17a1784d3ddd2e11469a6f6bc57bd160b884dd1f0b99",
+          "interpretation": "REMTC以减少资源消耗为目标，并用组播跳数表征资源需求，是拓扑选路机制。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3214969050_PMC8630018.xml",
+          "sha256": "03d21f185ab6be2fe2507bf5a8f13b65a2887ebec28889b0c6056f9a3a650cc6",
+          "xml_xpath": "/article/body/sec[4]/sec[3]/p[1]",
+          "char_start": 0,
+          "char_end_exclusive": 424,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "This section considers the initial tree construction latency and the delay involved in the dynamic join and leave of the multicast participants. The experimentation considers the networks with varying network sizes in terms of the number of nodes in the network. Table 3 demonstrates the time taken for constructing the multicast tree for a varied number of participants. The time taken by the REMTC is compared with the ST.",
+          "quote_sha256": "337d7e3028c1b599c015259d360434b05c768a2921676c51fc5a6aec93b6c4f8",
+          "interpretation": "这里研究树构建、成员动态加入/离开的处理延迟；不是数据包或报头压缩，也不是协议卸载。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W3214969050_PMC8630018.xml",
+          "sha256": "03d21f185ab6be2fe2507bf5a8f13b65a2887ebec28889b0c6056f9a3a650cc6",
+          "xml_xpath": "/article/body/sec[3]/sec[4]/sec[3]/p[1]",
+          "char_start": 0,
+          "char_end_exclusive": 487,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "The dynamic join and leave of nodes occur in multicast communication, Pseudocode 3 and 4 detail the steps involved in adding and deleting a node to/from a multicast session, respectively. The end devices use SIP and SDP packets for initiating the join or leave process. The end devices interested in participating in a session join the ongoing session by sending a SIP INVITE message. The SDN-C processes this message and then identifies the efficient path to deliver the multicast data.",
+          "quote_sha256": "8cec368a6064e90be3488d76bf45e541371f8dd0129cdd0108ecb72b47dc29fb",
+          "interpretation": "实际动态加入过程使用SIP/SDP消息，由SDN控制器处理路径。"
+        }
+      ],
+      "increment": "补核源文REMTC目标、树构建延迟及动态参与机制；目视确认p3的[14]位于Disturbances like...枚举之前，随后CRAFT属施引作者。",
+      "assistant_evidence_assessment": "p3一般路由/资源/延迟概括与源文有关；p6具体压缩、报头压缩、协议卸载缺直接对应。标记前后及作者CRAFT贡献须分清。",
+      "remaining_joint_review_question": "请区分p3标记前的路由扰动概括、标记后具体枚举的承担范围，以及p6三项机制；不把CRAFT作为源文结果。",
+      "current_label_status": "PENDING_UNCHANGED",
+      "new_human_label": null,
+      "new_joint_label": null
+    },
+    {
+      "citation_id": "M3-W4387330299-W4294237858",
+      "paper_pair_id": "PP-W4387330299--W4294237858",
+      "cited_id": "W4294237858",
+      "reference_number": 27,
+      "reference_pdf_page_1based": 23,
+      "reference_text": "Preeti-Kaur, R., & Singh, D. (2022). Dimension learning based chimp optimizer for energy efficient wireless sensor networks. Science and Reports, 12, 14968. https://doi.org/10.1038/s41598-022-18001-5",
+      "cited_title": "Dimension learning based chimp optimizer for energy efficient wireless sensor networks",
+      "cited_doi": "10.1038/s41598-022-18001-5",
+      "source_file": "10.26-10.31/成员3交接/语义来源/fulltext/W4294237858_PMC9440053.xml",
+      "source_sha256": "7c19f584c16e5769bfdf1d3d85afcbe81affd0c2841ccf98ba227f552e693aeb",
+      "occurrences": [
+        {
+          "pdf_page_1based": 11,
+          "printed_page": 721,
+          "char_start": 3632,
+          "char_end_exclusive": 3928,
+          "quote": "Use anomaly detection: Anomaly detection techniques can help identify unusual behavior in a system or application, which may be indicative of a fault or failure. By using anomaly detection, you can proactively identify faults before they cause signiﬁcant damage and isolate their root cause [ 27]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "isolate faults and improve fault toler- ance. Implement distributed tracing: Distributed tracing is a technique that allows you to trace a request as it travels through a distributed system, making it easier to identify faults and their causes. Distributed tracing tools can help pinpoint the exact location of a fault and help with fault isolation. ",
+          "context_after": ". 3.4 Fault isolation estimators The corresponding adoptive laws are used in the estimators of fault isolation. _bx ¼ Abxs þ c y; uðÞ þ L bys /C0 yðÞ þ Xs _bhs; bxs TeðÞ ¼ 0 ð9Þ _Xs ¼ AOXS þ LFSXS TeðÞ ¼ 0 ð10Þ bys ¼ Cbxs þ FS bhs ð11Þ _^hs ¼ q/C9s cS CXS þ FS/C0/C1 T /C15Sxno ð12Þ where, Te is fault detected at some time, /C9s is hypersphere of ra",
+          "scope_note": "p11（印刷721页）右栏Use anomaly detection...isolate their root cause [27]。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        },
+        {
+          "pdf_page_1based": 13,
+          "printed_page": 723,
+          "char_start": 31,
+          "char_end_exclusive": 878,
+          "quote": "Jitter can be an indicator of faults or failures within a system. By monitoring the amount of jitter in a system, engineers may be able to identify potential problems and isolate the source of the issue. For example, if the jitter in a digital communication system increases suddenly and sig- niﬁcantly, this may indicate a fault in the clock or timing circuitry. By isolating this fault, engineers can work to repair or replace the affected components and restore the system to its proper functioning. In this way, jitter and fault isolation are closely related. Jitter can be both a symptom of a fault and a tool for identifying the source of the fault. By monitoring and analyzing jitter, engineers can improve the reliability and performance of electronic systems, and ensure that faults are quickly and accurately isolated and addressed [ 27]",
+          "normalization": "collapse whitespace only",
+          "prior_scope_exact_match": true,
+          "context_before": "• Delay against the robustness ",
+          "context_after": ". The relationship between packet arrival time and data redundancy is complex, as increasing data redundancy can both improve and worsen packet arrival times. On the one hand, adding redundancy to a transmission can increase the amount of data that needs to be transmitted, which can increase the overall time it takes for packets to arrive. This is ",
+          "scope_note": "p13（印刷723页）图6下左栏Jitter can be an indicator...isolated and addressed [27]，包含时钟或定时电路故障例子。",
+          "scope_status": "EXISTING_ASSISTANT_SCOPE_RELOCATED_NOT_NEW_HUMAN_FREEZE"
+        }
+      ],
+      "source_evidence": [
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4294237858_PMC9440053.xml",
+          "sha256": "7c19f584c16e5769bfdf1d3d85afcbe81affd0c2841ccf98ba227f552e693aeb",
+          "xml_xpath": "/article/body/sec[7]/p[2]",
+          "char_start": 0,
+          "char_end_exclusive": 906,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "The Energy constraint is a big challenging task in the field of WSNs. During these efforts we are trying to propose a new Low energy, routing and efficient scalable clustering protocol based on Metaheuristics in WSNs for improving the lifetime and enhancing the wireless sensor networks (WSNs) quality of service. In this proposed strategy has been taken new constants for optimizing the cluster heads selection. The proposed algorithm introduced various characteristics including energy, load on the node, weight of a node, scalability and balanced cluster respectively. Here the proposed method, gives the optimize path from the search agents of the cluster to the cluster head by selecting the most efficient path, going over sensors taking not as much of distance to attain data and extra energy. The brief details of these characteristics have been illustrated by the following mathematical equations.",
+          "quote_sha256": "f79f60f9305ab4d237e8eb48c34bf68b385a45a20173fbd3db917aa3dc0306f4",
+          "interpretation": "实际建模为能量、负载、节点权重、可扩展性及平衡聚类，优化簇头与路径。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4294237858_PMC9440053.xml",
+          "sha256": "7c19f584c16e5769bfdf1d3d85afcbe81affd0c2841ccf98ba227f552e693aeb",
+          "xml_xpath": "/article/body/sec[9]/p[3]",
+          "char_start": 1453,
+          "char_end_exclusive": 1901,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "Here the cluster head among each cluster can be selected in every iteration on the basis of residual energy and distance between the nodes. The coverage is calculated by using distance vector that routes packets in efficient manner. The sensed data by the sensors is transmitted between the source and the destination over the routes formed by coverage vector. All the routes are calculated by the shortest path selection modules with graph theory.",
+          "quote_sha256": "a16183329dd06428a30f08564c844844dfde88748e49ef45c0ae83a3beefdbdf",
+          "interpretation": "实际选簇头依残余能量与节点距离；路线由最短路径模块形成。"
+        },
+        {
+          "file": "10.26-10.31/成员3交接/语义来源/fulltext/W4294237858_PMC9440053.xml",
+          "sha256": "7c19f584c16e5769bfdf1d3d85afcbe81affd0c2841ccf98ba227f552e693aeb",
+          "xml_xpath": "/article/body/sec[9]/sec[2]/p",
+          "char_start": 0,
+          "char_end_exclusive": 304,
+          "normalization": "collapse whitespace only; literal XML itertext; no semantic rewriting",
+          "quote": "In this subsection, we are comparing the total time consumption of the algorithms between all the sensor networks and cluster heads of the network. Experimental results are illustrated in Table 8. And the average time consumption for the data transformation by all algorithms has been plotted by Fig. 10.",
+          "quote_sha256": "c1cf0e89feec7732e5699bdac159508e508db8b578b85166120982d009b03d38",
+          "interpretation": "平均耗时比较指网络每轮数据传输；不能由此推得jitter的时钟故障根因机制。"
+        }
+      ],
+      "increment": "补核能量约束模型、簇头选择和实际仿真指标；明确平均时间/丢包等性能指标不等同于异常检测或时钟故障定位。",
+      "assistant_evidence_assessment": "有WSN能耗与性能的主题联系，但实际优化目标和评价尚未覆盖异常根因定位或jitter时钟故障隔离。两处具体支持仍待核。",
+      "remaining_joint_review_question": "请分别核对p11异常根因定位与p13时钟/定时电路故障隔离；若有额外方法/结果证据请给原位置，否则按现有具体支持缺口处理，不仅凭缺词定案。",
+      "current_label_status": "PENDING_UNCHANGED",
+      "new_human_label": null,
+      "new_joint_label": null
+    }
+  ]
+}

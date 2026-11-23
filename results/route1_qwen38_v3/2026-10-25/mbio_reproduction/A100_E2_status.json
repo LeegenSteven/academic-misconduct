@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "pid": 2480449,
+  "completed_stages": [
+    "w15_train",
+    "w15_dev100",
+    "w15_dev134",
+    "w20_train",
+    "w20_dev100",
+    "w20_dev134"
+  ],
+  "test_run": false,
+  "current_stage": "cpu_summary_recovery",
+  "training_configs": 2,
+  "dev_units": 4,
+  "prediction_records": 1264,
+  "finished_utc": "2026-11-19T09:04:00.895727+00:00",
+  "postprocessing_recovered": true,
+  "original_failure_preserved": "status.failed_before_summary_recovery_20261119.json"
+}

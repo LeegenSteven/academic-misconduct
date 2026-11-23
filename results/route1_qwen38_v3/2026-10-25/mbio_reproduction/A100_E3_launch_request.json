@@ -1,0 +1,9 @@
+{
+  "gpu": 1,
+  "gpu_inventory": "index, name, memory.used [MiB], memory.free [MiB], utilization.gpu [%]\n0, NVIDIA A100-PCIE-40GB, 28435 MiB, 12006 MiB, 0 %\n1, NVIDIA A100-PCIE-40GB, 479 MiB, 39962 MiB, 0 %\n2, NVIDIA A100-PCIE-40GB, 25405 MiB, 15036 MiB, 0 %\n3, NVIDIA A100-PCIE-40GB, 479 MiB, 39962 MiB, 0 %\n",
+  "package_sha256": "3fb6e49d6fbdcbfe7b5a2eea19ae8079385831910dcd67eec7b44ad60d9b0671",
+  "model_path": "/home/admire/models/Qwen3.8-27B",
+  "automatic_retry": false,
+  "shared_gpu_isolation_guaranteed": false,
+  "resource_guard": "no fixed 35000MiB requirement; OOM stops and preserves logs"
+}

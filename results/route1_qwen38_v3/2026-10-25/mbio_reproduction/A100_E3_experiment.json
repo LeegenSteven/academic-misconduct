@@ -1,0 +1,64 @@
+{
+  "version": "mbio_e3_fixed_sampling_20261121",
+  "seed": 42,
+  "fresh_base_each_config": true,
+  "train_records": 2141,
+  "dev_records": 316,
+  "input_candidates": 10,
+  "max_length": 5120,
+  "max_new_tokens": 512,
+  "epochs": 1,
+  "microbatch": 1,
+  "gradient_accumulation": 16,
+  "lr": 0.0001,
+  "save_checkpoints": [
+    100,
+    134
+  ],
+  "objective": "sum assistant token CE / actual unweighted effective-token total in current accumulation window",
+  "new_training_configs": 1,
+  "dev_evaluation_units": 2,
+  "auto_extend_to_other_experiments": false,
+  "overall_budget_limit": 6,
+  "stop_rule": "Exactly one training configuration and two Dev evaluations, then stop; no automatic fourth configuration or Test.",
+  "suggested_gates_not_final": {
+    "macro_f1": 0.597,
+    "na_recall": 0.5545,
+    "etiquette_recall": 0.7,
+    "non_etiquette_na_recall": 0.44,
+    "accurate_recall": 0.8,
+    "invalid_count": 0
+  },
+  "test_run": false,
+  "auto_checkpoint_promotion": false,
+  "family_quotas": {
+    "SUPPORT": 1499,
+    "ETIQUETTE": 428,
+    "IRRELEVANT": 214
+  },
+  "class_counts": {
+    "ACCURATE": 1211,
+    "NOT_ACCURATE": 716,
+    "IRRELEVANT": 214
+  },
+  "class_weights": {
+    "ACCURATE": 1.0,
+    "NOT_ACCURATE": 1.0,
+    "IRRELEVANT": 1.0
+  },
+  "unique_source_ids": 1946,
+  "duplicate_positions": 195,
+  "max_copies": 2,
+  "train_sampling_strategy": "sequential",
+  "manifest_shuffle": "single random.Random(42), numeric source IDs, family shuffles then final shuffle; no additional Trainer shuffle",
+  "improvement_comparison": "Report both same-checkpoint and historical F1/NA frontier comparisons; interpret final path decision only after comparison basis is confirmed.",
+  "final_path_decision": "pending_comparison_basis_confirmation",
+  "original_E2_package_sha256": "25434c009fd47d65d0db84bda4e51c1f53c09c8d88940d130d51e7eeb16218cf",
+  "received_sampling_sha256": "8ae1648fa4433f281b4fcc500e41001ee1fd394fa80a5938e660588c0897410b",
+  "original_inputs_sha256": {
+    "train.inputs.jsonl": "712338b41e7f1b56b8a4cb8a75018a57bab89706ed0b6d9f4a2e7dc8bd0d0180",
+    "train.gold.jsonl": "f245b94aafc67934b43c760a1d6c68b0f1042d7561f493280c77d49467c1fad8",
+    "dev.inputs.jsonl": "2c0690ab3a0c50cc63c47bf0db06f63895de51513d1257ecf4aeb051d1e64403",
+    "dev.gold.jsonl": "d1d0362dba636ea5c93803c50671ca822bd5c1cd058db10bc261eda6386823c4"
+  }
+}

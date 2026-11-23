@@ -1,0 +1,121 @@
+{
+  "review_date": "2026-11-20",
+  "reviewer": "陈明进",
+  "package": {
+    "file": "mbio_e4e5_20261118T064653_728085Z.tar.gz",
+    "bytes": 132558,
+    "sha256": "a13b74e77bec4a7829ed8b542371ac502991c499f4ab3a24ebcbbf7d993b9357",
+    "files_in_package": 46,
+    "top_level_dir": "mbio_e4e5_20261118T064653_728085Z"
+  },
+  "return_manifest": {
+    "entries": 45,
+    "passed": 45,
+    "failed": 0
+  },
+  "units": 4,
+  "unique_dev_records": 34,
+  "prediction_records": 68,
+  "exit_codes": {
+    "top_level": 0,
+    "ckpt100_e4": 0,
+    "ckpt100_e5": 0,
+    "ckpt134_e4": 0,
+    "ckpt134_e5": 0
+  },
+  "status": "completed",
+  "test_run": false,
+  "ids": {
+    "e4_count": 24,
+    "e5_count": 10,
+    "overlap": 0,
+    "union": 34,
+    "test_anchor_overlap": 0,
+    "match_freeze_scope": true
+  },
+  "checks": {
+    "gold_all_not_accurate": true,
+    "gold_evidence_nonempty_all": true,
+    "source_sample_id_match_all": true,
+    "candidate_count_20_all": true,
+    "first_10_candidates_match_frozen_top10_all": true,
+    "input_token_counts_identical_across_checkpoints": true,
+    "prediction_ids_equal_gold_ids_all": true,
+    "prediction_gold_equal_gold_label_all": true,
+    "raw_output_label_parse_all": true,
+    "invalid_reason_empty_all": true,
+    "retry_count_zero_all": true,
+    "attempt_one_all": true,
+    "generation_at_token_limit_false_all": true,
+    "metrics_recompute_match_all": true,
+    "per_record_csv_match_all": true,
+    "retrieval_diagnostics_match_all": true
+  },
+  "metrics": [
+    {
+      "unit": "ckpt100_e4",
+      "total": 24,
+      "correct": 12,
+      "accuracy": 0.5,
+      "macro_f1": 0.2222222222222222,
+      "baseline_correct_top10": 12,
+      "changed": 0,
+      "doc_hit": 12,
+      "sentence_hit": 7,
+      "na_recall": 0.5
+    },
+    {
+      "unit": "ckpt100_e5",
+      "total": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "macro_f1": 0.2222222222222222,
+      "baseline_correct_top10": 3,
+      "changed": 2,
+      "doc_hit": 10,
+      "sentence_hit": 1,
+      "na_recall": 0.5
+    },
+    {
+      "unit": "ckpt134_e4",
+      "total": 24,
+      "correct": 10,
+      "accuracy": 0.4166666666666667,
+      "macro_f1": 0.19607843137254902,
+      "baseline_correct_top10": 10,
+      "changed": 4,
+      "doc_hit": 12,
+      "sentence_hit": 7,
+      "na_recall": 0.4166666666666667
+    },
+    {
+      "unit": "ckpt134_e5",
+      "total": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "macro_f1": 0.15384615384615385,
+      "baseline_correct_top10": 2,
+      "changed": 1,
+      "doc_hit": 10,
+      "sentence_hit": 1,
+      "na_recall": 0.3
+    }
+  ],
+  "output_schema": {
+    "records": 68,
+    "keys_present": ["label"],
+    "evidence_ids_present": false,
+    "reason_present": false,
+    "confidence_present": false,
+    "note": "68/68 raw_output only contains label; training assistant target also only label."
+  },
+  "boundaries": [
+    "34 records are all NOT_ACCURATE; not full E4/E5 with 47/27 accurate controls.",
+    "Not full 316 Dev; subset accuracy equals NA recall and subset Macro-F1 is a monotone transform of NA recall.",
+    "Full 316 gold not included in package; no byte-level comparison.",
+    "Frozen input ZIP body and launch pyz body not included; only declared hashes.",
+    "Model shard SHA256 not recomputed; presence and size only.",
+    "ckpt100 adapter weight hash has no historical reference; ckpt134 adapter hash matches historical.",
+    "No Test run; no gold, joint, score, or model output modification."
+  ]
+}

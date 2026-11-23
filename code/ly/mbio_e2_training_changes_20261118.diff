@@ -1,0 +1,166 @@
+--- archived_corrected_trainer
++++ E2_weighted_trainer
+@@ -1,7 +1,5 @@
+-"""Experimental Sarol QLoRA trainer with supervised-position logits only.
+-
+-This is a memory trial, separate from Chen's frozen trainer. Input records,
+-assistant-only labels, optimizer, and training hyperparameters are unchanged.
++"""E2 class-weighted Sarol training, derived from corrected trainer 9a47a2da.
++Independent adapter from official base; effective-token window denominator.
+ """
+ import os, json, argparse, random, time, hashlib, sys
+ from pathlib import Path
+@@ -32,7 +30,7 @@
+ LORA_DROPOUT = 0.05
+ LEARNING_RATE = 1e-4
+ SEED = 42
+-MAX_LENGTH = 4096
++MAX_LENGTH = 5120
+ MICRO_BATCH = 1
+ GRAD_ACCUM = 16
+ NUM_EPOCHS = 1
+@@ -70,54 +68,13 @@
+     return load_records(f, load_gold(gold_path, split=split), max_samples=max_samples)
+
+
+-def build_dataset(records, tokenizer, max_length=MAX_LENGTH):
++def build_dataset(records, tokenizer, max_length, na_weight):
+     """将对话格式转为tokenized训练样本，只监督assistant回复部分"""
+-    return Dataset.from_list([encode_assistant_record(record, tokenizer, max_length) for record in records])
+-
+-
+-class SupervisedLogitsTrainer(Trainer):
+-    """Compute LM logits only where the next token has an assistant target.
+-
+-    Qwen3.5's ``logits_to_keep`` accepts positions in the sequence. For a
+-    supervised label at position t, the causal LM logit at t-1 predicts it.
+-    Selecting those positions before the LM head avoids full-sequence logits.
+-    Batch size one and the original per-microbatch mean loss are required.
+-    """
+-
+-    def __init__(self, *args, **kwargs):
+-        super().__init__(*args, **kwargs)
+-        # Accept num_items_in_batch so Trainer passes the total effective token
+-        # count across the gradient-accumulation cycle, matching standard Trainer.
+-        self.model_accepts_loss_kwargs = True
+-
+-    def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
+-        labels = inputs["labels"]
+-        if labels.ndim != 2 or labels.shape[0] != 1:
+-            raise ValueError("Supervised-position loss requires micro-batch size one")
+-        positions = torch.nonzero(labels[0, 1:].ne(-100), as_tuple=False).flatten()
+-        if positions.numel() == 0:
+-            raise ValueError("No supervised next-token labels in this batch")
+-        model_inputs = {key: value for key, value in inputs.items() if key != "labels"}
+-        outputs = model(**model_inputs, logits_to_keep=positions)
+-        logits = outputs.logits
+-        if logits.shape[0] != 1 or logits.shape[1] != positions.numel():
+-            raise ValueError("Model did not honor logits_to_keep positions")
+-        targets = labels[0].index_select(0, positions + 1)
+-        # Match transformers 5.8 fixed_cross_entropy: sum then divide by
+-        # num_items_in_batch (total effective tokens in accumulation cycle) when
+-        # provided; otherwise plain mean (matches standard no-accum path).
+-        if num_items_in_batch is not None:
+-            loss = torch.nn.functional.cross_entropy(
+-                logits[0].float(), targets, reduction="sum"
+-            )
+-            if torch.is_tensor(num_items_in_batch):
+-                num_items_in_batch = num_items_in_batch.to(loss.device)
+-            loss = loss / num_items_in_batch
+-        else:
+-            loss = torch.nn.functional.cross_entropy(
+-                logits[0].float(), targets, reduction="mean"
+-            )
+-        return (loss, outputs) if return_outputs else loss
++    return Dataset.from_list([{**encode_assistant_record(record, tokenizer, max_length),
++        "example_weight": na_weight if record["label"] == "NOT_ACCURATE" else 1.0} for record in records])
++
++
++from mbio_e2_loss_20261118 import E2Trainer as SupervisedLogitsTrainer, E2Collator, WindowAudit
+
+
+ def main():
+@@ -132,7 +89,18 @@
+     parser.add_argument("--max-samples", type=int)
+     parser.add_argument("--epochs", type=int, default=NUM_EPOCHS)
+     parser.add_argument("--output-dir", "--output_dir", dest="output_dir", type=str, default=OUTPUT_DIR)
++    parser.add_argument("--na-weight", required=True, type=float, choices=(1.5, 2.0))
+     args = parser.parse_args()
++    if args.smoke or args.input_smoke or args.max_samples is not None or args.epochs != 1 or args.max_length != 5120:
++        parser.error("E2 freezes full Train, one epoch, max_length=5120")
++    if args.inputs is None or args.gold is None:
++        parser.error("E2 requires explicit frozen Train paths")
++    if Path(args.output_dir).exists() and any(Path(args.output_dir).iterdir()):
++        parser.error("Refusing to reuse a nonempty training directory")
++    for path, expected in [(args.inputs,"712338b41e7f1b56b8a4cb8a75018a57bab89706ed0b6d9f4a2e7dc8bd0d0180"),
++                           (args.gold,"f245b94aafc67934b43c760a1d6c68b0f1042d7561f493280c77d49467c1fad8")]:
++        if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
++            raise ValueError("Frozen Train hash differs")
+     if args.check_inputs and (args.smoke or args.input_smoke or args.max_samples is not None):
+         parser.error("--check-inputs checks the full split and cannot be combined with subset/smoke options")
+
+@@ -160,10 +128,12 @@
+     label_counts = {}
+     for record in train_records:
+         label_counts[record["label"]] = label_counts.get(record["label"], 0) + 1
+-    train_dataset = build_dataset(train_records, tokenizer, args.max_length)
++    if len(train_records) != 2141 or label_counts != {"ACCURATE":1368,"NOT_ACCURATE":630,"IRRELEVANT":143}:
++        raise ValueError("Train count/class distribution differs")
++    train_dataset = build_dataset(train_records, tokenizer, args.max_length, args.na_weight)
+     print(f"  tokenized样本: {len(train_dataset)}, 标签分布: {label_counts}")
+     if args.input_smoke or args.check_inputs:
+-        collator = AssistantOnlyCollator(tokenizer)
++        collator = E2Collator(tokenizer)
+         supervised_tokens = 0
+         for start in range(0, len(train_dataset), 2):
+             batch = collator([train_dataset[i] for i in range(start, min(start + 2, len(train_dataset)))])
+@@ -232,10 +202,11 @@
+         report_to="none",
+         seed=SEED,
+         dataloader_pin_memory=False,
++        remove_unused_columns=False,
+     )
+
+     # 数据collator
+-    data_collator = AssistantOnlyCollator(tokenizer)
++    data_collator = E2Collator(tokenizer)
+
+     # 训练
+     print("[4/4] 开始训练...")
+@@ -246,9 +217,19 @@
+         data_collator=data_collator,
+     )
+
++    if trainer.accelerator.gradient_accumulation_steps != 1:
++        raise ValueError("Unexpected outer accumulation scaling")
++    trainer.add_callback(WindowAudit(trainer, Path(args.output_dir)/"loss_windows.jsonl"))
+     start_time = time.time()
+     trainer.train()
+     elapsed = time.time() - start_time
++    windows = [json.loads(line) for line in (Path(args.output_dir)/"loss_windows.jsonl").read_text().splitlines()]
++    if trainer.state.global_step != 134 or len(windows) != 134:
++        raise ValueError("Expected 134 optimizer updates")
++    if [row["microbatches"] for row in windows] != [16]*133+[13]:
++        raise ValueError("Full/tail window counts differ")
++    if sum(row["effective_tokens"] for row in windows) != 20042:
++        raise ValueError("Full Train supervision token count differs")
+     print(f"\n训练完成，耗时: {elapsed/60:.1f} 分钟")
+
+     # 保存adapter
+@@ -274,7 +255,15 @@
+         "training_time_minutes": round(elapsed / 60, 1),
+         "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+         "supervision": "only assistant label JSON {\"label\":\"...\"}",
+-        "loss_implementation": "experimental supervised-position logits; causal next-token mean cross-entropy",
++        "loss_implementation": "sum(weight * assistant CE) / actual unweighted effective-token window N",
++        "na_weight": args.na_weight,
++        "other_class_weight": 1.0,
++        "weight_scope": "all supervised assistant JSON and EOS tokens of the sample",
++        "outer_extra_division": False,
++        "initialization": "fresh LoRA on official base, no old adapter or checkpoint resume",
++        "baseline_script_sha256": "9a47a2daa2c92b19d6274e26b526075a5402406e3de068852585ff32818e4aba",
++        "derived_script_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
++        "loss_windows_sha256": hashlib.sha256((Path(args.output_dir)/"loss_windows.jsonl").read_bytes()).hexdigest(),
+         "enable_thinking": False,
+         "truncation_policy": "fail on overlength; no silent truncation",
+         "input_path": str(args.inputs or Path(SAROL_INPUT_DIR) / "model_inputs_train_bm25_top10_sentences.jsonl"),

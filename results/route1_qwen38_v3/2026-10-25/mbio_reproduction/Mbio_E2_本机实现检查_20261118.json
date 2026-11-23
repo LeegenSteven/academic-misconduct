@@ -1,0 +1,91 @@
+{
+  "status": "E2_CPU_IMPLEMENTATION_CHECK_PASS_NOT_27B_EQUIVALENCE",
+  "cases": [
+    {
+      "na_weight": 1.0,
+      "microbatches": 29,
+      "window_sizes": [
+        16,
+        13
+      ],
+      "window_token_counts": [
+        80,
+        63
+      ],
+      "max_gradient_abs": 1.4901161193847656e-08,
+      "max_parameter_abs": 0.0,
+      "passed": true
+    },
+    {
+      "na_weight": 1.5,
+      "microbatches": 29,
+      "window_sizes": [
+        16,
+        13
+      ],
+      "window_token_counts": [
+        80,
+        63
+      ],
+      "max_gradient_abs": 1.4901161193847656e-08,
+      "max_parameter_abs": 0.0,
+      "passed": true
+    },
+    {
+      "na_weight": 2.0,
+      "microbatches": 29,
+      "window_sizes": [
+        16,
+        13
+      ],
+      "window_token_counts": [
+        80,
+        63
+      ],
+      "max_gradient_abs": 2.9802322387695312e-08,
+      "max_parameter_abs": 0.0,
+      "passed": true
+    }
+  ],
+  "versions": {
+    "torch": "2.12.0",
+    "transformers": "5.8.0",
+    "accelerate": "1.14.0"
+  },
+  "scope": "synthetic small model; full-logit weighted CE oracle versus selected-logit Trainer; loss, gradient, AdamW updates; 16+13 actual microbatch windows; masked padding and supervised EOS",
+  "cuda_initialized": false,
+  "formal_train_or_dev_run": false,
+  "final_package_sha256": "25434c009fd47d65d0db84bda4e51c1f53c09c8d88940d130d51e7eeb16218cf",
+  "final_package_bytes": 1892183,
+  "verified_package_members": 21,
+  "cpu_check_package_sha256": "bb47ffb9ad30a913050a0e271467904523dbe27c742670c2f9468a02bc5860be",
+  "cpu_check_completed_utc": "2026-11-18T07:27:56.673268+00:00",
+  "final_difference_from_cpu_checked_package": "return packaging and artifact-hash inventory only; loss, test, trainer, input validation and frozen input members unchanged",
+  "checked_code_sha256": {
+    "code/cmj/train_mbio_e2_20261118.py": "9a8ef10eceb0737a35c6392f0e92cf5f3065ecee1d11f29c6b4f6328729a7cc0",
+    "code/mbio_e2_loss_20261118.py": "35ee85982a1fdeb715744602ce155e6054581d3636d98bd652f290f1943bb06b",
+    "code/check_mbio_e2_loss_20261118.py": "c652c97531a3999954dfeef04091684d203f330e240d0ecac71c4b939ab26c25",
+    "code/cmj/route1_qwen38_eval_v1.py": "c5a5862512911c37bad0e131d8f7342658c78443f8c1df3a5b0e4ea81eaa1d42",
+    "code/shared/route1_qwen38/data_contract.py": "93e881ea4a9d8dc92c897a87862a185bd5527ee58f31567472e29a8ef7261776",
+    "code/shared/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/shared/route1_qwen38/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/cmj/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/eval_seed42.py": "62a6cba6009c6815bcc89b614beb707dfe35c92d5dcba83c7ac0546029059ed6"
+  },
+  "full_input_check": {
+    "train": 2141,
+    "dev": 316,
+    "train_supervised_tokens": 20042,
+    "train_max_tokens": 4924,
+    "dev_max_input": 2574,
+    "dev_max_budget": 3086
+  },
+  "raw_dev_mapping_verified": {
+    "records": 316,
+    "etiquette": 40,
+    "other_na": 61
+  },
+  "historical_dev_metrics_recomputed": true,
+  "synthetic_archive_transport_check_passed": true,
+  "runtime_status": "prepared_not_run; A100 preflight and all E2 model runs still pending"
+}

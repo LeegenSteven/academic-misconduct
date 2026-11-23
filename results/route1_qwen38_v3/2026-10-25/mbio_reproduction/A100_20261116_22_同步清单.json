@@ -1,0 +1,375 @@
+{
+  "generated_utc": "2026-11-23T01:38:13.6289107Z",
+  "base_commit": "a1e2a99f858b7e9a8d9cb7a1aefd2870027ccc79",
+  "weekly_scope": "2026-11-16..2026-11-22",
+  "entry_count": 72,
+  "entries": [
+    {
+      "path": "code/ly/analyze_mbio_e4e5_retrieval_gaps_20261121.py",
+      "bytes": 12384,
+      "sha256": "add541fd91e1e49229159ab8633f0d54a5aa889a0683b2570c6dab2b551a77dc"
+    },
+    {
+      "path": "code/ly/audit_mbio_e2_return_20261119.py",
+      "bytes": 18485,
+      "sha256": "849ca6833652d077ce187d136de7949b1f0027812d8a1ba7832ce813838c6e15"
+    },
+    {
+      "path": "code/ly/audit_mbio_e3_return_20261121.py",
+      "bytes": 18321,
+      "sha256": "ec431787a22e46e7b2ae340b5b319a8e41a94b748537f1779c62b04e5bf279a3"
+    },
+    {
+      "path": "code/ly/build_mbio_e2_20261118.py",
+      "bytes": 9780,
+      "sha256": "cc38beb0d9c2e42e28780c4806364a1a746bd0c3a518cafbaed2b547da9fb1ea"
+    },
+    {
+      "path": "code/ly/build_mbio_e3_20261121.py",
+      "bytes": 9968,
+      "sha256": "5ccf35286a6954f01a7165fd3a31db05bac490986d9a8d83cbada8dc0a8aeebb"
+    },
+    {
+      "path": "code/ly/check_mbio_e2_loss_20261118.py",
+      "bytes": 6129,
+      "sha256": "c652c97531a3999954dfeef04091684d203f330e240d0ecac71c4b939ab26c25"
+    },
+    {
+      "path": "code/ly/check_mbio_e3_20261121.py",
+      "bytes": 5879,
+      "sha256": "ab6a6df823a4d9f07f441b6c56b39094bd9278c9f0813e3f7fc84f01acaf9620"
+    },
+    {
+      "path": "code/ly/check_mbio_e3_workflow_20261121.py",
+      "bytes": 6791,
+      "sha256": "78faf0f9dbc421161fe33ae4f9c11067cdf3014b727b178626fd54ebff8315d6"
+    },
+    {
+      "path": "code/ly/mbio_e2_loss_20261118.py",
+      "bytes": 5071,
+      "sha256": "35ee85982a1fdeb715744602ce155e6054581d3636d98bd652f290f1943bb06b"
+    },
+    {
+      "path": "code/ly/mbio_e2_run_20261118.pyz",
+      "bytes": 1892183,
+      "sha256": "25434c009fd47d65d0db84bda4e51c1f53c09c8d88940d130d51e7eeb16218cf"
+    },
+    {
+      "path": "code/ly/mbio_e2_run_20261118.pyz.sha256",
+      "bytes": 92,
+      "sha256": "21d3f6fd6e38df8313decf5ea08307d806020142f1179a86389b519815a032a0"
+    },
+    {
+      "path": "code/ly/mbio_e2_training_changes_20261118.diff",
+      "bytes": 8936,
+      "sha256": "46a067ded9254f67edd30fa153ebb79322b0a493ca754077ce6a535e80389d39"
+    },
+    {
+      "path": "code/ly/mbio_e3_run_20261121.pyz",
+      "bytes": 4376557,
+      "sha256": "3fb6e49d6fbdcbfe7b5a2eea19ae8079385831910dcd67eec7b44ad60d9b0671"
+    },
+    {
+      "path": "code/ly/mbio_e3_run_20261121.pyz.sha256",
+      "bytes": 92,
+      "sha256": "e37c57dc7774c3ce0fb7a598231ac2675d4bbc82ede4b8821111f87a5f54c38c"
+    },
+    {
+      "path": "code/ly/mbio_e3_training_20261121.py",
+      "bytes": 3425,
+      "sha256": "6d31e4671e34387d3fef5d5e2031a8ecfd61f125c25daacf5e2bf55663b436d3"
+    },
+    {
+      "path": "code/ly/mbio_e4e5_run_20261118.pyz",
+      "bytes": 121172,
+      "sha256": "5b5634585da21a184307d36f2e73585b24c62569db849158de0034759c434a8e"
+    },
+    {
+      "path": "code/ly/repair_mbio_e2_summary_20261119.py",
+      "bytes": 11083,
+      "sha256": "2a18dd5db708d79ef3d620e2b49a31b3a00cb943aeef5dc1d02f74da2b01bbde"
+    },
+    {
+      "path": "code/ly/run_mbio_e2_20261118.py",
+      "bytes": 23281,
+      "sha256": "c0309db2617b8e29aac2d61024b6282601bb19f2f33752fb4c395640d8d18adc"
+    },
+    {
+      "path": "code/ly/run_mbio_e3_20261121.py",
+      "bytes": 22482,
+      "sha256": "cf0cfa27d2127cdbbe20250958788212b8318d7830f084435bba95b6f55a5d66"
+    },
+    {
+      "path": "code/ly/run_mbio_e4e5_20261118.py",
+      "bytes": 19507,
+      "sha256": "b810c0682a2ddf7086039c7ccefa1bb1fa90969834b735d338677254d9699aa6"
+    },
+    {
+      "path": "code/ly/SHA256SUMS_E4E5_20261120.txt",
+      "bytes": 437,
+      "sha256": "29000130ea6cef1c97a946a7b07ade93fd52ca6b1dbee0ae6907f3d4cef079f3"
+    },
+    {
+      "path": "code/ly/train_mbio_e2_20261118.py",
+      "bytes": 12662,
+      "sha256": "9a8ef10eceb0737a35c6392f0e92cf5f3065ecee1d11f29c6b4f6328729a7cc0"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/collaboration/11.16-11.22/15条双端证据_路线一回填.xlsx",
+      "bytes": 22067,
+      "sha256": "fac76fa7993bda3285a7563cdeec806f87f9f458f713fa94995addb82e255e48"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/collaboration/11.16-11.22/25条3条个人差异_原文补证_20261121.json",
+      "bytes": 27842,
+      "sha256": "d2c2c305c87fdcfea330ca202bd43fe17571679d50abe64dea90ee7e45a64e31"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/collaboration/11.16-11.22/25条5条争议_原文补证_20261120.json",
+      "bytes": 42596,
+      "sha256": "800176c40b31702f404aa64f61856f3d50341e417872628473f8d828d965ae11"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/collaboration/11.16-11.22/25条5条争议_原文补证_20261120.md",
+      "bytes": 21826,
+      "sha256": "90e845f90a0a967bed89186c79452db05d3a1d1fded8ec34471e371982760a3e"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/collaboration/11.16-11.22/成员3_JCR定向29条候选边_20261121.csv",
+      "bytes": 13056,
+      "sha256": "9159107799e518cc7e3ca401a7968fb6d526874e8962827cf6fe20ab90381e4a"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_20261116_22_同步索引.md",
+      "bytes": 1927,
+      "sha256": "8d6a3a999ab4c70f722f7ea177d51c7b1f16c1067cc5310aaadc04e977953148"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/a100_archive_validation_20261101.json",
+      "bytes": 5821,
+      "sha256": "e9ac0e75032f00962d9e5e10169b84467080114cd392b15048d956dcb0427bd6"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_experiment.json",
+      "bytes": 1021,
+      "sha256": "d64681405b349ee27e09f7ddf8eb04f5e02aee3113bdf79c5cf3c351c75bb3af"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_launch_request.json",
+      "bytes": 627,
+      "sha256": "c6a0054bb149e55409d41542ad3850616ce2da92949367b41367cb88778ef226"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_local_validation_20261119.json",
+      "bytes": 17910,
+      "sha256": "1bbb17f8047d18e30293b0166d959bcd3827ccf4e387229ea2e075a1864d7460"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_mbio_e2_20261118T074133_454938Z.tar.gz",
+      "bytes": 2049601,
+      "sha256": "b2c79ac7ffb50b57b8401d90cdc7528ea9a7608d292837b875d5769df01227b0"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_mbio_e2_20261118T074133_454938Z.tar.gz.sha256",
+      "bytes": 105,
+      "sha256": "39abc7e441aa20620961c1bebc9038c58d66fcbf6df226be9e05b854f95f5870"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_per_record_dev_comparison.csv",
+      "bytes": 101642,
+      "sha256": "8eeb7d828982aeb0eb72333104867940282a055d29f52175af6d5e4cd4454806"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_preflight.json",
+      "bytes": 273071,
+      "sha256": "a648e8de1e60177fc5b3966886531d16d4cb8b9173af42f66cd3dcda134a232f"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_return_manifest.json",
+      "bytes": 8878,
+      "sha256": "d1ec404f2370b109ce7aad980ecc9f9cf661aa47928d82ac391b10507ab6e24f"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_status.failed_before_summary_recovery_20261119.json",
+      "bytes": 295,
+      "sha256": "cad1aaadd18ad0fc89b78a1bf39bfae5f1a6d6eca962e38cf89d5bea23ab5f7e"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_status.json",
+      "bytes": 494,
+      "sha256": "125705922455501951b15656a03da0cfc9e54bd98cb8b44ed4323aec841cdbdb"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_summary_recovery_20261119.json",
+      "bytes": 9684,
+      "sha256": "2c490b6fb88b45920af9779f610377b6911ef0aa57f59734a126cae4ad3a5d2d"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E2_summary.json",
+      "bytes": 4896,
+      "sha256": "ddb383004f7335fb035d772074ccc2654eed499d1707abdf8c8113db373b08da"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_experiment.json",
+      "bytes": 2363,
+      "sha256": "377bc33791295dcefaf60b7bcdb80df4ac011051054e24376313d8618f2edec3"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_launch_request.json",
+      "bytes": 612,
+      "sha256": "4482ce8472eb924780fcb3df9d71748892d36f07cf8bb99558d42f6d5814f601"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_local_validation_20261121.json",
+      "bytes": 16260,
+      "sha256": "472ee6b3001d2b5de3171e7aa253992234c1a7ca8ae02d567021fec59d9ce467"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_mbio_e3_20261121T083039_200182Z.tar.gz",
+      "bytes": 4425734,
+      "sha256": "9997b051f2fb6d34828b47cf5f119c6406cc3e72f3352119097e980030f066f2"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_mbio_e3_20261121T083039_200182Z.tar.gz.sha256",
+      "bytes": 105,
+      "sha256": "245610cdd4b5cded30f1bce316192c931789e8d02abde151c7fbd9eaebbe7185"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_per_record_dev_comparison.csv",
+      "bytes": 58203,
+      "sha256": "fcda26108b3d17e98678c57e4a6cc110959b855dc8690b3082ba9600e4df64e1"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_preflight.json",
+      "bytes": 282014,
+      "sha256": "15c020e2e6608033a8079ade5c90c0529bd16d0583a89633f5d9fd202fdfdb89"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_return_manifest.json",
+      "bytes": 6700,
+      "sha256": "55f074c89777920c9345a0e8e15cc7f6aebef565a832501cfa3d231216cb1b90"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_status.json",
+      "bytes": 327,
+      "sha256": "7f16252966b76b3c6532c7ca1569cb7dcd8e163bc9efbea9f9f9bf15743e6d33"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E3_summary.json",
+      "bytes": 3465,
+      "sha256": "aeab6e8f02f6eb016b18487905da79b8cc8f909e0df929e4ba571289280b0a39"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E4E5_launch_request.json",
+      "bytes": 600,
+      "sha256": "a92958429412f442fe46ca0538a56946cb9e6cd7c88c802308e3d8379c695735"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E4E5_mbio_e4e5_20261118T064653_728085Z.tar.gz",
+      "bytes": 132558,
+      "sha256": "a13b74e77bec4a7829ed8b542371ac502991c499f4ab3a24ebcbbf7d993b9357"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E4E5_mbio_e4e5_20261118T064653_728085Z.tar.gz.sha256",
+      "bytes": 107,
+      "sha256": "c8ed5d4730a5ff09120f2c3867fd87cf81ce186de1ccbd2db840b0704032beb5"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E4E5_per_record_comparison.csv",
+      "bytes": 8826,
+      "sha256": "b26cdd860f11964ee563d60d96a5eaa9e5782ac64ac31e756e3c0638766f100f"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E4E5_preflight.json",
+      "bytes": 7259,
+      "sha256": "e7d2e570d4c6d855d373d303d01db1dad2ff5e003464ebeec0d201955bdab4fb"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E4E5_return_manifest.json",
+      "bytes": 4764,
+      "sha256": "48398020ab058815ceb33cfeaf19897ef5906510a11d5cb47aa9f77c337390d2"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E4E5_status.json",
+      "bytes": 207,
+      "sha256": "a84e538ae593950c36887dbcf902c364defab8d5b233d34f616aa617153f99f0"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/A100_E4E5_summary.json",
+      "bytes": 1465,
+      "sha256": "b926a1a2c1bc970e21d6e28895712ab9486270503952aa514a22ce2e63b0d4c4"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/E4E5_A100执行说明_20261118.md",
+      "bytes": 4880,
+      "sha256": "a61b74d064344cdff720b2a542070960ea8705b07aa383636082983889b3fe00"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E2_本机实现检查_20261118.json",
+      "bytes": 3353,
+      "sha256": "c106720a2a17029e94d00fd17ed2fb4785ec81af2578dcfb84856b20e7812c5e"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E2_结果汇总_20261119.md",
+      "bytes": 9272,
+      "sha256": "fa384c4b2f86872ee1d0f6b778c51bb25b1a847f7eba8bb904204de85c6d090a"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E2_运行与核验_20261118.md",
+      "bytes": 10775,
+      "sha256": "8e05d44d5127388575f068a613dba767d447a772afd55a8935c4436d8b45edee"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E3_本机检查_20261121.json",
+      "bytes": 347687,
+      "sha256": "957f62eeacf52d1755cb62df3067bc8e3e2dee574147768a6d905d606d5818f9"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E3_结果汇总_20261121.md",
+      "bytes": 11530,
+      "sha256": "f0881dec03d1f1b47b48dcf3329b2d709563596f4f22dd41028cbb58a881a97b"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E3_运行与核验_20261121.md",
+      "bytes": 10806,
+      "sha256": "67e4c72478f07f68750ad869d6914d1eb16ac457276fe7bb511faff21a7d52c3"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E4E5_包体核验_20261120.json",
+      "bytes": 3504,
+      "sha256": "2dfd96da7e9dde8e208210a7bd7a0f88ba952188d7f1d306b2f227405c4d3d18"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E4E5_单元复核_20261120.csv",
+      "bytes": 469,
+      "sha256": "5e8aaac1193f68d782efbe4cd62b2146ee4b1c84c77cc36ddb5407cb1365d8af"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E4E5_检索缺口逐条分析_20261121.json",
+      "bytes": 69232,
+      "sha256": "b2f13ea5bb6f9ead05835717cb2c90c542f18254ac2e6f7ed75baeecdd56e621"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E4E5_结果复核与改进建议_陈明进_20261120.md",
+      "bytes": 14960,
+      "sha256": "08ec94c00a524dfebfb7dc7db3455efa4f1df02b71a1a330f4610f68c8ad9eeb"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E4E5_结果汇总_20261118.md",
+      "bytes": 30008,
+      "sha256": "25bba269475790fe1cbc0750a42d8394b5e4278afe3bc46c0e68b614dc946226"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E4E5_逐条复核_20261120.csv",
+      "bytes": 6927,
+      "sha256": "99cb5643529eef4e44d55896bef5767014efdebd83476e4d9b8a44923b934848"
+    }
+  ],
+  "excluded": [
+    "weekly report Word files",
+    "handoff chat ZIPs",
+    "source PDFs",
+    "full model weights",
+    "temporary extracted directories"
+  ]
+}

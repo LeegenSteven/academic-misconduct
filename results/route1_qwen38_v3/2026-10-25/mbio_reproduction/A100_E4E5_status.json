@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "units_completed": 4,
+  "expected_units": 4,
+  "pid": 2445360,
+  "current_unit": "ckpt134_e5",
+  "prediction_records": 68,
+  "finished_utc": "2026-11-18T06:53:43.131095+00:00"
+}

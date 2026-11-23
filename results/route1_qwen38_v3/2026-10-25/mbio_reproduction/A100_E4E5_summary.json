@@ -1,0 +1,54 @@
+{
+  "status": "ALL_4_UNITS_COMPLETE",
+  "units": [
+    {
+      "checkpoint": 100,
+      "group": "e4",
+      "total": 24,
+      "baseline_correct_top10": 12,
+      "new_correct_top20": 12,
+      "baseline_na_recall": 0.5,
+      "new_na_recall": 0.5,
+      "subset_macro_f1_fixed_three_labels": 0.2222222222222222,
+      "invalid_count": 0
+    },
+    {
+      "checkpoint": 100,
+      "group": "e5",
+      "total": 10,
+      "baseline_correct_top10": 3,
+      "new_correct_top20": 5,
+      "baseline_na_recall": 0.3,
+      "new_na_recall": 0.5,
+      "subset_macro_f1_fixed_three_labels": 0.2222222222222222,
+      "invalid_count": 0
+    },
+    {
+      "checkpoint": 134,
+      "group": "e4",
+      "total": 24,
+      "baseline_correct_top10": 10,
+      "new_correct_top20": 10,
+      "baseline_na_recall": 0.4166666666666667,
+      "new_na_recall": 0.4166666666666667,
+      "subset_macro_f1_fixed_three_labels": 0.19607843137254902,
+      "invalid_count": 0
+    },
+    {
+      "checkpoint": 134,
+      "group": "e5",
+      "total": 10,
+      "baseline_correct_top10": 2,
+      "new_correct_top20": 3,
+      "baseline_na_recall": 0.2,
+      "new_na_recall": 0.3,
+      "subset_macro_f1_fixed_three_labels": 0.15384615384615385,
+      "invalid_count": 0
+    }
+  ],
+  "prediction_records": 68,
+  "unique_dev_records": 34,
+  "metric_scope": "E4 and E5 are NOT_ACCURATE-only subgroups; Macro-F1 is subgroup-only.",
+  "full_316_dev_macro_f1": null,
+  "test_run": false
+}
