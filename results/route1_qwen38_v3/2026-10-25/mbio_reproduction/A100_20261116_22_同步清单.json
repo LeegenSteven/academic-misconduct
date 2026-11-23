@@ -1,8 +1,8 @@
 {
   "generated_utc": "2026-11-23T01:38:13.6289107Z",
-  "base_commit": "a1e2a99f858b7e9a8d9cb7a1aefd2870027ccc79",
+  "base_commit": "962fed0b4a4fdd65038f9704c47cd2d93aa83d86",
   "weekly_scope": "2026-11-16..2026-11-22",
-  "entry_count": 72,
+  "entry_count": 73,
   "entries": [
     {
       "path": "code/ly/analyze_mbio_e4e5_retrieval_gaps_20261121.py",
@@ -363,6 +363,11 @@
       "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/Mbio_E4E5_逐条复核_20261120.csv",
       "bytes": 6927,
       "sha256": "99cb5643529eef4e44d55896bef5767014efdebd83476e4d9b8a44923b934848"
+    },
+    {
+      "path": "results/route1_qwen38_v3/2026-10-25/mbio_reproduction/README.md",
+      "bytes": 7678,
+      "sha256": "3af109374fa8c9cd4cf02391feddde819721ab5e9bdab81fa102b31513cdec77"
     }
   ],
   "excluded": [
