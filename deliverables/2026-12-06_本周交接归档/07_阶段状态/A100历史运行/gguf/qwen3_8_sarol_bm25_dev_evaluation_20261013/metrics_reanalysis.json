@@ -1,0 +1,70 @@
+{
+  "task": "Sarol Dev Qwen3 existing-output reanalysis",
+  "status": "reanalysis_completed_no_new_inference",
+  "data_version": "sarol-quality-v1",
+  "num_claims": 316,
+  "accuracy": 0.6107594936708861,
+  "macro_f1": 0.5878729237219803,
+  "gold_counts": {
+    "ACCURATE": 191,
+    "NOT_ACCURATE": 101,
+    "IRRELEVANT": 24
+  },
+  "predicted_counts": {
+    "NOT_ACCURATE": 164,
+    "ACCURATE": 124,
+    "IRRELEVANT": 28
+  },
+  "per_class": {
+    "ACCURATE": {
+      "precision": 0.8467741935483871,
+      "recall": 0.5497382198952879,
+      "f1": 0.6666666666666666
+    },
+    "NOT_ACCURATE": {
+      "precision": 0.45121951219512196,
+      "recall": 0.7326732673267327,
+      "f1": 0.558490566037736
+    },
+    "IRRELEVANT": {
+      "precision": 0.5,
+      "recall": 0.5833333333333334,
+      "f1": 0.5384615384615384
+    }
+  },
+  "confusion_matrix": {
+    "ACCURATE": {
+      "ACCURATE": 105,
+      "NOT_ACCURATE": 80,
+      "IRRELEVANT": 6
+    },
+    "NOT_ACCURATE": {
+      "ACCURATE": 19,
+      "NOT_ACCURATE": 74,
+      "IRRELEVANT": 8
+    },
+    "IRRELEVANT": {
+      "ACCURATE": 0,
+      "NOT_ACCURATE": 10,
+      "IRRELEVANT": 14
+    }
+  },
+  "failure_status_counts": {
+    "null": 174,
+    "NOT_ACCURATE": 129,
+    "invalid_reason": 8,
+    "MISSING_EVIDENCE": 1,
+    "no_evidence": 3,
+    "IRRELEVANT": 1
+  },
+  "model_name_counts": {
+    "Qwen3.8": 316
+  },
+  "evidence_id_validation": {
+    "claims_with_out_of_range_ids": 0,
+    "claim_ids": [],
+    "note": "This is an input/evidence-ID check; label metrics are computed from labels only."
+  },
+  "confidence_note": "confidence is retained as self-reported confidence; no calibrated score_* fields are produced.",
+  "limitation": "This is a re-score of an existing Dev output, not a new inference under a newly frozen A100 configuration."
+}

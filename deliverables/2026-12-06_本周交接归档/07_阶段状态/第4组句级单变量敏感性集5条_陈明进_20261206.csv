@@ -1,0 +1,6 @@
+﻿citation_id,group,gold,ckpt100_original_pred,ckpt134_original_pred,ckpt100_correct,ckpt134_correct,gap_type,ckpt100_failure,ckpt134_failure,source_batch
+63,E4,NOT_ACCURATE,ACCURATE,ACCURATE,False,False,E4_SENT_MISS_DOC_HIT,annotated_sentence_not_retrieved,annotated_sentence_not_retrieved,补查5条
+230,E4,NOT_ACCURATE,ACCURATE,ACCURATE,False,False,E4_SENT_MISS_DOC_HIT,annotated_sentence_not_retrieved,annotated_sentence_not_retrieved,补查5条
+261,E4,NOT_ACCURATE,NOT_ACCURATE,NOT_ACCURATE,True,True,E4_SENT_MISS_DOC_HIT,correct,correct,补查5条
+267,E4,NOT_ACCURATE,ACCURATE,ACCURATE,False,False,E4_SENT_MISS_DOC_HIT,annotated_sentence_not_retrieved,annotated_sentence_not_retrieved,补查5条
+281,E4,NOT_ACCURATE,ACCURATE,ACCURATE,False,False,E4_SENT_MISS_DOC_HIT,annotated_sentence_not_retrieved,annotated_sentence_not_retrieved,补查5条

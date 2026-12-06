@@ -1,0 +1,301 @@
+{
+ "period": [
+  "2026-11-30",
+  "2026-12-06"
+ ],
+ "count_excluding_manifest": 49,
+ "files": [
+  {
+   "path": "03_JCR29主表与推理/JCR29_按ID接入融合主表_20261201.csv",
+   "size_bytes": 21923,
+   "sha256": "06f7a90ee8d8d0a5a6caf35a43e36f617f656fa2ff906fa7409e06073b4d0fef",
+   "source": "11.23-11.29/回传_JCR29融合排序结果_20261204/JCR29_按ID接入融合主表_20261201.csv"
+  },
+  {
+   "path": "03_JCR29主表与推理/JCR29两条处置_变更对照_20261203.csv",
+   "size_bytes": 3293,
+   "sha256": "522990a7bf3a6b9b57113b277414723b853ad68ab3600449b94feaf9e34ee7e7",
+   "source": "11.30-12.6/JCR29两条处置_变更对照_20261203.csv"
+  },
+  {
+   "path": "03_JCR29主表与推理/JCR29主表回填patch_两条待核_陈明进_20261201(1).csv",
+   "size_bytes": 1850,
+   "sha256": "9a24200bf9e2af0ae1e0052a29cbf984a480be19aa0e4df785fc06c06acc42fd",
+   "source": "11.30-12.6/JCR29主表回填patch_两条待核_陈明进_20261201(1).csv"
+  },
+  {
+   "path": "03_JCR29主表与推理/JCR29主表回填patch说明_两条待核_陈明进_20261201(1).md",
+   "size_bytes": 3095,
+   "sha256": "89d10b6fcbaa2f205706885fc2b736d0650cee91b04303695e05d1af50b33b2c",
+   "source": "11.30-12.6/JCR29主表回填patch说明_两条待核_陈明进_20261201(1).md"
+  },
+  {
+   "path": "03_JCR29主表与推理/JCR29唯一主表_20261203.csv",
+   "size_bytes": 12289,
+   "sha256": "c1872acb711bfd64dbc265eb432be4e07e08f256ff9126c0835bad5c8194980c",
+   "source": "11.30-12.6/JCR29唯一主表_20261203.csv"
+  },
+  {
+   "path": "03_JCR29主表与推理/JCR29唯一主表_20261206.csv",
+   "size_bytes": 12343,
+   "sha256": "39c00387338d0cc2759df291c2a4c7661cd2077c660bce53e10b2675bdce1144",
+   "source": "11.30-12.6/JCR29唯一主表_20261206.csv"
+  },
+  {
+   "path": "03_JCR29主表与推理/JCR29推理状态_变更对照_20261206.csv",
+   "size_bytes": 2748,
+   "sha256": "6649dcd1da234efb0402751811239ca3b1defb36fdd829a4fee584c2dc3a8b4b",
+   "source": "11.30-12.6/JCR29推理状态_变更对照_20261206.csv"
+  },
+  {
+   "path": "03_JCR29主表与推理/JCR29推理状态更新说明_20261206.md",
+   "size_bytes": 1672,
+   "sha256": "a9f35a9ee1689f2392e8d98d3e93c2a8b475ab68cab3a87d1e75b74c8f859f69",
+   "source": "11.30-12.6/JCR29推理状态更新说明_20261206.md"
+  },
+  {
+   "path": "03_JCR29主表与推理/JCR29最新逐ID口径表_20261124.md",
+   "size_bytes": 32459,
+   "sha256": "45791728da8f24a3f07f10f5805a24054c4af4e54e724e59730d5a99862dd512",
+   "source": "11.23-11.29/JCR29最新逐ID口径表_20261124.md"
+  },
+  {
+   "path": "03_JCR29主表与推理/五组指标对照.csv",
+   "size_bytes": 4967,
+   "sha256": "b2c275d992fe416b3a43e0bd93cabceb801c11b152d54c8540de273821209564",
+   "source": "11.23-11.29/回传_JCR29融合排序结果_20261204/五组指标对照.csv"
+  },
+  {
+   "path": "03_JCR29主表与推理/回传说明.txt",
+   "size_bytes": 1225,
+   "sha256": "e14b40391633774f1f470536a76c660e2178c0d78b193080edb231a7b89368c3",
+   "source": "11.23-11.29/回传_JCR29融合排序结果_20261204/回传说明.txt"
+  },
+  {
+   "path": "04_D1对账与四折/15条与JCR核验记录_20261123.md",
+   "size_bytes": 28254,
+   "sha256": "c4876847f1f6ac2344832f2faa068f65c8a5216cbb90d1a7094d92d20385d5db",
+   "source": "11.16-11.22/15条与JCR核验记录_20261123.md"
+  },
+  {
+   "path": "04_D1对账与四折/D1口径对账_给李云_20261203修订(1).xlsx",
+   "size_bytes": 26588,
+   "sha256": "3b9a093e3f55635c30b8bed97164a43e3adc510be4e5da6f20da3316e4b8d376",
+   "source": "11.30-12.6/D1口径对账_给李云_20261203修订(1).xlsx"
+  },
+  {
+   "path": "04_D1对账与四折/four_fold_summary_20261130.csv",
+   "size_bytes": 1351,
+   "sha256": "913e45a3cfdc16fb141b473a5826f5e194ade624a717e33db5bf34a3474fff3d",
+   "source": "11.23-11.29/four_fold_summary_20261130.csv"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/11项最小证据确认增量_陈明进_20261202.csv",
+   "size_bytes": 4197,
+   "sha256": "6888daeb292c2ab9d69e94298d1525fd5ad028df3ad52b8f9907e19c176d952e",
+   "source": "11.30-12.6/11项最小证据确认增量_陈明进_20261202.csv"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/11项最小证据确认增量说明_陈明进_20261202.md",
+   "size_bytes": 3731,
+   "sha256": "4c6cd5868bbf2406797b45529f25d750d7964f730f49123fe55d05c4626ebba5",
+   "source": "11.30-12.6/11项最小证据确认增量说明_陈明进_20261202.md"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/R2EXP25_04_12_19复核_陈明进_20261203(1).csv",
+   "size_bytes": 1166,
+   "sha256": "31f2a4f0397ce41c47a5011b82b86baaa7d274e293b98d7b4c5f13dd31d19624",
+   "source": "11.30-12.6/R2EXP25_04_12_19复核_陈明进_20261203(1).csv"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/R2EXP25_04_12_19复核_陈明进_20261203(1).md",
+   "size_bytes": 5685,
+   "sha256": "a2caf9951dea77c61904b3a83d54aaaef19edd2989db1c4d39d9962b191dcac4",
+   "source": "11.30-12.6/R2EXP25_04_12_19复核_陈明进_20261203(1).md"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/R2EXP25三条共同标签确认_陈明进_20261206(1).csv",
+   "size_bytes": 895,
+   "sha256": "47702cf0251a50bd75770e55318e33ca36005d728aaa74e520960a55dfcf6df4",
+   "source": "11.30-12.6/R2EXP25三条共同标签确认_陈明进_20261206(1).csv"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/R2EXP25三条共同标签确认_陈明进_20261206.md",
+   "size_bytes": 4073,
+   "sha256": "b17dd964952b3f9fc92e41b28d342b8dbb8952ee2df9c31466e178589549d208",
+   "source": "11.30-12.6/R2EXP25三条共同标签确认_陈明进_20261206.md"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/R2EXP25三条分项确认_陈明进_20261204(1).csv",
+   "size_bytes": 1002,
+   "sha256": "df5ff12096f23e6aaafd4770a663d234c435f53e4127ee8126667b6e0ce4b03b",
+   "source": "11.30-12.6/R2EXP25三条分项确认_陈明进_20261204(1).csv"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/R2EXP25三条分项确认_陈明进_20261204(1).md",
+   "size_bytes": 2679,
+   "sha256": "37145184b7e0d814a5e349fc2f10f35c6ab4f4109967746ca0f1129e90f90822",
+   "source": "11.30-12.6/R2EXP25三条分项确认_陈明进_20261204(1).md"
+  },
+  {
+   "path": "05_历史批次与R2EXP25/李云_R2EXP25_04_12_19个人意见确认_20261205.json",
+   "size_bytes": 4379,
+   "sha256": "e62ed1ea413c344faac8a6009fe2374d831f5035727bd4efd1d54e64dc0d4abb",
+   "source": "11.30-12.6/李云_R2EXP25_04_12_19个人意见确认_20261205.json"
+  },
+  {
+   "path": "06_结题复核与CPLOYO/7条14处共同结论_李云杨帆_20261206.csv",
+   "size_bytes": 13896,
+   "sha256": "26e5267cb32f98ae2210d8c1cc4362f057965b9db3894c630efed1d6755e6806",
+   "source": "11.30-12.6/7条14处共同结论_李云杨帆_20261206.csv"
+  },
+  {
+   "path": "06_结题复核与CPLOYO/CPLOYO两条_正式版个人意见回填_李云_20261203.csv",
+   "size_bytes": 2282,
+   "sha256": "43c028b2cd2928cf36a65a1425a42025ee54bc99f1ffef4cb2afac9ae6ed236d",
+   "source": "11.30-12.6/CPLOYO两条_正式版个人意见回填_李云_20261203.csv"
+  },
+  {
+   "path": "06_结题复核与CPLOYO/CPLOYO肾病引用_共同结论_20261203.csv",
+   "size_bytes": 1534,
+   "sha256": "6f97eefa275f254fa26ed85b696597ac3d85ad2d8c2ee22bb502b806be54acb8",
+   "source": "11.23-11.29/发李云_CPLOYO肾病引用_共同结论回填_20261203/CPLOYO肾病引用_共同结论_20261203.csv"
+  },
+  {
+   "path": "06_结题复核与CPLOYO/两条review_id_正式版定位与版本差异.csv",
+   "size_bytes": 2065,
+   "sha256": "d1e935d7cbcb1a1a77d23e3ae5a1764174f61d4019e6528b6ebebc780a02d55a",
+   "source": "11.23-11.29/发路线一_CPLOYO正式版与关键页_20261202/两条review_id_正式版定位与版本差异.csv"
+  },
+  {
+   "path": "06_结题复核与CPLOYO/先看_复核说明.md",
+   "size_bytes": 1400,
+   "sha256": "cc21fe42c303d6708d257b37414088786464db4d32153d05328906b7b5c825c2",
+   "source": "11.23-11.29/发李云_结题原文复核_20261201/先看_复核说明.md"
+  },
+  {
+   "path": "06_结题复核与CPLOYO/独立复核用表.csv",
+   "size_bytes": 22126,
+   "sha256": "e0145fabbdb97f1b3ec39456e575d00520aa6c41920027055b0bb77988f7c804",
+   "source": "11.23-11.29/发李云_结题原文复核_20261201/独立复核用表.csv"
+  },
+  {
+   "path": "07_阶段状态/A100历史归档说明_20261206.md",
+   "size_bytes": 692,
+   "sha256": "dc37566e6a1c5c088890b78090a14974d653881cbc12eb73db44f399ff0eec3d"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/gguf/qwen3_8_sarol_bm25_dev_20261013/run.log",
+   "size_bytes": 12934,
+   "sha256": "d0d70c2be050921a37f9ea304c97969e28cd2e54dec86d91c66a5f57f283e3bb",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_gguf.tar.gz::qwen3_8_sarol_bm25_dev_20261013/run.log"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/gguf/qwen3_8_sarol_bm25_dev_evaluation_20261013/metrics_reanalysis.json",
+   "size_bytes": 1805,
+   "sha256": "314f061a45426296b91434c09b046a1c34922159174e78ce93691baa3ea541bc",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_gguf.tar.gz::qwen3_8_sarol_bm25_dev_evaluation_20261013/metrics_reanalysis.json"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/gguf/qwen3_8_sciciteval_m0_20261013/metrics_m0.json",
+   "size_bytes": 1190,
+   "sha256": "fde42fa271493ad2482f542b5b06a03813daa65d6a7dad990d51b0a3a233c622",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_gguf.tar.gz::qwen3_8_sciciteval_m0_20261013/metrics_m0.json"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/history_logs/qwen3_8_dev_20261009/run.log",
+   "size_bytes": 92,
+   "sha256": "81d52f54149e10beca0d94210cfa2ef56001588b1dbd851fee84892858c1f6bc",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_history_logs.tar.gz::qwen3_8_dev_20261009/run.log"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/history_logs/route1_qwen38_v2_dev_20261016_gpu2.run.log",
+   "size_bytes": 11287,
+   "sha256": "ec652b1641d554eb07bc38533f725d6eabb9a51ffcbcf1a07ac2fc1ba5901db0",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_history_logs.tar.gz::route1_qwen38_v2_dev_20261016_gpu2.run.log"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/history_logs/route1_qwen38_v2_test_20261018_frozen_run01.run.log",
+   "size_bytes": 48945,
+   "sha256": "b4d5920bf825c79a95a56ee908009fe6456a410e9eb5aeaaf6fb119ce5941ad3",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_history_logs.tar.gz::route1_qwen38_v2_test_20261018_frozen_run01.run.log"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/history_logs/route1_qwen38_v2_test_20261018_frozen_run01/test/sciciteval/M0/M0_test_metrics.json",
+   "size_bytes": 1782,
+   "sha256": "f8c6887658cd6da8905721fac861128bb8424086f432d5edcca4618bfa5f4c4b",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_history_logs.tar.gz::route1_qwen38_v2_test_20261018_frozen_run01/test/sciciteval/M0/M0_test_metrics.json"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/history_logs/route1_qwen38_v2_test_20261018_frozen_run01/test/sciciteval/Mbio/Mbio_test_metrics.json",
+   "size_bytes": 1902,
+   "sha256": "a3c26c197e33e5be1cd573d4a9f927078c5d31b447a4671b0d60feaaae8cc40d",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_history_logs.tar.gz::route1_qwen38_v2_test_20261018_frozen_run01/test/sciciteval/Mbio/Mbio_test_metrics.json"
+  },
+  {
+   "path": "07_阶段状态/A100历史运行/history_logs/route1_qwen38_v2_test_20261018_frozen_run01/test/sciciteval/Mscv/Mscv_test_metrics.json",
+   "size_bytes": 1914,
+   "sha256": "20e2a13402ef0dbaa0f9ecf7cefecd810a1575f52539ccf7ae92b249fea5b505",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_history_logs.tar.gz::route1_qwen38_v2_test_20261018_frozen_run01/test/sciciteval/Mscv/Mscv_test_metrics.json"
+  },
+  {
+   "path": "07_阶段状态/route1_supplement_adapters.tar.gz.sha256",
+   "size_bytes": 66,
+   "sha256": "10e7a63a6175e4e1f0e886d3cdf4a1604f0f27e0ad6db85bf8aad2d131361b48",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_adapters.tar.gz.sha256"
+  },
+  {
+   "path": "07_阶段状态/route1_supplement_gguf.tar.gz.sha256",
+   "size_bytes": 66,
+   "sha256": "27f5327deb751aaea3a0687ba9073a7e60f6f499948ebb478e707f90112b31d0",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_gguf.tar.gz.sha256"
+  },
+  {
+   "path": "07_阶段状态/route1_supplement_history_logs.tar.gz.sha256",
+   "size_bytes": 66,
+   "sha256": "dd1214eafd1620ddbc105739534c6f97ce7b25795e9e900978365dfeda5a561f",
+   "source": "11.30-12.6/A100补下载_路线一_20261206/route1_supplement_history_logs.tar.gz.sha256"
+  },
+  {
+   "path": "07_阶段状态/发给成员3_JCR29推理状态回填_20261205.csv",
+   "size_bytes": 7826,
+   "sha256": "637ff77ebb2ebde63eb002509485e41500aa1af40c16256bf68bb47490f68976",
+   "source": "11.30-12.6/发给成员3_JCR29推理状态回填_20261205.csv"
+  },
+  {
+   "path": "07_阶段状态/第4组句级单变量主集15条_陈明进_20261206.csv",
+   "size_bytes": 2376,
+   "sha256": "8c16b70bbde40e8330a9785fde16ae0b431d278a37674bc1976b7ce20f6a63af",
+   "source": "11.23-11.29/第4组句级单变量评价子集_陈明进_20261206/第4组句级单变量主集15条_陈明进_20261206.csv"
+  },
+  {
+   "path": "07_阶段状态/第4组句级单变量敏感性集5条_陈明进_20261206.csv",
+   "size_bytes": 857,
+   "sha256": "c542d8f5f95b5f58a036161824453a50287a9208ab9ee3fa2186728fa8b09d87",
+   "source": "11.23-11.29/第4组句级单变量评价子集_陈明进_20261206/第4组句级单变量敏感性集5条_陈明进_20261206.csv"
+  },
+  {
+   "path": "07_阶段状态/第4组句级单变量评价子集冻结说明_陈明进_20261206.md",
+   "size_bytes": 5715,
+   "sha256": "22755d3d0e61ca6b85a6b4ea5bb2d778b0583738958f573f87fbf24056bed08c",
+   "source": "11.23-11.29/第4组句级单变量评价子集_陈明进_20261206/第4组句级单变量评价子集冻结说明_陈明进_20261206.md"
+  },
+  {
+   "path": "08_结题报告稿/李云负责章节_基金结题科技报告_20261206.docx",
+   "size_bytes": 48815,
+   "sha256": "b1d80cbc5a038a0a1c782992c59b8ac7bcbabc57d8a3a401c6e08f2e6090ef91",
+   "source": "11.30-12.6/李云负责章节_基金结题科技报告_20261206.docx"
+  },
+  {
+   "path": "08_结题报告稿/李云负责章节草稿_基金结题科技报告_20261206.md",
+   "size_bytes": 18405,
+   "sha256": "90d34bdd83359c5303f17f33b04cad0868d7f562fb9828af3445d0fc76fdf54b",
+   "source": "11.30-12.6/李云负责章节草稿_基金结题科技报告_20261206.md"
+  },
+  {
+   "path": "材料索引.md",
+   "size_bytes": 2510,
+   "sha256": "35baa5e39a0bdbb65b49be2d6e1c6dd1c9a88138d284168a7f0af7364bb31ad8"
+  }
+ ]
+}

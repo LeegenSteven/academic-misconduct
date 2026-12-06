@@ -1,0 +1,59 @@
+{
+  "status": "LIYUN_PERSONAL_OPINION_CONFIRMED_NO_JOINT_UPDATE",
+  "reviewer": "李云",
+  "review_date": "2026-12-05",
+  "confirmation": "同意三条个人意见（2026-12-05 当前对话明确回复）",
+  "basis": [
+    {"file": "R2EXP25三条分项确认_陈明进_20261204(1).md", "sha256": "37145184b7e0d814a5e349fc2f10f35c6ab4f4109967746ca0f1129e90f90822"},
+    {"file": "R2EXP25三条分项确认_陈明进_20261204(1).csv", "sha256": "df5ff12096f23e6aaafd4770a663d234c435f53e4127ee8126667b6e0ce4b03b"},
+    {"file": "R2EXP25_04_12_19复核_陈明进_20261203(1).md", "sha256": "a2caf9951dea77c61904b3a83d54aaaef19edd2989db1c4d39d9962b191dcac4"},
+    {"file": "../10.19-11.2/成员3对接/发给成员3_R2EXP25语义结果_v1_20261023/raw_xml/PMC9005347.xml", "sha256": "fd2d5a2be6ddb5a60c153ee63dd7d5f0645808b8a60a56a3ebddf3747200bdc0"},
+    {"file": "../10.19-11.2/成员3对接/发给成员3_R2EXP25语义结果_v1_20261023/raw_xml/PMC9825450.xml", "sha256": "99808ba7f1283bb5fdbc6377e7c32e159dc8b9a67043e33c2afce9ace9836311"}
+  ],
+  "cases": [
+    {
+      "sample_id": "R2EXP-PMC-04",
+      "annotation_unit_id": "R2EXP-PMC-04-P21-X2",
+      "edge_key": "W4280619985->W4223591189",
+      "target_reference": "fcac125-B21 (Bellenguez 2022)",
+      "personal_opinion": "ACCURATE",
+      "classification_scope": "仅限 [21] 在图2图注中指认 Bellenguez et al. (2022) 这项 GWAS 研究",
+      "evidence_locator": "施引 Methods 第3页（编号21属施引作者自行重估）；表1第4页脚注 i（With UK Biobank data）；图2图注第5页；被引 Data Availability（GCST90027158）",
+      "excluded_scope": "“排除 UK Biobank”属施引作者重估处理，不由 [21] 承担；Bellenguez 全文未记载去 UKB 版本汇总统计，该数据来源未证实。表1与图2为两个口径，数值不能互推，不回写为 Bellenguez 原论文方法。",
+      "supersedes": {
+        "previous_personal_opinion": "NOT_ACCURATE",
+        "previous_date": "2026-11-13",
+        "previous_basis": "Bellenguez 方法归属不成立",
+        "reason": "双方已确认“排除 UKB”为施引作者重估口径（陈明进 2026-12-03 修正、2026-12-04 确认），原判前提不再成立；原意见留痕，不再作为现行个人意见"
+      }
+    },
+    {
+      "sample_id": "R2EXP-PMC-12",
+      "annotation_unit_id": "R2EXP-PMC-12-P3-X8",
+      "edge_key": "W4391821569->W4223591189",
+      "target_reference": "B19-ijms-25-02272 (Bellenguez 2022)",
+      "personal_opinion": "ACCURATE",
+      "classification_scope": "仅限 [19] 承担的 CR1 为 AD 风险位点（沿用 2026-11-13 个人意见，未改）",
+      "evidence_locator": "被引表1 rs679515 CR1，P=7.2×10^-46；被引全文 C1S 0 处、未讨论补体激活功能",
+      "excluded_scope": "C1s 及“inducers of complement activation”归组引 [20] Torvell 2021：第7.1节支持 C1s 参与经典补体激活，第7.3节遗传关联仅提示性、机制未定。[20] 不是本条被评对象，不并入本点。"
+    },
+    {
+      "sample_id": "R2EXP-PMC-19",
+      "annotation_unit_id": "R2EXP-PMC-19-P14-X3",
+      "edge_key": "W4389994583->W4308616064",
+      "target_reference": "B45 (InterPro in 2022)",
+      "personal_opinion": "NOT_ACCURATE",
+      "classification_scope": "[45] 对“Pfam ID is an active link to the record on the UniProt website”的支持",
+      "evidence_locator": "被引 /article/body[1]/sec[1]/p[2]（Pfam 为 InterPro 成员库）、/article/body[1]/sec[2]/sec[2]/sec[8]/p[1]（Pfam 网站功能迁入 InterPro）；施引正文网站使用段写 UniProt，图2图注步骤10给出 InterPro URL",
+      "evidence_summary": "[45] 仅支持 Pfam 属 InterPro 及 Pfam 网站功能迁移，未涉及 UniProt 网站记录；无论发表时实际跳转目标为何，[45] 均不支持“链到 UniProt 网站记录”这一核心分句",
+      "excluded_scope": "发表时实际跳转目标作为施引网站事实另记，待页面、代码或截图；不影响 [45] 支持判断"
+    }
+  ],
+  "joint_decision_added": false,
+  "joint_fields_filled": false,
+  "original_csv_gold_model_test_changed": false,
+  "new_model_run": false,
+  "r2exp25_joint_confirmed": 22,
+  "r2exp25_remaining_joint_pending": 3,
+  "next_step": "起草给陈明进的集中确认说明，由李云决定是否发送；共同标签按其实际回复登记"
+}
