@@ -1,0 +1,76 @@
+{
+  "status": "JOINT_DECISION_CONFIRMED",
+  "joint_confirmers": ["陈明进", "李云"],
+  "joint_confirmation_date": "2026-12-07",
+  "confirmation_basis": [
+    {
+      "role": "李云个人意见确认（2026-12-05）",
+      "file": "李云_R2EXP25_04_12_19个人意见确认_20261205.json",
+      "sha256": "e62ed1ea413c344faac8a6009fe2374d831f5035727bd4efd1d54e64dc0d4abb"
+    },
+    {
+      "role": "陈明进共同标签回执说明（2026-12-06）",
+      "file": "R2EXP25三条共同标签确认_陈明进_20261206.md",
+      "sha256": "b17dd964952b3f9fc92e41b28d342b8dbb8952ee2df9c31466e178589549d208"
+    },
+    {
+      "role": "陈明进12-07回填包及修订后的第19条评价范围",
+      "file": "../11.23-11.29/发给李云_路线一12-07回填包_陈明进_20261207/02_JCR29/03_R2EXP25_joint回填.csv",
+      "sha256": "e3e186eadf903e55fef23396b6acaa375637b3d13e3c7a187b8c031ebc11d99a"
+    },
+    {
+      "role": "李云2026-12-07当前对话明确回复确认回填",
+      "confirmation": "同意（2026-12-07）"
+    }
+  ],
+  "cases": [
+    {
+      "sample_id": "R2EXP-PMC-04",
+      "annotation_unit_id": "R2EXP-PMC-04-P21-X2",
+      "edge_key": "W4280619985->W4223591189",
+      "target_reference": "fcac125-B21 (Bellenguez 2022)",
+      "joint_label": "ACCURATE",
+      "joint_scope": "仅限 [21] 在图2图注中指认 Bellenguez et al. (2022) 研究及该论文记载的汇总统计存档号 GCST90027158；重估行为属施引作者。",
+      "out_of_scope_and_caveats": "表1含 UK Biobank 与图2图注所述剔除 UK Biobank 分列，两口径数值不互推；排除 UKB 属施引作者重估处理，不由 [21] 承担；Bellenguez 全文未记载去 UKB 版本，实际用于图2的去 UKB 数据版本来源仍未证实。",
+      "score_support": null,
+      "score_distort": null,
+      "score_unrelated": null
+    },
+    {
+      "sample_id": "R2EXP-PMC-12",
+      "annotation_unit_id": "R2EXP-PMC-12-P3-X8",
+      "edge_key": "W4391821569->W4223591189",
+      "target_reference": "B19-ijms-25-02272 (Bellenguez 2022)",
+      "joint_label": "ACCURATE",
+      "joint_scope": "仅限 [19] 承担的 CR1 为 AD 风险位点（Bellenguez 2022 表1 rs679515，OR 1.13，P=7.2×10^-46；全文无 C1S）。",
+      "out_of_scope_and_caveats": "C1s 功能与提示性遗传关联归组引 [20]（Torvell 2021），[20] 非本条被评对象；机制从句及将 CR1 称作 inducer 的表述问题留整句层面，不并入本点。",
+      "score_support": null,
+      "score_distort": null,
+      "score_unrelated": null
+    },
+    {
+      "sample_id": "R2EXP-PMC-19",
+      "annotation_unit_id": "R2EXP-PMC-19-P14-X3",
+      "edge_key": "W4389994583->W4308616064",
+      "target_reference": "B45 (InterPro in 2022)",
+      "joint_label": "NOT_ACCURATE",
+      "joint_scope": "评价 [45] 是否支持施引正文紧邻 [45] 的「Pfam ID 链向 UniProt 网站记录」主张；[45] 实际仅支持 Pfam 属 InterPro 成员库及 Pfam 网站功能迁入 InterPro（2022 年底退役），不支持链向 UniProt 记录。",
+      "out_of_scope_and_caveats": "发表时实际跳转目标另记为网站事实待核（正文写 UniProt 与 Fig.2 步骤10 写 InterPro 存在原文内部冲突），不影响 [45] 本身不支持该句的判断。",
+      "score_support": null,
+      "score_distort": null,
+      "score_unrelated": null
+    }
+  ],
+  "r2exp25_totals": {
+    "total_cases": 25,
+    "joint_confirmed": 25,
+    "joint_pending": 0,
+    "distribution": {
+      "ACCURATE": 22,
+      "NOT_ACCURATE": 3,
+      "IRRELEVANT": 0
+    }
+  },
+  "original_v1_csv_preserved_unchanged": true,
+  "gold_model_test_score_changed": false
+}

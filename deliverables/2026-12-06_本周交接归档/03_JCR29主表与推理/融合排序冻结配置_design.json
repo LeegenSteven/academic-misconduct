@@ -1,0 +1,45 @@
+{
+  "version": "JCR29-M0-fusion-v1-20261201",
+  "model": "Qwen/Qwen3.8-27B",
+  "checkpoint_id": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "quantization": "nf4",
+  "adapter_loaded": false,
+  "inference_input_version": "jcr29-m0-choice-v1-20261130",
+  "primary_cohort": "predicted27",
+  "sensitivity_cohort": "exclude_historical_seeds24",
+  "exclude_historical_seed_ids": [
+    "D1-W4404452194-W4389474867",
+    "D1-W4406819679-W4389474867",
+    "D1-W4414575853-W4389474867"
+  ],
+  "budgets": [
+    5,
+    10
+  ],
+  "network_variants": [
+    "total_degree",
+    "out_degree"
+  ],
+  "primary_network_variant": "total_degree",
+  "arms": [
+    "semantic",
+    "network",
+    "network_subject",
+    "network_semantic",
+    "all_three"
+  ],
+  "network_rule": "按冻结29施引论文子图16条边的度降序；不是全局V2；两条blocked仍保留于图中，但不进入27条评价集合",
+  "subject_rule": "仅对相同网络度数，用已观察到作者或机构重合优先；UNKNOWN与完整无重合在此键并列，未将缺失计为测量值0",
+  "semantic_rule": "按模型p_NOT_ACCURATE+p_IRRELEVANT降序；三类选项内softmax，未校准；不是操纵概率",
+  "fusion_rule": "等权RRF=1/(60+网络名次)+1/(60+语义名次)，三源时网络名次替换为网络+主体名次",
+  "rrf_constant": 60,
+  "tiebreak": "sha256(member4-rank-v1|citing_work_id)升序",
+  "evaluation_separation": "排序阶段仅读ranking_inputs和design，不读取人工标签文件；完成排名后按ID接回评价",
+  "precision_definition": "TopK已确认引用问题数/TopK有共同语义标签数，另报已核验覆盖率和待核比例",
+  "problem_labels": [
+    "NOT_ACCURATE",
+    "IRRELEVANT"
+  ],
+  "independence_limit": "同一事件、共享受体、历史样本非前瞻盲测试；本次未使用人工答案输入或调权不等于基座预训练从未见过样本",
+  "frozen_before_first_local_metric_calculation": true
+}

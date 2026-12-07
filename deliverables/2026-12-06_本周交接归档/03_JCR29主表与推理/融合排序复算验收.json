@@ -1,0 +1,233 @@
+{
+  "status": "PASS",
+  "verification_date": "2026-12-07",
+  "original_ranking_script_unchanged": true,
+  "frozen_inputs_unchanged_after_run": true,
+  "matches_dec04_delivered_master_and_metrics": true,
+  "frozen_outputs": [
+    {
+      "file": "03_M0融合结果/五组排序_未接人工标签.csv",
+      "sha256": "5666dd3b890426714a39f0ddc404b361a222af57e6972f9432049399e5d53dc0",
+      "byte_identical": true
+    },
+    {
+      "file": "03_M0融合结果/五组指标对照.csv",
+      "sha256": "b2c275d992fe416b3a43e0bd93cabceb801c11b152d54c8540de273821209564",
+      "byte_identical": true
+    },
+    {
+      "file": "03_M0融合结果/五组排序_评价标签后接.csv",
+      "sha256": "c11e10d974e8558531808fd733cedfd8d78061008a7c25c48555d7fa40a8ac03",
+      "byte_identical": true
+    },
+    {
+      "file": "03_M0融合结果/JCR29_按ID接入融合主表_20261201.csv",
+      "sha256": "06f7a90ee8d8d0a5a6caf35a43e36f617f656fa2ff906fa7409e06073b4d0fef",
+      "byte_identical": true
+    },
+    {
+      "file": "03_M0融合结果/三分类计数.csv",
+      "sha256": "90e47244390e0a68925480dd6c347cc7f88581074eefea23a42a6c1dafeb21b3",
+      "byte_identical": true
+    }
+  ],
+  "ranking_isolation": {
+    "ranking_unchanged_after_replacing_manual_labels": true,
+    "ranking_unchanged_after_reversing_input_rows": true,
+    "subject_ablation_degenerates_correctly": true,
+    "ranking_row_count": 510,
+    "ranking_sha256": "5666dd3b890426714a39f0ddc404b361a222af57e6972f9432049399e5d53dc0",
+    "held_out_manual_labels_not_used_for_ranking": true,
+    "scope": "验收回传与CPU排序隔离；不是独立重跑M0 GPU或跨事件泛化验证"
+  },
+  "outdegree_export": {
+    "cohorts": [
+      {
+        "cohort": "predicted27",
+        "citation_ids": 27,
+        "methods": 5,
+        "long_rows": 135,
+        "rank_permutations_complete": true,
+        "wide_table": "05_出度逐条导出/出度_27条主集合_五种名次与分数.csv"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "citation_ids": 24,
+        "methods": 5,
+        "long_rows": 120,
+        "rank_permutations_complete": true,
+        "wide_table": "05_出度逐条导出/出度_24条去种子_五种名次与分数.csv"
+      }
+    ],
+    "out_degree_long_rows": 255,
+    "five_method_ids_and_ranks_complete": true,
+    "sort_keys_recover_every_order": true,
+    "rrf_scores_recalculated_without_rounding": true,
+    "raw_logits_match_prediction_ids_and_probabilities": true,
+    "max_abs_difference_from_softmax_of_raw_logits": 6.716072475931867e-08,
+    "top5_top10_match_frozen_metrics": true,
+    "topk_checks": [
+      {
+        "cohort": "predicted27",
+        "arm": "semantic",
+        "K": "5",
+        "confirmed_problem_count": "5",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "semantic",
+        "K": "10",
+        "confirmed_problem_count": "10",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "network",
+        "K": "5",
+        "confirmed_problem_count": "5",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "network",
+        "K": "10",
+        "confirmed_problem_count": "9",
+        "confirmed_accurate_count": "1",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "network_subject",
+        "K": "5",
+        "confirmed_problem_count": "5",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "network_subject",
+        "K": "10",
+        "confirmed_problem_count": "9",
+        "confirmed_accurate_count": "1",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "network_semantic",
+        "K": "5",
+        "confirmed_problem_count": "5",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "network_semantic",
+        "K": "10",
+        "confirmed_problem_count": "10",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "all_three",
+        "K": "5",
+        "confirmed_problem_count": "5",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "predicted27",
+        "arm": "all_three",
+        "K": "10",
+        "confirmed_problem_count": "10",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "semantic",
+        "K": "5",
+        "confirmed_problem_count": "5",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "semantic",
+        "K": "10",
+        "confirmed_problem_count": "10",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "network",
+        "K": "5",
+        "confirmed_problem_count": "4",
+        "confirmed_accurate_count": "1",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "network",
+        "K": "10",
+        "confirmed_problem_count": "9",
+        "confirmed_accurate_count": "1",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "network_subject",
+        "K": "5",
+        "confirmed_problem_count": "4",
+        "confirmed_accurate_count": "1",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "network_subject",
+        "K": "10",
+        "confirmed_problem_count": "9",
+        "confirmed_accurate_count": "1",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "network_semantic",
+        "K": "5",
+        "confirmed_problem_count": "5",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "network_semantic",
+        "K": "10",
+        "confirmed_problem_count": "10",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "all_three",
+        "K": "5",
+        "confirmed_problem_count": "5",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      },
+      {
+        "cohort": "exclude_historical_seeds24",
+        "arm": "all_three",
+        "K": "10",
+        "confirmed_problem_count": "10",
+        "confirmed_accurate_count": "0",
+        "unknown_count": "0"
+      }
+    ]
+  },
+  "scope": "以原M0预测值和冻结评价台账复算CPU排序、导出出度明细并核对回件。"
+}
