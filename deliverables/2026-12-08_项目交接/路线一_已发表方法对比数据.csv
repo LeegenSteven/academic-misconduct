@@ -1,0 +1,16 @@
+﻿dataset,method,result_source,n,accuracy_or_micro_f1,macro_f1,N_f1,N_recall,protocol
+Sarol,MultiVerS title and abstract,paper Table 4,606,0.56,0.43,0.38,,official split; published input settings
+Sarol,MultiVerS BM25 MonoT5 top 5,paper Table 4,606,0.58,0.5,0.43,,official split; published input settings
+Sarol,MultiVerS BM25 MonoT5 top 10,paper Table 4,606,0.56,0.48,0.41,,official split; published input settings
+Sarol,MultiVerS BM25 MonoT5 top 20,paper Table 4,606,0.59,0.52,0.43,,official split; published input settings
+Sarol,MultiVerS top 20 with annotated training evidence,paper Table 4,606,0.58,0.5,0.43,,official split; published input settings
+Sarol,GPT 3.5 turbo few shot top 5,paper Table 4,606,0.57,0.38,0.05,,official split; published input settings
+Sarol,GPT 4 few shot top 5,paper Table 4,606,0.65,0.45,0.09,,official split; published input settings
+Sarol,Ours Mbio corrected checkpoint134,frozen predictions independently recomputed,606,0.7244224422442245,0.6487155317532667,0.48184818481848185,0.4294117647058823,BM25 top10; Qwen LoRA; cross-setting reference comparison
+SciCiteVal,Deepseek-chat few-shot,paper released cleaned predictions; subset recomputation,257,0.7898832684824902,0.7947200864887183,0.6580645161290322,0.5730337078651685,same frozen test ID and gold; manual cleaned public outputs
+SciCiteVal,Mistral-7B few-shot,paper released cleaned predictions; subset recomputation,257,0.6536964980544747,0.5730191062191184,0.06382978723404255,0.033707865168539325,same frozen test ID and gold; manual cleaned public outputs
+SciCiteVal,Mistral-small-24B few-shot,paper released cleaned predictions; subset recomputation,257,0.688715953307393,0.6775832075571996,0.6355140186915887,0.7640449438202247,same frozen test ID and gold; manual cleaned public outputs
+SciCiteVal,Qwen3-8B few-shot,paper released cleaned predictions; subset recomputation,257,0.6964980544747081,0.6976797916910176,0.4966442953020135,0.4157303370786517,same frozen test ID and gold; manual cleaned public outputs
+SciCiteVal,Qwen3-14B few-shot,paper released cleaned predictions; subset recomputation,257,0.688715953307393,0.6647358708007487,0.37398373983739847,0.25842696629213485,same frozen test ID and gold; manual cleaned public outputs
+SciCiteVal,Llama3.1-8B few-shot,paper released cleaned predictions; subset recomputation,257,0.4591439688715953,0.4247864315447525,0.5241379310344827,0.8539325842696629,same frozen test ID and gold; manual cleaned public outputs
+SciCiteVal,Ours Mscv final_adapter,frozen predictions independently recomputed,257,0.867704280155642,0.8723594714693977,0.8023952095808383,0.7528089887640449,713 train; 54 dev; 257 test; strict parser
