@@ -1,0 +1,20 @@
+﻿table,column_index,old_name,new_name,value_domain,note
+表1,1,序号,seq_no,整数 1—29，表内行号，仅用于排序,
+表1,2,citation_id,citation_id,主键，D1-W{施引}-W{被引},
+表1,3,JCR29原ID,jcr29_source_id,OpenAlex W 号（施引文献）,
+表1,4,施引W号,citing_doc_id,OpenAlex W 号（施引文献）,
+表1,5,参考号,reference_no,参考文献编号，形如 [22],拆分列，不并入 evidence_id / reason / annotator
+表1,6,范围限定,scope_limit,文本；组引中本条边承担的引用范围，全员时为“全体”,
+表1,7,陈明进个人意见,chen_opinion,枚举 JOINT_FIRST_BATCH | IDENTITY_CONFLICT_HOLD | BIBLIO_ONLY | PENDING；未表态留空,
+表1,8,李云个人意见,li_opinion,枚举 JOINT_FIRST_BATCH | IDENTITY_CONFLICT_HOLD | BIBLIO_ONLY | PENDING；未表态留空,
+表1,9,共同标签,label,枚举 ACCURATE | NOT_ACCURATE | IRRELEVANT；待核留空,
+表1,10,口径状态,review_status,枚举 已共同登记 | CITED_IDENTITY_CONFLICT | IN_TEXT_CITATION_ABSENT | 待核,
+表1,11,共同确认人,confirmed_by,人名，顿号分隔；单人确认只写单人,拆分列，不并入 evidence_id / reason / annotator
+表1,12,共同登记日期,review_date,YYYY-MM-DD,
+表1,13,分层,layer,首批 | 补查 | 待核,
+表1,14,批次,batch_id,批次名或批次编号，文本,
+表1,15,优先级,priority,P1 | P2,
+表1,16,证据状态,evidence_status,CITED_IDENTITY_CONFLICT_VERIFIED | IN_TEXT_CITATION_ABSENT | 其余按原值,
+表1,17,推理状态,inference_status,FIXED_MODEL_RUN_COMPLETED | BLOCKED_SOURCE | PENDING,
+表1,18,备注,note,文本，登记备注与追溯原文，≤500 字,拆分列，不并入 evidence_id / reason / annotator
+表1,19,有效边口径（＝正文存在可定位引用，不论标签是否定稿）,effective_edge,枚举 计入 | 不计 | 计入，标签待定,

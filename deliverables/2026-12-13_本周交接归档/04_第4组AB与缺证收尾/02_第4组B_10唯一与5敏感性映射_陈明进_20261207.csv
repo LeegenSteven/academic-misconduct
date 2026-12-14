@@ -1,0 +1,15 @@
+﻿report_row_id,run_row_id,citation_id,subset,run_policy,note
+main_B_1,main_B_1,1,main,run,实跑
+main_B_24,main_B_24,24,main,run,实跑
+main_B_63,main_B_63,63,main,run,实跑
+main_B_69,main_B_69,69,main,run,实跑
+main_B_81,main_B_81,81,main,run,实跑
+main_B_179,main_B_179,179,main,run,实跑
+main_B_230,main_B_230,230,main,run,实跑
+main_B_267,main_B_267,267,main,run,实跑
+main_B_281,main_B_281,281,main,run,实跑
+sens_B_63,main_B_63,63,sens,reuse_main_prediction,B 只跑 10 唯一；该敏感性行复用主判断预测
+sens_B_230,main_B_230,230,sens,reuse_main_prediction,B 只跑 10 唯一；该敏感性行复用主判断预测
+sens_B_261,sens_B_261,261,sens,run,实跑
+sens_B_267,main_B_267,267,sens,reuse_main_prediction,B 只跑 10 唯一；该敏感性行复用主判断预测
+sens_B_281,main_B_281,281,sens,reuse_main_prediction,B 只跑 10 唯一；该敏感性行复用主判断预测

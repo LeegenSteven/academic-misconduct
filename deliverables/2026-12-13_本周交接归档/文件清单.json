@@ -1,0 +1,235 @@
+{
+  "sync_period": [
+    "2026-12-07",
+    "2026-12-14"
+  ],
+  "scope": "route1_technical_deliverables_only_no_weekly_report_no_docx_drafts_no_third_party_pdfs",
+  "count_excluding_manifest": 45,
+  "files": [
+    {
+      "path": "03_JCR29主表定版与A4A5消融/00_回执与订正说明_蔡茂洋_20261212.md",
+      "bytes": 4113,
+      "sha256": "2bf087ef61c784a6c64ba559b1c5dfee4990d2f23506a05aeed0a93d645a4e0d"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/01_给李云_1207主表候选确认.md",
+      "bytes": 1231,
+      "sha256": "a62f25e78810d2cfbd5b9182503ae0bbea6ad3aa4e15c4b97f61d5559815f3c7"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/01_表C-7_A1至A8与成员2成员4输出对应_20261212.csv",
+      "bytes": 2125,
+      "sha256": "40900c976dd330044574a19ea5482459101ed7974bf8a9a58cc434a90893aadf"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/01_表C-7_轻量消融表_20261210_定稿.csv",
+      "bytes": 5851,
+      "sha256": "4438e7e088fdd300859de641d5b1a04156a6f53396b73e54099579fc734fd8cc"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/02_JCR29唯一主表_20261207_候选.csv",
+      "bytes": 12839,
+      "sha256": "3fa0abda97c3db1f58d2d5f2f5b57844a21b0387aa3af635c7797e87ca007a70"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/02_版本与字段签核清单_20261212修订版.csv",
+      "bytes": 5011,
+      "sha256": "07903fd020f98dc265b607177980428bafe1308bc2353d1f2e96c1cbc178f3d5"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/03_字段映射_表1_19列_20261207.csv",
+      "bytes": 1859,
+      "sha256": "a6823b0431b3a2992b3af1bf62b0dfd3cb32b44a05e4b00684cc2bf340b0d8f1"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/03_说明_A4A5对账与C7回填_20261210.md",
+      "bytes": 2202,
+      "sha256": "adca708d9f9911d4ce5d28226bbc470a47598cce1177e3a441580bd452e17c52"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/04_逐行diff_20261206_vs_20261207.csv",
+      "bytes": 6458,
+      "sha256": "f1913e1850bbefab3448466b8554d84d7b110003f25966ff07f04938b987a2a6"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/05_两版SHA256_20261207.csv",
+      "bytes": 629,
+      "sha256": "a02b4790187037a77c0bc1ee9d7eb0abf36913f86cc8b09d98101e6eb1c2922b"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/A4A5回传包_SHA256SUMS.txt",
+      "bytes": 881,
+      "sha256": "e15f6d87b3b67b4cf5e58e1c7850f07894b017b93ff8e70e2a1994d8ef1fcc7d"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/A4与A5消融核验与对比说明_20261209.md",
+      "bytes": 4143,
+      "sha256": "58838d7c746e0e806aa9a31a9eb2a0905e682d97a929f57908fbd7fcf3c715ce"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/JCR29唯一主表_20261208.csv",
+      "bytes": 15209,
+      "sha256": "75e33f5efabe3cb29334566a47dfacf2646a30a65d7ee45f56b0953c936fe994"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/JCR29最新逐ID口径表_20261124.md",
+      "bytes": 44682,
+      "sha256": "5875067f65113c3d57d1daad9db0657c08197376a6e132d08f0d6edc4b1a333e"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/manifest_1212订正包.csv",
+      "bytes": 398,
+      "sha256": "c323aae2d5593b52fdc6b51667f59a82a98198486f9a7edc371f9ea1f245674e"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/output_a4/29条独立语义预测回填.csv",
+      "bytes": 21924,
+      "sha256": "10d9f2c750230a27968c043124af0970fd0a546c0ac8933272c2d027bb2efc3b"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/output_a4/原始类别得分.jsonl",
+      "bytes": 12267,
+      "sha256": "fd2bc7815e9a6e4b8dd1fc2287dab5f31af4531740096f5c26a90db1034c28f7"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/output_a4/运行记录.json",
+      "bytes": 3931,
+      "sha256": "f7af14b08c5bdb5e56b90e80dc6d23e8a255c91fe8d274feabe1d966ae4e419b"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/output_a5/29条独立语义预测回填.csv",
+      "bytes": 21302,
+      "sha256": "475e6a0170b740adefcb69e24dd154a4f4165faedab03fbf4cf84fa20cd39f26"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/output_a5/原始类别得分.jsonl",
+      "bytes": 12241,
+      "sha256": "5954b2f0c05ea1f05a370d944178418ee21a686939deb0a8afb7ce0f5054d9e4"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/output_a5/运行记录.json",
+      "bytes": 3922,
+      "sha256": "41a01de10ca69a18740ad638fd26c0d848c4e3d8f4cb9b5065d7b2ada3090b96"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/prompt_diff_a5.md",
+      "bytes": 2192,
+      "sha256": "7612bc741f2680ec5aaea62513b139ce34245c08c8fdb1149050594db2dc31dc"
+    },
+    {
+      "path": "03_JCR29主表定版与A4A5消融/run_a4a5.log",
+      "bytes": 14269,
+      "sha256": "70c63e2c2e4161cf743077aeeb2bd8db354ef5689e99401516c96f100dfe6d41"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/01_李云12-07清单1至7项回传包核对_陈明进_20261207.md",
+      "bytes": 4720,
+      "sha256": "02bf392913f45642ad3e39cb916b9ab6a860283bfeba7d3e3f4484cb11d56343"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/02_第4组B_10唯一与5敏感性映射_陈明进_20261207.csv",
+      "bytes": 921,
+      "sha256": "119c0645d64989db5ebc8c4e24bbcdac1c0b9e0c74b84cef0e15c007da16bb90"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/03_第4组B_10唯一输入清单_陈明进_20261207.csv",
+      "bytes": 1189,
+      "sha256": "30f0c847afb9d66440eb358045c93f14b26d85303c73e8cdeb9cce86de6cf7ef"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/04_第4组AB输入与评价说明_陈明进_20261207.md",
+      "bytes": 6965,
+      "sha256": "8adb513f8cd4b92bc30f378db3130ab88cb1206e133f255b047ea9cb3f4be171"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/05_expand_b10_predictions.py",
+      "bytes": 2170,
+      "sha256": "69eb015fd8c374f8d77d1f0b2dc0074b10aa4c76f31a6e80e2b5738af7e3a3fb"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/12-13节点收尾说明_缺证与第4组暂缓意见_20261213.md",
+      "bytes": 10207,
+      "sha256": "d574c53b96e357a9f93fa63efe98439c68857c078cfe62068bbf86c255ba2244"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/34条缺证逐条索取清单_20261213.csv",
+      "bytes": 21300,
+      "sha256": "ed69dc57b81a0b1f11466f4928de40cf0b72f73e5ac388c55eafd5afb5361ce4"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/第4组AB样本汇总表_主判断与敏感性分列_20261213.csv",
+      "bytes": 7742,
+      "sha256": "1beb6214696d1f4f49e594eda94dbfc8ccf7ba6fe7fb9409a741e61afb6bff69"
+    },
+    {
+      "path": "04_第4组AB与缺证收尾/统一Dev实验对照表_20261124.md",
+      "bytes": 33295,
+      "sha256": "93b888f0736bce4b8922999a25b2acc635e5deb6cadcc6e1519ee8e3a96d5a4e"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/00_阅读说明.txt",
+      "bytes": 1241,
+      "sha256": "346d1e909c36f442e999b85ffb8ba8dcf57bdedd540b1bc8a9ec1892cd5423b6"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/01_清单/34条证据状态_核查更新_20261213.csv",
+      "bytes": 19083,
+      "sha256": "9b4774affd8793ca092b25242f44443439a4be13748192c76a43b2efd15a9b63"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/01_清单/3条既有施引定位_按原ID接回_20261213.csv",
+      "bytes": 3129,
+      "sha256": "2d067bf63b458a31dcc113391b24ea6e2585101cdf251821c641d8c4cad47b2a"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/01_清单/仍需施引全文_21篇31项_20261213.csv",
+      "bytes": 7666,
+      "sha256": "7776e98149b860839d25d98a343473db945f521b6a98f2e386adb334f3f7f0cb"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/01_清单/原始来件_34条缺证逐条索取清单_20261213.csv",
+      "bytes": 21300,
+      "sha256": "ed69dc57b81a0b1f11466f4928de40cf0b72f73e5ac388c55eafd5afb5361ce4"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/01_清单/正式原文文件清单_20261213.csv",
+      "bytes": 10378,
+      "sha256": "392fb083cd3f2f8e26347a57ce4a55fdf23007e488d9ede6e7c862f0c77711b2"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/03_[22]身份核查/Crossref_ref22_原始条目_20261213.json",
+      "bytes": 368,
+      "sha256": "02caa8ef3e55dc54f4fe2c67aa37baffa6f9d3ef3807a02c05a345ce0709c0af"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/03_[22]身份核查/两个DOI对象_注册元数据_20261213.json",
+      "bytes": 5072,
+      "sha256": "9af4164652b3244337a4f413a2cb44900d4d927aeced728d295a31414d82df85"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/03_[22]身份核查/核查说明.txt",
+      "bytes": 819,
+      "sha256": "11ecb08e975bfe627e19a8181eda138205ad4830d27464ebfe88699aec24ceb9"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/回传消息.txt",
+      "bytes": 387,
+      "sha256": "7c57e7554c918f6e725f7719e033e179775c894839070cd61b8285e7e6986f9c"
+    },
+    {
+      "path": "05_34条接续包核验清单_20261214/文件校验清单.csv",
+      "bytes": 4048,
+      "sha256": "ecbb1412483800530c0e4d5785c193f11d5687130121a3501c1b4ce59eed673c"
+    },
+    {
+      "path": "06_工作入口快照/本周当前工作入口_20261124.md",
+      "bytes": 59085,
+      "sha256": "87b307f13d45ef44fa7bd8bd0bbdb38d02aa8b9dc398826e2847dd61eb7a8cd7"
+    },
+    {
+      "path": "材料索引.md",
+      "bytes": 12166,
+      "sha256": "45ee9bd9361adea043e5d9b9aad6ed94b7592f01cb55f31be5b14e53074a2ff2"
+    }
+  ]
+}

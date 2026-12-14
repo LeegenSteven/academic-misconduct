@@ -1,0 +1,194 @@
+{
+  "10.36253/aestim-14110": {
+    "DOI": "10.36253/aestim-14110",
+    "title": [
+      "GeoValueIndex map of public property assets generating via Analytic Hierarchy Process and Geographic Information System for Mass Appraisal"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9949-640X",
+        "authenticated-orcid": false,
+        "given": "Fatma Bunyan",
+        "family": "Unel",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7265-245X",
+        "authenticated-orcid": false,
+        "given": "Lutfiye",
+        "family": "Kusak",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2664-6251",
+        "authenticated-orcid": false,
+        "given": "Murat",
+        "family": "Yakar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Aestimum"
+    ],
+    "volume": "82",
+    "issue": null,
+    "page": "51-69",
+    "URL": "https://doi.org/10.36253/aestim-14110"
+  },
+  "10.3390/rs13153031": {
+    "DOI": "10.3390/rs13153031",
+    "title": [
+      "Time-Series of Cloud-Free Sentinel-2 NDVI Data Used in Mapping the Onset of Growth of Central Spitsbergen, Svalbard"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9456-6990",
+        "authenticated-orcid": false,
+        "given": "Stein Rune",
+        "family": "Karlsen",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "NORCE Norwegian Research Centre AS, P.O. Box 6434, 9294 Tromsø, Norway"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9802-8962",
+        "authenticated-orcid": false,
+        "given": "Laura",
+        "family": "Stendardi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Agriculture, Food, Environment and Forestry (DAGRI), University of Florence, Piazzale delle Cascine, 18-50144 Firenze, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7273-1695",
+        "authenticated-orcid": false,
+        "given": "Hans",
+        "family": "Tømmervik",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Norwegian Institute for Nature Research (NINA), FRAM—High North Research Centre for Climate and the Environment, P.O. Box 6606, Langnes, 9296 Tromsø, Norway"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lennart",
+        "family": "Nilsen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Arctic and Marine Biology, UiT—The Arctic University of Norway, 9037 Tromsø, Norway"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ingar",
+        "family": "Arntzen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "NORCE Norwegian Research Centre AS, P.O. Box 6434, 9294 Tromsø, Norway"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Elisabeth J.",
+        "family": "Cooper",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Arctic and Marine Biology, UiT—The Arctic University of Norway, 9037 Tromsø, Norway"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          8,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Remote Sensing"
+    ],
+    "volume": "13",
+    "issue": "15",
+    "page": "3031",
+    "URL": "https://doi.org/10.3390/rs13153031"
+  }
+}

@@ -1,0 +1,6 @@
+﻿引用边：D1-W4406792589-W4389474867，JCR29序号28，施引参考号[22]。
+本地正式版PDF书目[22]的作者、题名、刊名及年卷页指向Unel等（2023）的GeoValueIndex研究，印刷DOI却为10.3390/rs13153031。
+2026-12-13取得的Crossref记录中，ref22的结构化DOI为10.36253/aestim-14110（doi-asserted-by: crossref）；同一条目的unstructured仍保留上述不同的印刷DOI。结构化匹配不能视为出版社勘误或作者对实际被引对象的确认。
+本轮状态：CITED_IDENTITY_CONFLICT；共同语义标签和分数继续留空。该记录的身份问题已核实，实际被引对象仍待确认。
+核查入口：https://api.crossref.org/works/10.26833%2Fijeg.1552141
+对象入口：https://doi.org/10.36253/aestim-14110；https://doi.org/10.3390/rs13153031
