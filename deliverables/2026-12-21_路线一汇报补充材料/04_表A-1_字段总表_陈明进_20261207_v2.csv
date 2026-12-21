@@ -1,0 +1,56 @@
+﻿序号,适用表,字段名,中文名/原列名,类型,是否必填,取值域/约束,说明
+1,表1,seq_no,序号,integer,必填,正整数；表内唯一,主表行号，仅用于排序，不参与跨表匹配。
+2,表1/表2/标注模板,citation_id,引用实例编号,string,必填,正则 ^D[1-4]-W\d{10}-W\d{10}$；全表唯一,一条引用边的主键，连接主表、边清单与标注记录。
+3,表1/表2/标注模板,citing_doc_id,施引W号,string,必填,正则 ^W\d{10}$,施引文献的 OpenAlex W 号。
+4,表2/标注模板,cited_doc_id,被引W号,string,必填,正则 ^W\d{10}$,被引文献的 OpenAlex W 号；表1 由 citation_id 隐含。
+5,表1,jcr29_source_id,JCR29原ID,string,必填,正则 ^JCR\d{4}-W\d{10}-W\d{10}$；全表唯一,与 JCR29 原始清单对齐，保留追溯。
+6,表1,reference_no,参考号,string,必填,正则 ^\[\d+(-\d+)?\]$，如 [7]、[21-22],正文引用标记编号；不是候选证据编号。
+7,标注模板,evidence_id,证据编号,string,条件必填,正则 ^D\d{2}:S\d{2}$；无候选时留空,候选证据编号，与 evidence_text 绑定；与 reference_no 分开。
+8,标注模板,claim_text,论断原文,string,必填,原文照录；取最小可评价单位,引用标记所在句或直接从句，不改写。
+9,标注模板,evidence_text,证据原文,string,条件必填,原文照录；多段用“；”分隔并绑定 evidence_id,被引文献中直接相关的句段。
+10,表2/标注模板,citation_location,正文引用位置,string,条件必填,页码/章节/段落/字符区间；未定位留空并在 note 写 UNLOCATED,有效边应可回跳；空值不得当作已定位。
+11,表1,scope_limit,范围限定,string,必填,不超过 200 字；写明该引用标记承担的论断范围,组引时只评目标文献承担的份额。
+12,表1,chen_opinion,陈明进个人意见,string,必填,ACCURATE | NOT_ACCURATE | IRRELEVANT；特殊状态用 BIBLIO_ONLY | IDENTITY_CONFLICT_HOLD | JOINT_FIRST_BATCH | PENDING，须与 review_status 一致,个人独立意见；不是共同标签。
+13,表1,li_opinion,李云个人意见,string,必填,同 chen_opinion,个人独立意见；不是共同标签。
+14,表1/标注模板,label,共同标签,enum,条件必填,ACCURATE | NOT_ACCURATE | IRRELEVANT；待定时留空,建模用三分类；共同结论。
+15,标注模板,label_fine,原始细标签,enum,可空,ACCURATE | INDIRECT | INDIRECT_NOT_REVIEW | CONTRADICT | NOT_SUBSTANTIATE | MISQUOTE | OVERSIMPLIFY | ETIQUETTE | IRRELEVANT,治理分析保留；按 2.1 映射并入 label。
+16,表1/标注模板,review_status,口径状态,string,必填,含“已共同登记 | CITED_IDENTITY_CONFLICT | IN_TEXT_CITATION_ABSENT | 待核”之一；双签日期写 review_date,说明共同结论状态与限定。
+17,表1,confirmed_by,共同确认人,string,必填,双人姓名，用“、”分隔；当前为“陈明进、李云”,共同确认人；不是个人标注人。
+18,表1/标注模板,review_date,共同登记日期,date,必填,YYYY-MM-DD,共同确认/登记日期。
+19,标注模板,annotator,标注人,string,必填,单个标注者姓名或 ID,个人独立标注者；与 confirmed_by 分开。
+20,表1,layer,分层,enum,必填,已登记 | 待核,主表分层。
+21,表1,batch_id,批次,string,必填,现有中文批次名保留；新增建议 YYYYMMDD-<批次名>,批次标识，用于追溯。
+22,表1,priority,优先级,enum,必填,P1 | P2,复核优先级。
+23,表1,evidence_status,证据状态,enum,必填,BILATERAL_TEXT_AND_IN_TEXT_REFERENCE_LOCATED | CITED_IDENTITY_CONFLICT_VERIFIED | IN_TEXT_CITATION_ABSENT,身份冲突用第二值表示，不另设 identity_conflict 列。
+24,表1,inference_status,推理状态,enum,必填,BLOCKED_SOURCE | PENDING_FIXED_MODEL_RUN | FIXED_MODEL_RUN_COMPLETED,PENDING_FIXED_MODEL_RUN 为过渡值。
+25,表1,effective_edge,有效边口径,enum,必填,计入 | 不计 | 计入，标签待定,是否计入有效边；与 evidence_status 联动。
+26,表1/表2,note,备注,string,可空,不超过 500 字；审计说明，不替代 reason,记录限定、异常、未定位原因等。
+27,标注模板,reason,标注理由,string,必填,不超过 120 字,支持、反驳或无关的简要理由。
+28,表2,citing_group,施引组,enum,必填,D1 | D2 | D3 | D4,首轮四对边分组。
+29,表2,citing_journal,施引刊,string,必填,期刊简称或全称；与项目期刊清单一致,施引期刊。
+30,表2,candidate_receiver_journal,候选受体刊,string,必填,期刊名称；与项目期刊清单一致,候选受体期刊。
+31,表2,candidate_rank,候选组内名次,integer,必填,不小于 1 的整数,候选受体在组内排名。
+32,表2,pair_edge_stats,该对本对边数/被引文献数/最大承接,string,必填,正则 ^\d+/\d+/\d+$；三段依次为本对边数、被引文献数、最大承接,复合统计字段。
+33,表2,citing_doi,施引DOI,string,必填,"正则 ^10\.\d{4,9}/\S+$",施引文献 DOI。
+34,表2,citing_title,施引题名,string,必填,原文题名,施引文献题名。
+35,表2,citing_date,施引日期,date,必填,YYYY-MM-DD,施引文献日期。
+36,表2,citing_authors,施引作者,string,必填,作者姓名，用“、”分隔,施引作者。
+37,表2,citing_affiliations,施引机构,string,必填,机构名称，用“；”分隔,施引机构。
+38,表2,citing_fulltext_url,施引全文入口,url,必填,可访问 URL,施引全文入口。
+39,表2,citing_oa_status,施引OA状态,enum,必填,closed | diamond | gold | hybrid | bronze | green,施引文献 OA 状态。
+40,表2,fulltext_status,全文获取状态,string,必填,建议 RETRIEVED | OA_CONFIRMED_PDF_TIMEOUT | UNRETRIEVED | PARTIAL；可附中文说明,记录两端全文获取情况。
+41,表2,cited_doi,被引DOI,string,必填,"正则 ^10\.\d{4,9}/\S+$",被引文献 DOI。
+42,表2,cited_title,被引题名,string,必填,原文题名,被引文献题名。
+43,表2,cited_year,被引年份,integer,必填,4 位年份,被引文献出版年份。
+44,表2,cited_journal,被引来源刊,string,必填,期刊名称,被引来源期刊。
+45,表2,cited_authors,被引作者,string,必填,作者姓名，用“、”分隔,被引作者。
+46,表2,cited_affiliations,被引机构,string,必填,机构名称，用“；”分隔,被引机构。
+47,表2,cited_fulltext_url,被引全文入口,url,必填,可访问 URL,被引全文入口。
+48,表2,cited_inherit_edges,该被引文承接边数,integer,必填,不小于 0 的整数,被引文献承接的边数。
+49,表2,morphology_label,形态标签,string,必填,受控短语；主题跨度、机构互异、权威综述、作者自引等,记录该对边的形态特征。
+50,表2,evidence_source,取证回填来源,string,必填,格式：成员<ID> YYYYMMDD 回填,取证与回填责任记录。
+51,表2（可选）,source_type,受体源类型,enum,可空,期刊 | 会议论文集 | 丛书 | 仓储 | 其他,可选列；首轮四对边均为期刊，可统一填“期刊”。
+52,模型日志,input_warning,输入告警,string,可空,文本；记录无候选、解析失败、超长等,由成员2在推理日志维护，不进入表1/表2。
+53,表1（运行元数据）,model_version,基座模型版本,string,条件必填,Qwen/Qwen3.8-27B；FIXED_MODEL_RUN_COMPLETED 行填值，BLOCKED_SOURCE 行留空,20261207 新增；主表物理列 20，位于 effective_edge 之后；运行级属性，全表同值。来源 A100 运行记录 model_version。
+54,表1（运行元数据）,checkpoint_id,基座修订/检查点ID,string,条件必填,40 位 commit 哈希 ^[0-9a-f]{40}$；FIXED_MODEL_RUN_COMPLETED 行填值，BLOCKED_SOURCE 行留空,20261207 新增；主表物理列 21；本次为基座 revision 1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0，无 LoRA adapter；勿与 adapter checkpoint 混用。
+55,表1（运行元数据）,input_version,输入版本,string,条件必填,jcr29-m0-choice-v1-20261130；FIXED_MODEL_RUN_COMPLETED 行填值，BLOCKED_SOURCE 行留空,20261207 新增；主表物理列 22；对应输入计划 SHA256 45083d450fb00d43c16290615e6fd9aec5ba1714d14356f50391bff6093e5d6f。

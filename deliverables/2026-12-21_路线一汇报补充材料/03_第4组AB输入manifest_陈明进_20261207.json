@@ -1,0 +1,288 @@
+{
+  "version": 2,
+  "built_at_utc": "2026-12-07T04:51:06+00:00",
+  "prompt_version": "group4_ab_top20_v1_20261207",
+  "retriever": "BM25 over all abstract sentence blocks in cited_doc_ids; top_k=20; same builder as frozen top10",
+  "source": {
+    "claims_dev_model": "C:\\Users\\Administrator\\Documents\\academic-misconduct\\data\\quality_v1\\sarol\\claims-dev-model.jsonl",
+    "claims_dev_model_sha256": "1efc1b9ddb77dbe79f3f80e511449b81c430fdc519652fb8584d39e4fae6cd4a",
+    "corpus": "C:\\Users\\Administrator\\Documents\\academic-misconduct\\data\\quality_v1\\sarol\\corpus.jsonl",
+    "corpus_sha256": "0d60d3addf7b450d7291fd1c68d27ab6e5b8b38c177f374ae2cce5bb1a2885d3",
+    "dev_inputs_top10": "C:\\Users\\Administrator\\Documents\\academic-misconduct\\deliverables\\2026-10-17_Mbio代跑交接\\Mbio代跑交接_20261017\\evidence\\artifacts\\data\\sarol\\dev.inputs.jsonl",
+    "dev_inputs_top10_sha256": "2c0690ab3a0c50cc63c47bf0db06f63895de51513d1257ecf4aeb051d1e64403",
+    "dev_gold": "C:\\Users\\Administrator\\Documents\\academic-misconduct\\deliverables\\2026-10-17_Mbio代跑交接\\Mbio代跑交接_20261017\\evidence\\artifacts\\data\\sarol\\dev.gold.jsonl",
+    "dev_gold_sha256": "d1d0362dba636ea5c93803c50671ca822bd5c1cd058db10bc261eda6386823c4",
+    "main_subset": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\第4组句级单变量主集15条_陈明进_20261206.csv",
+    "main_subset_sha256": "8c16b70bbde40e8330a9785fde16ae0b431d278a37674bc1976b7ce20f6a63af",
+    "sens_subset": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\第4组句级单变量敏感性集5条_陈明进_20261206.csv",
+    "sens_subset_sha256": "c542d8f5f95b5f58a036161824453a50287a9208ab9ee3fa2186728fa8b09d87",
+    "bm25_builder": "C:\\Users\\Administrator\\Documents\\academic-misconduct\\code\\ly\\build_sarol_bm25_top10_inputs_v1.py",
+    "bm25_builder_sha256": "a71499f1554c86c3f28c5e18c840c147b46ee07313b1c55c89ce8c6e6c21146f"
+  },
+  "outputs": {
+    "A_jsonl": {
+      "path": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\第4组AB输入_A_陈明进_20261207.jsonl",
+      "sha256": "603a71813b99e401f6a63c32a198ef4e8dac4642d23704a3d3451cf71fcf22c2",
+      "count": 20
+    },
+    "B_jsonl": {
+      "path": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\第4组AB输入_B_陈明进_20261207.jsonl",
+      "sha256": "5ea5c0305be3c30c1aa2ce2d894d88cefaf69870bf2ab5060e2047bd901d4781",
+      "count": 14
+    },
+    "list_csv": {
+      "path": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\第4组AB输入清单_陈明进_20261207.csv",
+      "sha256": "da58d6d74ee83391cb2bd827e566988d40291fd90c8a1f6e5c79848ff59509ad",
+      "count": 34
+    },
+    "B_unique_jsonl": {
+      "path": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\第4组AB输入_B_10唯一_陈明进_20261207.jsonl",
+      "sha256": "c03d614ebacd4f1858ecd54db7a34fe189c2554e67b99fc0d96ef9459e5da717",
+      "count": 10
+    },
+    "B_unique_list_csv": {
+      "path": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\第4组B_10唯一输入清单_陈明进_20261207.csv",
+      "sha256": "30f0c847afb9d66440eb358045c93f14b26d85303c73e8cdeb9cce86de6cf7ef",
+      "count": 10
+    }
+  },
+  "counts": {
+    "main_A": 15,
+    "sens_A": 5,
+    "main_B": 9,
+    "sens_B": 5,
+    "B_skipped": 6,
+    "B_unique": 10,
+    "B_report_rows": 14,
+    "B_reused_predictions": 4
+  },
+  "top10_reconstruction": {
+    "all_match": true,
+    "rows": [
+      {
+        "citation_id": 1,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 6,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": false
+      },
+      {
+        "citation_id": 24,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 63,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 69,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 81,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 93,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": false
+      },
+      {
+        "citation_id": 95,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": false
+      },
+      {
+        "citation_id": 179,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 230,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 244,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": false
+      },
+      {
+        "citation_id": 267,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 272,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": false
+      },
+      {
+        "citation_id": 281,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 282,
+        "subset": "main",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": false
+      },
+      {
+        "citation_id": 63,
+        "subset": "sens",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 230,
+        "subset": "sens",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 261,
+        "subset": "sens",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 267,
+        "subset": "sens",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      },
+      {
+        "citation_id": 281,
+        "subset": "sens",
+        "top10_match_frozen_dev_inputs": true,
+        "rebuilt_candidate_count": 20,
+        "gold_doc_in_top20": true
+      }
+    ]
+  },
+  "b_skipped": [
+    {
+      "row_id": "main_B_6",
+      "subset": "main",
+      "citation_id": 6,
+      "reason": "E4_DOC_MISS_NO_GOLD_DOC_IN_TOP20",
+      "gap_type": "E4_DOC_MISS"
+    },
+    {
+      "row_id": "main_B_93",
+      "subset": "main",
+      "citation_id": 93,
+      "reason": "E4_DOC_MISS_NO_GOLD_DOC_IN_TOP20",
+      "gap_type": "E4_DOC_MISS"
+    },
+    {
+      "row_id": "main_B_95",
+      "subset": "main",
+      "citation_id": 95,
+      "reason": "E4_DOC_MISS_NO_GOLD_DOC_IN_TOP20",
+      "gap_type": "E4_DOC_MISS"
+    },
+    {
+      "row_id": "main_B_244",
+      "subset": "main",
+      "citation_id": 244,
+      "reason": "E4_DOC_MISS_NO_GOLD_DOC_IN_TOP20",
+      "gap_type": "E4_DOC_MISS"
+    },
+    {
+      "row_id": "main_B_272",
+      "subset": "main",
+      "citation_id": 272,
+      "reason": "E4_DOC_MISS_NO_GOLD_DOC_IN_TOP20",
+      "gap_type": "E4_DOC_MISS"
+    },
+    {
+      "row_id": "main_B_282",
+      "subset": "main",
+      "citation_id": 282,
+      "reason": "E4_DOC_MISS_NO_GOLD_DOC_IN_TOP20",
+      "gap_type": "E4_DOC_MISS"
+    }
+  ],
+  "hash_definition": "input_sha256 = SHA256(canonical JSON of {claim_id,system_prompt,user_prompt,candidate_evidence,allowed_evidence_ids})",
+  "position_basis": "DOC_ID_SENTENCE_ID; page/block_id/char_start absent in source; position_fallback=true",
+  "eval_script": {
+    "path": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\eval_group4_ab.py",
+    "sha256": "841305bbc8b571a8071609ca266c9514369fdeb6966817b6b8d6d51fe2cc41e4",
+    "size": 12544
+  },
+  "status": "INPUTS_BUILT_NOT_RUN",
+  "b_scope": {
+    "run_unique": 10,
+    "run_claims": [
+      1,
+      24,
+      63,
+      69,
+      81,
+      179,
+      230,
+      261,
+      267,
+      281
+    ],
+    "report_rows": 14,
+    "main_judgement": 9,
+    "sensitivity_rows": 5,
+    "reused_sensitivity_rows": [
+      "sens_B_63",
+      "sens_B_230",
+      "sens_B_267",
+      "sens_B_281"
+    ],
+    "skipped_e4_doc_miss": 6,
+    "note": "B 只跑 10 个唯一样本（9 条主判断 + 负对照 261）；5 条敏感性按单列报告，其中 4 条复用主判断预测；6 条 E4_DOC_MISS 不跑 B。",
+    "mapping_csv": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\第4组B_10唯一与5敏感性映射_陈明进_20261207.csv",
+    "expand_script": {
+      "path": "C:\\Users\\Administrator\\Doubao\\chats\\2026-09-05\\new-chat-1\\expand_b10_predictions.py",
+      "sha256": "69eb015fd8c374f8d77d1f0b2dc0074b10aa4c76f31a6e80e2b5738af7e3a3fb",
+      "bytes": 2170
+    }
+  }
+}

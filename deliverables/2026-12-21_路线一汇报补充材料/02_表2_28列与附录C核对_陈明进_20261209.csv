@@ -1,0 +1,29 @@
+﻿column_index,候选表现行表头,备案名,A-1v2行号,附录C说明,结果,数据区是否变动
+1,citation_id,citation_id,2,引用边主键，表1/表2共用。,一致,未变动（数据区SHA256 3a70bbaa…）
+2,citing_group,citing_group,28,D1—D4 施引组。,一致,未变动（数据区SHA256 3a70bbaa…）
+3,citing_journal,citing_journal,29,施引刊。,一致,未变动（数据区SHA256 3a70bbaa…）
+4,candidate_receiver_journal,candidate_receiver_journal,30,候选受体刊。,一致,未变动（数据区SHA256 3a70bbaa…）
+5,candidate_rank,candidate_rank,31,候选组内名次。,一致,未变动（数据区SHA256 3a70bbaa…）
+6,pair_edge_stats,pair_edge_stats,32,本对边数/被引文献数/最大承接。,一致,未变动（数据区SHA256 3a70bbaa…）
+7,citing_doc_id,citing_doc_id,3,施引 OpenAlex W 号。,一致,未变动（数据区SHA256 3a70bbaa…）
+8,citing_doi,citing_doi,33,施引 DOI。,一致,未变动（数据区SHA256 3a70bbaa…）
+9,citing_title,citing_title,34,施引题名。,一致,未变动（数据区SHA256 3a70bbaa…）
+10,citing_date,citing_date,35,施引日期。,一致,未变动（数据区SHA256 3a70bbaa…）
+11,citing_authors,citing_authors,36,施引作者。,一致,未变动（数据区SHA256 3a70bbaa…）
+12,citing_affiliations,citing_affiliations,37,施引机构。,一致,未变动（数据区SHA256 3a70bbaa…）
+13,citing_fulltext_url,citing_fulltext_url,38,施引全文入口。,一致,未变动（数据区SHA256 3a70bbaa…）
+14,citing_oa_status,citing_oa_status,39,施引 OA 状态。,一致,未变动（数据区SHA256 3a70bbaa…）
+15,fulltext_status,fulltext_status,40,全文获取状态。,一致,未变动（数据区SHA256 3a70bbaa…）
+16,cited_doc_id,cited_doc_id,4,被引 OpenAlex W 号。,一致,未变动（数据区SHA256 3a70bbaa…）
+17,cited_doi,cited_doi,41,被引 DOI。,一致,未变动（数据区SHA256 3a70bbaa…）
+18,cited_title,cited_title,42,被引题名。,一致,未变动（数据区SHA256 3a70bbaa…）
+19,cited_year,cited_year,43,被引年份。,一致,未变动（数据区SHA256 3a70bbaa…）
+20,cited_journal,cited_journal,44,被引来源刊。,一致,未变动（数据区SHA256 3a70bbaa…）
+21,cited_authors,cited_authors,45,被引作者。,一致,未变动（数据区SHA256 3a70bbaa…）
+22,cited_affiliations,cited_affiliations,46,被引机构。,一致,未变动（数据区SHA256 3a70bbaa…）
+23,cited_fulltext_url,cited_fulltext_url,47,被引全文入口。,一致,未变动（数据区SHA256 3a70bbaa…）
+24,cited_inherit_edges,cited_inherit_edges,48,被引文承接边数。,一致,未变动（数据区SHA256 3a70bbaa…）
+25,citation_location,citation_location,10,正文引用位置；未定位留空并在 note 写 UNLOCATED。,一致,未变动（数据区SHA256 3a70bbaa…）
+26,note,note,26,审计备注，≤500 字。,一致,未变动（数据区SHA256 3a70bbaa…）
+27,morphology_label,morphology_label,49,形态标签。,一致,未变动（数据区SHA256 3a70bbaa…）
+28,evidence_source,evidence_source,50,取证回填来源，格式：成员<ID> YYYYMMDD 回填。,一致,未变动（数据区SHA256 3a70bbaa…）
