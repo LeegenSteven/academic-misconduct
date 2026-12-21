@@ -3,8 +3,8 @@
     "2026-12-07",
     "2026-12-14"
   ],
-  "scope": "route1_technical_deliverables_only_no_weekly_report_no_docx_drafts_no_third_party_pdfs",
-  "count_excluding_manifest": 45,
+  "scope": "route1_technical_deliverables_and_project_progress_summary_no_weekly_report_no_docx_drafts_no_third_party_pdfs",
+  "count_excluding_manifest": 47,
   "files": [
     {
       "path": "03_JCR29主表定版与A4A5消融/00_回执与订正说明_蔡茂洋_20261212.md",
@@ -122,6 +122,11 @@
       "sha256": "70c63e2c2e4161cf743077aeeb2bd8db354ef5689e99401516c96f100dfe6d41"
     },
     {
+      "path": "03_JCR29主表定版与A4A5消融/表C-7_轻量消融表_20261214_A7口径补注.csv",
+      "bytes": 6796,
+      "sha256": "e512c106423155bbfeaadec1f056250e5a744dd0cf208d654f42b54cbe510a95"
+    },
+    {
       "path": "04_第4组AB与缺证收尾/01_李云12-07清单1至7项回传包核对_陈明进_20261207.md",
       "bytes": 4720,
       "sha256": "02bf392913f45642ad3e39cb916b9ab6a860283bfeba7d3e3f4484cb11d56343"
@@ -228,8 +233,13 @@
     },
     {
       "path": "材料索引.md",
-      "bytes": 12166,
-      "sha256": "45ee9bd9361adea043e5d9b9aad6ed94b7592f01cb55f31be5b14e53074a2ff2"
+      "bytes": 12671,
+      "sha256": "bfd5879594a55971031539b2c2d385db375ce81937b652500c06ed82eb3428b9"
+    },
+    {
+      "path": "项目进度总结_截至20261214.md",
+      "bytes": 5887,
+      "sha256": "746cc590c64e2396fd2714fce60ffca3b2edcccc7ae3a2e4815244d2d40fc518"
     }
   ]
 }
